@@ -14534,6 +14534,68 @@ genres: ["Action"],
     }
   ]
 },
+{
+  id: "547",
+  title: "STREET FIGHTER",
+  slug: "street-fighter",
+  year: "2026",
+  rating: "",
+  image: "street-fighter.jpg",
+  description: "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+  language: "Agasobanuye",
+  genres: ["Action", "Adventure"],
+  isFeatured:true,
+  createdAt: "2026-11-29",
+  explainer: "Perfect",
+  trailer: "",
+  parts: [
+    {
+      id: "547-1",
+      partNumber: 1,
+      title: "STREET FIGHTER - PART 1",
+      streamUrl: "http://isatafilez.my/files/series/2026/america/perf/movie/STREET_FIGHTER_A_2026_perfect.mp4",
+      downloadUrl: "http://isatafilez.my/files/series/2026/america/perf/movie/STREET_FIGHTER_A_2026_perfect.mp4"
+    },
+    {
+      id: "547-2",
+      partNumber: 2,
+      title: "STREET FIGHTER - PART 2",
+      streamUrl: "http://isatafilez.my/files/series/2026/america/perf/movie/STREET_FIGHTER_B_2026_perfect.mp",
+      downloadUrl: "http://isatafilez.my/files/series/2026/america/perf/movie/STREET_FIGHTER_B_2026_perfect.mp4"
+    }
+  ]
+},
+{
+  id: "548",
+  title: "THE ISLAND",
+  slug: "the-island",
+  year: "2005",
+  rating: "6.7",
+  image: "the-island.jpg",
+  description: "In 2019, Lincoln Six-Echo is a resident of a seemingly Utopian but contained facility. Like all of the inhabitants of this carefully controlled environment, Lincoln hopes to be chosen to go to The Island, reportedly the last uncontaminated location on the planet. But Lincoln soon discovers that everything about his existence is a lie.",
+  language: "Agasobanuye",
+  genres: ["Action", "Sci-Fi", "Thriller"],
+  isFeatured: false,
+  createdAt: "2026-11-29",
+  explainer: "Junior Giti",
+  trailer: "",
+  parts: [
+    {
+      id: "548-1",
+      partNumber: 1,
+      title: "THE ISLAND - PART 1",
+      streamUrl: "https://isatafilez.my/files/series%2FHD%2FTHE_ISLAND_A.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2FHD%2FTHE_ISLAND_A.mp4"
+    },
+    {
+      id: "548-2",
+      partNumber: 2,
+      title: "THE ISLAND - PART 2",
+      streamUrl: "https://isatafilez.my/files/series%2FHD%2FTHE_ISLAND_B.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2FHD%2FTHE_ISLAND_B.mp4"
+    }
+  ]
+},
 
 
 ]
