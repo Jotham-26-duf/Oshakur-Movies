@@ -20883,7 +20883,7 @@ createdAt: "2026-10-09",
     year: "",
     rating: "",
     image: "senior-high.jpg",
-    isFeatured: false,
+    isFeatured: true,
     createdAt: "2026-11-19",
     description: "Senior High is a drama series exploring the lives of students as they navigate school, friendships, relationships, personal struggles, and unexpected secrets. Their experiences reveal the challenges of growing up and the complicated realities of life in a school community.",
     language: "",
@@ -20907,7 +20907,79 @@ createdAt: "2026-10-09",
         description: "Senior High Season 1 Episode 2",
         streamUrl: "https://www.mediafire.com/file/kcbixhn0cjdwx80/SENIOR+HIGH+EP2.cineva.storemp4.mp4/file",
         downloadUrl: "https://www.mediafire.com/file/kcbixhn0cjdwx80/SENIOR+HIGH+EP2.cineva.storemp4.mp4/file"
-      }
+      },
+      {
+  id: "161-3",
+  episodeNumber: 3,
+  title: "SENIOR HIGH - Episode 3",
+  description: "Senior High Season 1 Episode 3",
+  streamUrl: "http://isatafilez.my/files/series/2026/philipins/school/SENIOR_HIGH_EP3.mp4",
+  downloadUrl: "http://isatafilez.my/files/series/2026/philipins/school/SENIOR_HIGH_EP3.mp4"
+},
+{
+  id: "161-4",
+  episodeNumber: 4,
+  title: "SENIOR HIGH - Episode 4",
+  description: "Senior High Season 1 Episode 4",
+  streamUrl: "http://isatafilez.my/files/series/2026/philipins/school/SENIOR_HIGH_EP4.mp4",
+  downloadUrl: "http://isatafilez.my/files/series/2026/philipins/school/SENIOR_HIGH_EP4.mp4"
+},
+{
+  id: "161-5",
+  episodeNumber: 5,
+  title: "SENIOR HIGH - Episode 5",
+  description: "Senior High Season 1 Episode 5",
+  streamUrl: "http://isatafilez.my/files/series/2026/philipins/school/SENIOR_HIGH_EP5.mp4",
+  downloadUrl: "http://isatafilez.my/files/series/2026/philipins/school/SENIOR_HIGH_EP5.mp4"
+},
+{
+  id: "161-6",
+  episodeNumber: 6,
+  title: "SENIOR HIGH - Episode 6",
+  description: "Senior High Season 1 Episode 6",
+  streamUrl: "http://isatafilez.my/files/series/2026/philipins/school/SENIOR_HIGH_EP6.mp4",
+  downloadUrl: "http://isatafilez.my/files/series/2026/philipins/school/SENIOR_HIGH_EP6.mp4"
+},
+{
+  id: "161-7",
+  episodeNumber: 7,
+  title: "SENIOR HIGH - Episode 7",
+  description: "Senior High Season 1 Episode 7",
+  streamUrl: "https://isatafilez.my/files/series%2F2026%2Fphilipins%2Fschool%2FSENIOR_HIGH_EP7.mp4",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fphilipins%2Fschool%2FSENIOR_HIGH_EP7.mp4"
+},
+{
+  id: "161-8",
+  episodeNumber: 8,
+  title: "SENIOR HIGH - Episode 8",
+  description: "Senior High Season 1 Episode 8",
+  streamUrl: "https://isatafilez.my/files/series%2F2026%2Fphilipins%2Fschool%2FSENIOR_HIGH_EP8.mp4",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fphilipins%2Fschool%2FSENIOR_HIGH_EP8.mp4"
+},
+{
+  id: "161-9",
+  episodeNumber: 9,
+  title: "SENIOR HIGH - Episode 9",
+  description: "Senior High Season 1 Episode 9",
+  streamUrl: "https://isatafilez.my/files/series%2F2026%2Fphilipins%2Fschool%2FSENIOR_HIGH_EP9.mp4",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fphilipins%2Fschool%2FSENIOR_HIGH_EP9.mp4"
+},
+{
+  id: "161-10",
+  episodeNumber: 10,
+  title: "SENIOR HIGH - Episode 10",
+  description: "Senior High Season 1 Episode 10",
+  streamUrl: "https://isatafilez.my/files/series%2F2026%2Fphilipins%2Fschool%2FSENIOR_HIGH_EP10.mp4",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fphilipins%2Fschool%2FSENIOR_HIGH_EP10.mp4"
+},
+{
+  id: "161-11",
+  episodeNumber: 11,
+  title: "SENIOR HIGH - Episode 11",
+  description: "Senior High Season 1 Episode 11",
+  streamUrl: "https://isatafilez.my/files/series%2F2026%2Fphilipins%2Fschool%2FSENIOR_HIGH_EP11.mp4",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fphilipins%2Fschool%2FSENIOR_HIGH_EP11.mp4"
+}
     ],
   },
 
@@ -21025,7 +21097,7 @@ createdAt: "2026-10-09",
     year: "",
     rating: "",
     image: "shadow-punisher.jpg",
-    isFeatured: false,
+    isFeatured: true,
     createdAt: "2026-11-19",
     description: "Shadow Punisher is an action and thriller series centered on justice, revenge, and the confrontation between those who seek to punish wrongdoing and the forces standing in their way. The story explores conflict, danger, and the consequences of fighting against powerful enemies.",
     language: "",
@@ -21169,6 +21241,30 @@ createdAt: "2026-10-09",
   description: "Shadow Punisher Episode 17.",
   streamUrl: "https://yawe.isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E17.mp4",
   downloadUrl: "https://yawe.isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E17.mp4"
+},
+{
+  "id": "163-18",
+  "episodeNumber": 18,
+  "title": "SHADOW PUNISHER - Episode 18",
+  "description": "Shadow Punisher Episode 18.",
+  "streamUrl": "https://www.mediafire.com/file/gxzdjr6ieyez3qz/SHADOW_PUNISHER_E18.mp4/file?action=check",
+  "downloadUrl": "https://www.mediafire.com/file/gxzdjr6ieyez3qz/SHADOW_PUNISHER_E18.mp4/file?action=check"
+},
+{
+  "id": "163-19",
+  "episodeNumber": 19,
+  "title": "SHADOW PUNISHER - Episode 19",
+  "description": "Shadow Punisher Episode 19.",
+  "streamUrl": "https://www.mediafire.com/file/98h0427m7h8hgtz/SHADOW_PUNISHER_E19.mp4/file?action=check&dkey=u9vs709gk8c&r=1725",
+  "downloadUrl": "https://www.mediafire.com/file/98h0427m7h8hgtz/SHADOW_PUNISHER_E19.mp4/file?action=check&dkey=u9vs709gk8c&r=1725"
+},
+{
+  id: "163-20",
+  episodeNumber: 20,
+  title: "SHADOW PUNISHER - Episode 20",
+  description: "Shadow Punisher Episode20",
+  streamUrl: "http://isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E20.mp4",
+  downloadUrl: "http://isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E20.mp4"
 },
 
 
@@ -21448,7 +21544,7 @@ createdAt: "2026-10-09",
   year: "2012",
   rating: "",
   image: "the-great-doctor-faith.jpg",
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-11-20",
   description: "Agasobanuye by Junior Giti. A modern-day doctor is wrenched away from her life and sent back in time. But will she find love – 700 years in the past – with an abrasive general?",
   language: "",
@@ -21967,7 +22063,23 @@ createdAt: "2026-10-09",
       description: "Blossom in Darkness Episode 2",
       streamUrl: "http://isatafilez.my/files/series/2026/chinese/great/shadow/new/BLOSSOM_IN_DARKNESS_EP02.mp4",
       downloadUrl: "http://isatafilez.my/files/series/2026/chinese/great/shadow/new/BLOSSOM_IN_DARKNESS_EP02.mp4"
-    }
+    },
+    {
+  id: "169-3",
+  episodeNumber: 3,
+  title: "BLOSSOM IN DARKNESS Episode 3",
+  description: "Blossom in Darkness Episode 3",
+  streamUrl: "https://www.mediafire.com/file/by4zjnhzqgzcrcg/BLOSSOM_IN_DARKNESS_EP03.mp4/file",
+  downloadUrl: "https://www.mediafire.com/file/by4zjnhzqgzcrcg/BLOSSOM_IN_DARKNESS_EP03.mp4/file"
+},
+{
+  id: "169-4",
+  episodeNumber: 4,
+  title: "BLOSSOM IN DARKNESS Episode 4",
+  description: "Blossom in Darkness Episode 4",
+  streamUrl: "https://www.mediafire.com/file/to9kto5cfypmxzj/BLOSSOM_IN_DARKNESS_EP04.mp4/file",
+  downloadUrl: "https://www.mediafire.com/file/to9kto5cfypmxzj/BLOSSOM_IN_DARKNESS_EP04.mp4/file"
+}
   ]
 },
 
@@ -21978,7 +22090,7 @@ createdAt: "2026-10-09",
   year: "2025–",
   rating: "",
   image: "avenues-of-the-diamond.jpg",
-  isFeatured:true,
+  isFeatured:false,
   createdAt: "2026-11-27",
   description: "",
   language: "",
@@ -22440,7 +22552,7 @@ createdAt: "2026-10-09",
   year: "2016–2021",
   rating: "8.0",
   image: "lucifer.jpg",
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-11-27",
   description: "Lucifer Morningstar has decided he's had enough of being the dutiful servant in Hell and decides to spend some time on Earth to better understand humanity. He settles in Los Angeles - the City of Angels.",
   language: "",
@@ -22577,7 +22689,7 @@ createdAt: "2026-10-09",
   year: "2023–2024",
   rating: "6.7",
   image: "cant-buy-me-love.jpg",
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-11-27",
   description: "When a young man gets caught up in a deadly plot against a rich woman, he pays a devastating cost to free her - creating a debt that binds them together.",
   language: "",
@@ -22926,6 +23038,139 @@ createdAt: "2026-10-09",
     }
   ]
 },
+{
+  id: "164",
+  title: "Banshee",
+  slug: "banshee",
+  year: "2013",
+  rating: "8.3",
+  image: "banshee.jpg",
+  description: "Banshee is an American drama television series set in a small town in Pennsylvania Amish country and features an enigmatic ex-con posing as a murdered sheriff who imposes his own brand of justice while also cooking up plans that serve his own interests.",
+  language: "Agasobanuye",
+  genres: ["Drama", "Action", "Crime"],
+  isFeatured: true,
+  createdAt: "2026-12-01",
+  explainer: "Pk",
+  trailer: "",
+  episodes: [
+    {
+      id: "2270",
+      episodeNumber: 1,
+      title: "BANSHEE - Episode 1",
+      description: "Banshee Season 1 Episode 1",
+      streamUrl: "http://isatafilez.my/files/series/2026/america/pk/body/banshee_so1ep1.mp4",
+      downloadUrl: "http://isatafilez.my/files/series/2026/america/pk/body/banshee_so1ep1.mp4"
+    },
+    {
+      id: "2271",
+      episodeNumber: 2,
+      title: "BANSHEE - Episode 2",
+      description: "Banshee Season 1 Episode 2",
+      streamUrl: "http://isatafilez.my/files/series/2026/america/pk/body/banshee_so1ep2.mp4",
+      downloadUrl: "http://isatafilez.my/files/series/2026/america/pk/body/banshee_so1ep2.mp4"
+    },
+    {
+      id: "2272",
+      episodeNumber: 3,
+      title: "BANSHEE - Episode 3",
+      description: "Banshee Season 1 Episode 3",
+      streamUrl: "http://isatafilez.my/files/series/2026/america/pk/body/banshee_so1ep3.mp4",
+      downloadUrl: "http://isatafilez.my/files/series/2026/america/pk/body/banshee_so1ep3.mp4"
+    },
+    {
+      id: "2273",
+      episodeNumber: 4,
+      title: "BANSHEE - Episode 4",
+      description: "Banshee Season 1 Episode 4",
+      streamUrl: "http://isatafilez.my/files/series/2026/america/pk/body/banshee_so1ep4.mp4",
+      downloadUrl: "http://isatafilez.my/files/series/2026/america/pk/body/banshee_so1ep4.mp4"
+    },
+    {
+      id: "2274",
+      episodeNumber: 5,
+      title: "BANSHEE - Episode 5",
+      description: "Banshee Season 1 Episode 5",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so1ep5.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so1ep5.mp4"
+    },
+    {
+      id: "2275",
+      episodeNumber: 6,
+      title: "BANSHEE - Episode 6",
+      description: "Banshee Season 1 Episode 6",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so1ep6.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so1ep6.mp4"
+    },
+    {
+      id: "2276",
+      episodeNumber: 7,
+      title: "BANSHEE - Episode 7",
+      description: "Banshee Season 1 Episode 7",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so1ep7.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so1ep7.mp4"
+    },
+    {
+      id: "2277",
+      episodeNumber: 8,
+      title: "BANSHEE - Episode 8",
+      description: "Banshee Season 1 Episode 8",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so1ep8.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so1ep8.mp4"
+    },
+    {
+      id: "2278",
+      episodeNumber: 9,
+      title: "BANSHEE - Episode 9",
+      description: "Banshee Season 1 Episode 9",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so1ep9.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so1ep9.mp4"
+    },
+    {
+      id: "2279",
+      episodeNumber: 10,
+      title: "BANSHEE - Episode 10 Final",
+      description: "Banshee Season 1 Episode 10 Final",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so1ep10final.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so1ep10final.mp4"
+    }
+  ]
+},
+{
+  id: "165",
+  title: "Banshee - S2",
+  slug: "banshee-s2",
+  year: "2013",
+  rating: "3.0",
+  image: "banshee-s2.jpg",
+  description: "Banshee is an American drama television series set in a small town in Pennsylvania Amish country and features an enigmatic ex-con posing as a murdered sheriff who imposes his own brand of justice while also cooking up plans that serve his own interests.",
+  language: "Agasobanuye",
+  genres: ["Drama", "Action"],
+  isFeatured: true,
+  createdAt: "2026-12-01",
+  explainer: "Pk",
+  trailer: "",
+  episodes: [
+    {
+      id: "165-1",
+      episodeNumber: 1,
+      title: "BANSHEE S2 - Episode 1",
+      description: "Banshee Season 2 Episode 1",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so2ep1.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so2ep1.mp4"
+    },
+    {
+      id: "165-2",
+      episodeNumber: 2,
+      title: "BANSHEE S2 - Episode 2",
+      description: "Banshee Season 2 Episode 2",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so2ep2.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so2ep2.mp4"
+    }
+  ]
+}
+
+
+
 
 
 

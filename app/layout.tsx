@@ -2,9 +2,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import MonetagScripts from "./MonetagScripts";
-import AnnouncementBanner from "./components/AnnouncementBanner";
 import { CatalogFeaturesProvider } from "./components/CatalogFeatures";
-import WhatsAppChannelButton from "./components/WhatsAppChannelButton";
 import NavigationProgress from "./components/NavigationProgress";
 import {
   createOpenGraphMetadata,
@@ -98,11 +96,7 @@ export default function RootLayout({
         {/* Monetag scripts are managed by app/MonetagScripts.tsx */}
         <MonetagScripts />
 
-        <AnnouncementBanner />
-
         <CatalogFeaturesProvider>{children}</CatalogFeaturesProvider>
-
-        <WhatsAppChannelButton />
 
         {/* Organization structured data — preserved */}
         <script

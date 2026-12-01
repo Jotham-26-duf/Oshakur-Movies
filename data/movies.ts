@@ -14249,7 +14249,7 @@ genres: ["Action"],
   description: "Carter awakens two months into a deadly pandemic originating from the DMZ that has devastated the United States and North Korea. With no memory of his past, he discovers a mysterious device in his head and a lethal bomb in his mouth. Guided by a voice in his ears, he is thrown into a dangerous operation while the CIA and a North Korean coup pursue him.",
   language: "",
   genres: ["Action", "Thriller"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-11-26",
   explainer: "Giti",
   trailer: "",
@@ -14328,7 +14328,7 @@ genres: ["Action"],
   description: "",
   language: "",
   genres: ["Action", "Comedy"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-11-26",
   explainer: "Rocky",
   trailer: "",
@@ -14360,7 +14360,7 @@ genres: ["Action"],
   description: "Five women with the same birthmark set out to unravel the truth about their pasts and discover a tragic web of lies spun by a powerful politician.",
   language: "",
   genres: ["Drama", "Mystery"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-11-26",
   explainer: "Junior Giti",
   trailer: "",
@@ -14384,7 +14384,7 @@ genres: ["Action"],
   description: "Buck, a giant yet generous dog, is abducted from his home and transported to the remote Yukon, where Perrault decides to use him for his dog sled mail operations.",
   language: "",
   genres: ["Drama", "Adventure"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-11-26",
   explainer: "Gaheza Simba",
   trailer: "",
@@ -14440,7 +14440,7 @@ genres: ["Action"],
   description: "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
   language: "",
   genres: ["Drama"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-11-27",
   explainer: "Perfect",
   trailer: "",
@@ -14464,7 +14464,7 @@ genres: ["Action"],
   description: "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
   language: "",
   genres: ["Indian"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-11-27",
   explainer: "Perfect",
   trailer: "",
@@ -14495,7 +14495,7 @@ genres: ["Action"],
   description: "Thirty years of service leads Maverick to train a group of elite TOPGUN graduates to prepare for a high-profile mission while Maverick battles his past demons.",
   language: "",
   genres: ["Action"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-11-27",
   explainer: "Gaheza Simba",
   trailer: "",
@@ -14596,6 +14596,274 @@ genres: ["Action"],
     }
   ]
 },
+{
+  id: "549",
+  title: "MOWGLI",
+  slug: "mowgli",
+  year: "",
+  rating: "",
+  image: "nowgli.jpg",
+  description: "",
+  language: "Agasobanuye",
+  genres: [],
+  isFeatured: false,
+  createdAt: "2026-11-30",
+  explainer: "Gaheza Simba",
+  trailer: "",
+  parts: [
+    {
+      id: "549-1",
+      partNumber: 1,
+      title: "MOWGLI",
+      streamUrl: "https://www.mediafire.com/file/6kf51zzc27uu20g/MOWGLI.mp4/file?action=check",
+      downloadUrl: "https://www.mediafire.com/file/6kf51zzc27uu20g/MOWGLI.mp4/file?action=check"
+    }
+  ]
+},
+{
+  id: "550",
+  title: "THE KID WHO WOULD BE KING",
+  slug: "the-kid-who-would-be-king",
+  year: "2019",
+  rating: "0.0",
+  image: "the-kid-whould-be-king.jpg",
+  description: "Old-school magic meets the modern world when young Alex stumbles upon the mythical sword Excalibur. He soon unites his friends and enemies, and they become knights who join forces with the legendary wizard Merlin. Together, they must save mankind from the wicked enchantress Morgana and her army of supernatural warriors.",
+  language: "Agasobanuye",
+  genres: ["Action"],
+  isFeatured: false,
+  createdAt: "2026-11-30",
+  explainer: "ROCKY KIMOMO",
+  trailer: "",
+  parts: [
+    {
+      id: "550-1",
+      partNumber: 1,
+      title: "THE KID WHO WOULD BE KING",
+      streamUrl: "https://www.mediafire.com/file/bqvwlilvybj5hu3/THE+KID+WHO+WOULD+BE+KING+CINEVAA.STORE.mp4/file?action=check",
+      downloadUrl: "https://www.mediafire.com/file/bqvwlilvybj5hu3/THE+KID+WHO+WOULD+BE+KING+CINEVAA.STORE.mp4/file?action=check"
+    }
+  ]
+},
+{
+  id: "551",
+  title: "FORGOTTEN ISLAND",
+  slug: "forgotten-island",
+  year: "",
+  rating: "",
+  image: "forgotten-island.jpg",
+  description: "",
+  language: "Agasobanuye",
+  genres: ["Animation"],
+  isFeatured: false,
+  createdAt: "2026-11-30",
+  explainer: "",
+  trailer: "",
+  parts: [
+    {
+      id: "551-1",
+      partNumber: 1,
+      title: "FORGOTTEN ISLAND",
+      streamUrl: "https://www.mediafire.com/file/xzfesftcj9zwigp/FORGOTTEN+ISLAND.mp4/file?action=check",
+      downloadUrl: "https://www.mediafire.com/file/xzfesftcj9zwigp/FORGOTTEN+ISLAND.mp4/file?action=check"
+    }
+  ]
+},
+{
+  id: "552",
+  title: "Migration",
+  slug: "migration",
+  year: "",
+  rating: "0.0",
+  image: "migration.jpg",
+  description: "After a migrating duck family alights on their pond with thrilling tales of far-flung places, the Mallard family embarks on a family road trip, from New England, to New York City, to tropical Jamaica.",
+  language: "Agasobanuye",
+  genres: ["Animation"],
+  isFeatured: false,
+  createdAt: "2026-11-30",
+  explainer: "Master P",
+  trailer: "",
+  parts: [
+    {
+      id: "552-1",
+      partNumber: 1,
+      title: "MIGRATION - PART 1",
+      streamUrl: "https://www.mediafire.com/file/15mersrnmh5tdez/Migration_A.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/15mersrnmh5tdez/Migration_A.mp4/file"
+    },
+    {
+      id: "552-2",
+      partNumber: 2,
+      title: "MIGRATION - PART 2",
+      streamUrl: "https://www.mediafire.com/file/cec77637o8kiwvr/Migration_B.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/cec77637o8kiwvr/Migration_B.mp4/file"
+    }
+  ]
+},
+{
+  id: "553",
+  title: "The Tiger's Apprentice",
+  slug: "the-tigers-apprentice",
+  year: "",
+  rating: "0.0",
+  image: "the-tigers-apprentice.jpg",
+  description: "After the death of his grandmother, Tom Lee discovers he is part of a long lineage of magical protectors known as the Guardians. With guidance from a mythical tiger named Hu and the other Zodiac animal warriors, Tom trains to take on an evil force that threatens humanity.",
+  language: "Agasobanuye",
+  genres: ["Animation"],
+  isFeatured: false,
+  createdAt: "2026-11-30",
+  explainer: "Master P",
+  trailer: "",
+  parts: [
+    {
+      id: "553-1",
+      partNumber: 1,
+      title: "THE TIGER'S APPRENTICE - PART 1",
+      streamUrl: "https://www.mediafire.com/file/ebyd4gx0o2nml6c/The_Tigers_Apprentice.avi/file",
+      downloadUrl: "https://www.mediafire.com/file/ebyd4gx0o2nml6c/The_Tigers_Apprentice.avi/file"
+    },
+    {
+      id: "553-2",
+      partNumber: 2,
+      title: "THE TIGER'S APPRENTICE - PART 2",
+      streamUrl: "https://www.mediafire.com/file/06lmtkdmaivz1it/The_Tigers_Apprentice_b.avi/file",
+      downloadUrl: "https://www.mediafire.com/file/06lmtkdmaivz1it/The_Tigers_Apprentice_b.avi/file"
+    }
+  ]
+},
+{
+  id: "554",
+  title: "BOLT",
+  slug: "bolt",
+  year: "2026",
+  rating: "6.8",
+  image: "bolt.jpg",
+  description: "Bolt is the star of the biggest show in Hollywood. The only problem is, he thinks it's real. After he's accidentally shipped to New York City and separated from Penny, his beloved co-star and owner, Bolt must harness all his \"super powers\" to find a way home.",
+  language: "Agasobanuye",
+  genres: ["Action"],
+  isFeatured: false,
+  createdAt: "2026-11-30",
+  explainer: "MP",
+  trailer: "",
+  parts: [
+    {
+      id: "554-1",
+      partNumber: 1,
+      title: "BOLT",
+      streamUrl: "https://drive.google.com/file/d/1-9nJvuIAlU6jXsKiUAxuavVeGIk64h1Z/view?usp=drivesdk",
+      downloadUrl: "https://drive.google.com/file/d/1-9nJvuIAlU6jXsKiUAxuavVeGIk64h1Z/view?usp=drivesdk"
+    }
+  ]
+},
+{
+  id: "555",
+  title: "Samson",
+  slug: "samson",
+  year: "",
+  rating: "0.0",
+  image: "samson.jpg",
+  description: "Samson, a Hebrew with extraordinary strength, must use his God-given gift to rally his people to freedom from the evil Philistines.",
+  language: "Agasobanuye",
+  genres: ["Drama"],
+  isFeatured: true,
+  createdAt: "2026-12-01",
+  explainer: "Rocky Kimomo",
+  trailer: "https://youtu.be/mSolF3QBVBY?si=4exBIMUqu-U0WwPo",
+  parts: [
+    {
+      id: "555-1",
+      partNumber: 1,
+      title: "Samson",
+      streamUrl: "https://vsembed.com/c60em",
+      downloadUrl: "https://www.mediafire.com/file/g3s3x7t47nn50gu/Samson.mp4/file"
+    }
+  ]
+},
+{
+  id: "556",
+  title: "Hercules",
+  slug: "hercules",
+  year: "",
+  rating: "0.0",
+  image: "hercules.jpg",
+  description: "The governor of Thrace and his daughter request Hercules, a famous wandering mercenary accompanied by his loyal followers, to help them defeat a cruel warlord. The task is full of pitfalls.",
+  language: "Agasobanuye",
+  genres: ["Action"],
+  isFeatured: true,
+  createdAt: "2026-12-01",
+  explainer: "Gaheza Simba",
+  trailer: "",
+  parts: [
+    {
+      id: "556-1",
+      partNumber: 1,
+      title: "Hercules",
+      streamUrl: "https://vsembed.com/7k818",
+      downloadUrl: "https://www.mediafire.com/file/7nmmtic4nklvz2k/Hercules+Hd.mp4/file"
+    }
+  ]
+},
+{
+  id: "557",
+  title: "Leave the World Behind",
+  slug: "leave-the-world-behind",
+  year: "2023",
+  rating: "0.0",
+  image: "leave-the-world-behind.jpg",
+  description: "A family's getaway to a luxurious rental home takes an ominous turn when a cyberattack knocks out their devices—and two strangers appear at their door.",
+  language: "Agasobanuye",
+  genres: ["Thriller", "Drama"],
+  isFeatured: false,
+  createdAt: "2026-12-01",
+  explainer: "Perfect",
+  trailer: "",
+  parts: [
+    {
+      id: "557-1",
+      partNumber: 1,
+      title: "Leave the World Behind - Part A",
+      streamUrl: "http://isatafilez.my/files/series/2026/america/perf/movie/Leave_The_World_Behind_A_2026_Perfect.mp4",
+      downloadUrl: "http://isatafilez.my/files/series/2026/america/perf/movie/Leave_The_World_Behind_A_2026_Perfect.mp4"
+    },
+    {
+      id: "557-2",
+      partNumber: 2,
+      title: "Leave the World Behind - Part B",
+      streamUrl: "http://isatafilez.my/files/series/2026/america/perf/Leave_The_World_Behind_B_2026_Perfect.mp4",
+      downloadUrl: "http://isatafilez.my/files/series/2026/america/perf/Leave_The_World_Behind_B_2026_Perfect.mp4"
+    }
+  ]
+},
+{
+  id: "558",
+  title: "The Marine 5: Battleground",
+  slug: "the-marine-5-battleground",
+  year: "2017",
+  rating: "6.6",
+  image: "the-marine-5-battleground.jpg",
+  description: "While working as an EMT back stateside, Jake Carter responds to a distress call and finds himself caught up protecting a person of interest from a biker gang ruthlessly hunting them down.",
+  language: "Agasobanuye",
+  genres: ["Action"],
+  isFeatured: false,
+  createdAt: "2026-12-01",
+  explainer: "Junior Giti",
+  trailer: "",
+  parts: [
+    {
+      id: "558-1",
+      partNumber: 1,
+      title: "The Marine 5: Battleground - Part A",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fjuni%2Fmov%2FTHE_MARINE_5_A.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fjuni%2Fmov%2FTHE_MARINE_5_A.mp4"
+    },
+    {
+      id: "558-2",
+      partNumber: 2,
+      title: "The Marine 5: Battleground - Part B",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fjuni%2Fmov%2FTHE_MARINE_5_B.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fjuni%2Fmov%2FTHE_MARINE_5_B.mp4"
+    }
+  ]
+}
 
 
 ]

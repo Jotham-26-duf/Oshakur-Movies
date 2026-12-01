@@ -26,25 +26,36 @@ function newestFirst<T extends { createdAt: string }>(items: readonly T[]) {
   return [...items].sort((a, b) => Date.parse(b.createdAt) - Date.parse(a.createdAt));
 }
 
+function uniqueEntries(entries: readonly CatalogEntry[]) {
+  const seen = new Set<string>();
+  return entries.filter(({ type, item }) => {
+    const identity = `${type}:${item.id}`;
+    if (seen.has(identity)) return false;
+    seen.add(identity);
+    return true;
+  });
+}
+
 function SectionHeading({ title, href, subtitle }: { title: string; href?: string; subtitle?: string }) {
   return <div className="home-section-heading"><div><h2 className="cinema-section-title">{title}</h2>{subtitle && <p className="mt-2 text-sm text-white/50">{subtitle}</p>}</div>{href && <Link href={href} className="shrink-0 text-sm font-semibold text-[#E50914] transition hover:text-white">View More <span aria-hidden="true">→</span></Link>}</div>;
 }
 
 function CardRow({ entries, onExplainerClick, ranked = false }: { entries: CatalogEntry[]; onExplainerClick?: (name: string) => void; ranked?: boolean }) {
-  if (!entries.length) return <p className="home-empty">No titles available in this collection yet.</p>;
-  return <div className="home-card-row">{entries.map(({ type, item }, index) => <div className="home-card-slot" key={`${type}-${item.id}`}>{ranked && <span className="home-rank" aria-label={`Rank ${index + 1}`}>{index + 1}</span>}<MovieCard title={item.title} year={item.year} rating={item.rating} image={item.image} slug={item.slug} hrefPrefix={type === "series" ? "/series" : "/movies"} explainer={item.explainer} createdAt={item.createdAt} genres={item.genres} partCount={type === "movie" ? item.parts.length : undefined} episodeCount={type === "series" ? (item as HomeSeries).episodeCount : undefined} onExplainerClick={onExplainerClick} /></div>)}</div>;
+  const unique = uniqueEntries(entries);
+  if (!unique.length) return <p className="home-empty">No titles available in this collection yet.</p>;
+  return <div className="home-card-row">{unique.map(({ type, item }, index) => <div className="home-card-slot" key={`${type}-${item.id}`}>{ranked && <span className="home-rank" aria-label={`Rank ${index + 1}`}>{index + 1}</span>}<MovieCard title={item.title} year={item.year} rating={item.rating} image={item.image} slug={item.slug} hrefPrefix={type === "series" ? "/series" : "/movies"} explainer={item.explainer} createdAt={item.createdAt} genres={item.genres} partCount={type === "movie" ? item.parts.length : undefined} episodeCount={type === "series" ? (item as HomeSeries).episodeCount : undefined} onExplainerClick={onExplainerClick} /></div>)}</div>;
 }
 
 export default function HomeClient({ movies, series: seriesSummaries }: HomeClientProps) {
   const [selectedExplainer, setSelectedExplainer] = useState<string | null>(null);
   const allSeries = useMemo(() => seriesSummaries as readonly HomeSeries[], [seriesSummaries]);
   const movieEntries = useMemo(() => movies.map((item) => ({ type: "movie" as const, item })), [movies]);
-  const seriesEntries = useMemo(() => allSeries.map((item) => ({ type: "series" as const, item })), [allSeries]);
-  const allEntries = useMemo(() => [...movieEntries, ...seriesEntries], [movieEntries, seriesEntries]);
+  const seriesEntries = useMemo(() => uniqueEntries(allSeries.map((item) => ({ type: "series" as const, item }))), [allSeries]);
+  const allEntries = useMemo(() => uniqueEntries([...movieEntries, ...seriesEntries]), [movieEntries, seriesEntries]);
   const recent = useMemo(() => newestFirst(allEntries.map((entry) => ({ ...entry, key: `${entry.type}:${entry.item.id}`, createdAt: entry.item.createdAt }))).filter((entry, index, arr) => arr.findIndex((other) => other.key === entry.key) === index).slice(0, 12), [allEntries]);
   const trending = useMemo(() => {
     const featured = allEntries.filter(({ item }) => item.isFeatured);
-    return newestFirst(featured.map((entry) => ({ ...entry, createdAt: entry.item.createdAt }))).slice(0, 12);
+    return newestFirst(featured.map((entry) => ({ ...entry, createdAt: entry.item.createdAt }))).slice(0, 8);
   }, [allEntries]);
   const mostViewed = useMemo(() => newestFirst(movies.filter((movie) => typeof movie.views === "number").map((item) => ({ type: "movie" as const, item, views: item.views!, createdAt: item.createdAt }))).sort((a, b) => b.views - a.views).slice(0, 10), [movies]);
 
@@ -60,13 +71,13 @@ export default function HomeClient({ movies, series: seriesSummaries }: HomeClie
     return [...map.values()].sort((a, b) => b.movies.length - a.movies.length || a.name.localeCompare(b.name));
   }, [movies, allSeries]);
   const activeExplainer = explainers.find((item) => item.key === selectedExplainer);
-  const heroItems = useMemo(() => allEntries.filter(({ item }) => item.isFeatured).slice(0, 8).map(({ type, item }) => ({ ...item, type, language: item.language ?? "", genres: item.genres ?? [] })), [allEntries]);
+  const heroItems = useMemo(() => uniqueEntries(allEntries.filter(({ item }) => item.isFeatured)).slice(0, 8).map(({ type, item }) => ({ ...item, type, language: item.language ?? "", genres: item.genres ?? [] })), [allEntries]);
 
   return <main className="cinema-page min-h-screen text-white">
     <Navbar series={seriesSummaries} />
     <Hero items={heroItems} />
     <div className="home-collections">
-      <section><SectionHeading title="Trending" href="/trending" /><CardRow entries={trending} onExplainerClick={(name) => setSelectedExplainer(normalizeExplainerName(name))} /></section>
+      <section><SectionHeading title="Trending" /><CardRow entries={trending} onExplainerClick={(name) => setSelectedExplainer(normalizeExplainerName(name))} /></section>
       <section><SectionHeading title="Recent" href="/movies" subtitle="The newest uploads across movies and series." /><CardRow entries={recent} onExplainerClick={(name) => setSelectedExplainer(normalizeExplainerName(name))} /></section>
       <section><SectionHeading title="Top 10 Movies Everyone Is Watching This Week" subtitle="Ranked by recorded catalogue views (all time)." /><CardRow entries={mostViewed} ranked onExplainerClick={(name) => setSelectedExplainer(normalizeExplainerName(name))} /></section>
       <section><SectionHeading title="Seasons" href="/series" /><CardRow entries={newestFirst(seriesEntries.map((entry) => ({ ...entry, createdAt: entry.item.createdAt }))).slice(0, 12)} onExplainerClick={(name) => setSelectedExplainer(normalizeExplainerName(name))} /></section>
