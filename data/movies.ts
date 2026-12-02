@@ -14863,6 +14863,30 @@ genres: ["Action"],
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fjuni%2Fmov%2FTHE_MARINE_5_B.mp4"
     }
   ]
+},
+{
+  id: "559",
+  title: "Clayface",
+  slug: "clayface",
+  year: "2026",
+  rating: "",
+  image: "clayface.jpg",
+  description: "Matt Hagen's rise from a Gotham street kid to a Hollywood leading man is cut short when a local crime boss leaves him horribly disfigured. After a cutting-edge treatment restores his appearance, it also affects his grip on reality, sending him down a destructive path of revenge.",
+  language: "Agasobanuye",
+  genres: ["Horror", ],
+  isFeatured: true,
+  createdAt: "2026-12-02",
+  explainer: "Perfect",
+  trailer: "https://www.youtube.com/watch?v=OGO4Mqvo3jI&pp=ygUVdHJhaWxsZXIgY2xheWZhY2UuanBn",
+  parts: [
+    {
+      id: "559-1",
+      partNumber: 1,
+      title: "Clayface",
+      streamUrl: "http://isatafilez.my/files/series/2026/america/perf/movie/CLAY_FACE_2026_perfect.mp4",
+      downloadUrl: "http://isatafilez.my/files/series/2026/america/perf/movie/CLAY_FACE_2026_perfect.mp4"
+    }
+  ]
 }
 
 
