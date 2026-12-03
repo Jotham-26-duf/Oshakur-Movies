@@ -14520,7 +14520,7 @@ genres: ["Action"],
   description: "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to become a Warrior Kid as he enters high school.",
   language: "Agasobanuye",
   genres: ["Action", "Drama"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-11-28",
   explainer: "Rocky kimomo",
   trailer: "https://www.youtube.com/watch?v=CPOpiG5W4K8&pp=ygUed2F5IG9mIHRoZSB3YXJyaW9yIGtpZCB0cmFpbGVy",
@@ -14544,7 +14544,7 @@ genres: ["Action"],
   description: "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
   language: "Agasobanuye",
   genres: ["Action", "Adventure"],
-  isFeatured:true,
+  isFeatured: false,
   createdAt: "2026-11-29",
   explainer: "Perfect",
   trailer: "",
@@ -14788,7 +14788,7 @@ genres: ["Action"],
   description: "The governor of Thrace and his daughter request Hercules, a famous wandering mercenary accompanied by his loyal followers, to help them defeat a cruel warlord. The task is full of pitfalls.",
   language: "Agasobanuye",
   genres: ["Action"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-01",
   explainer: "Gaheza Simba",
   trailer: "",
@@ -14874,7 +14874,7 @@ genres: ["Action"],
   description: "Matt Hagen's rise from a Gotham street kid to a Hollywood leading man is cut short when a local crime boss leaves him horribly disfigured. After a cutting-edge treatment restores his appearance, it also affects his grip on reality, sending him down a destructive path of revenge.",
   language: "Agasobanuye",
   genres: ["Horror", ],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-02",
   explainer: "Perfect",
   trailer: "https://www.youtube.com/watch?v=OGO4Mqvo3jI&pp=ygUVdHJhaWxsZXIgY2xheWZhY2UuanBn",
@@ -14887,8 +14887,57 @@ genres: ["Action"],
       downloadUrl: "http://isatafilez.my/files/series/2026/america/perf/movie/CLAY_FACE_2026_perfect.mp4"
     }
   ]
-}
+},
 
+{
+  id: "560",
+  title: "Murder Game",
+  slug: "murder-game",
+  year: "2026",
+  rating: "",
+  image: "murder-game.jpg",
+  description: "",
+  language: "Agasobanuye",
+  genres: ["Action"],
+  isFeatured: true,
+  createdAt: "2026-12-03",
+  explainer: "Sankara",
+  trailer: "",
+  parts: [
+    {
+      id: "560-1",
+      partNumber: 1,
+      title: "Murder Game",
+      streamUrl: "https://www.mediafire.com/file/cr5r06is6qs8reg/Murder+Game+.mp4/file?action=check",
+      downloadUrl: "https://www.mediafire.com/file/cr5r06is6qs8reg/Murder+Game+.mp4/file?action=check"
+    }
+  ]
+},
+
+{
+  id: "561",
+  title: "The Big Boss",
+  slug: "the-big-boss",
+  year: "1971",
+  rating: "",
+  image: "the-big-boss.jpg",
+  description: "",
+  language: "Agasobanuye",
+  genres: ["Action"],
+  isFeatured: false,
+  createdAt: "2026-12-03",
+  explainer: "YANGA Legend",
+  trailer: "",
+  parts: [
+    {
+      id: "561-1",
+      partNumber: 1,
+      title: "The Big Boss",
+      streamUrl: "https://www.mediafire.com/file/t8m8ae0g9lork9j/The+Big+Boss+Hd.mp4/file?action=check",
+      downloadUrl: "https://www.mediafire.com/file/t8m8ae0g9lork9j/The+Big+Boss+Hd.mp4/file?action=check"
+    }
+  ]
+},
 
 ]
 
