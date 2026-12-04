@@ -14764,7 +14764,7 @@ genres: ["Action"],
   description: "Samson, a Hebrew with extraordinary strength, must use his God-given gift to rally his people to freedom from the evil Philistines.",
   language: "Agasobanuye",
   genres: ["Drama"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-01",
   explainer: "Rocky Kimomo",
   trailer: "https://youtu.be/mSolF3QBVBY?si=4exBIMUqu-U0WwPo",
@@ -14935,6 +14935,30 @@ genres: ["Action"],
       title: "The Big Boss",
       streamUrl: "https://www.mediafire.com/file/t8m8ae0g9lork9j/The+Big+Boss+Hd.mp4/file?action=check",
       downloadUrl: "https://www.mediafire.com/file/t8m8ae0g9lork9j/The+Big+Boss+Hd.mp4/file?action=check"
+    }
+  ]
+},
+{
+  id: "562",
+  title: "Drishyam",
+  slug: "drishyam",
+  year: "2015",
+  rating: "drishyam.jpg",
+  image: "drishyam.jpg",
+  description: "When his family faces criminal charges, a common man uses his street smarts and knowledge of crime films to outsmart the police and protect his loved ones from a complex investigation.",
+  language: "Agasobanuye",
+  genres: ["Crime", "Drama", "Mystery", "Thriller"],
+  isFeatured: true,
+  createdAt: "2026-12-04",
+  explainer: "Rocky",
+  trailer: "https://www.youtube.com/watch?v=BSZZwBaNQAA&pp=ygUMZHJpc2h5YW0uanBn",
+  parts: [
+    {
+      id: "562-1",
+      partNumber: 1,
+      title: "Drishyam",
+      streamUrl: "https://isatafilez.my/files/series/2026/ind/rocky/Drishyam_A.mp4",
+      downloadUrl: "https://isatafilez.my/files/series/2026/ind/rocky/Drishyam_A.mp4"
     }
   ]
 },

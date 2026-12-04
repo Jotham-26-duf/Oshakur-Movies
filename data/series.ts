@@ -21097,7 +21097,7 @@ createdAt: "2026-10-09",
     year: "",
     rating: "",
     image: "shadow-punisher.jpg",
-    isFeatured: true,
+    isFeatured: false,
     createdAt: "2026-11-19",
     description: "Shadow Punisher is an action and thriller series centered on justice, revenge, and the confrontation between those who seek to punish wrongdoing and the forces standing in their way. The story explores conflict, danger, and the consequences of fighting against powerful enemies.",
     language: "",
@@ -22988,7 +22988,7 @@ createdAt: "2026-10-09",
   year: "",
   rating: "",
   image: "criminal-justice.jpg",
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-11-27",
   description: "",
   language: "",
@@ -23145,7 +23145,7 @@ createdAt: "2026-10-09",
   description: "Banshee is an American drama television series set in a small town in Pennsylvania Amish country and features an enigmatic ex-con posing as a murdered sheriff who imposes his own brand of justice while also cooking up plans that serve his own interests.",
   language: "Agasobanuye",
   genres: ["Drama", "Action"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-01",
   explainer: "Pk",
   trailer: "",
@@ -23167,8 +23167,40 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so2ep2.mp4"
     }
   ]
-}
-
+},
+{
+  id: "166",
+  title: "Nocturne",
+  slug: "nocturne",
+  year: "2026",
+  rating: "",
+  image: "nocturne.jpg",
+  description: "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+  language: "Agasobanuye",
+  genres: ["Crime", "Drama", "Mystery", "Thriller"],
+  isFeatured: true,
+  createdAt: "2026-12-04",
+  explainer: "Sikov",
+  trailer: "https://www.youtube.com/watch?v=AaEy1f2Dgys&pp=ygUVbm9jdHVybmUuanBnIHRyYWlsZXIg",
+  episodes: [
+    {
+      id: "166-1",
+      episodeNumber: 1,
+      title: "Nocturne - Episode 1",
+      description: "Nocturne Episode 1",
+      streamUrl: "https://isatafilez.my/files/series/2026/sikov/mi/Nocturne_Ep01.mp4",
+      downloadUrl: "https://isatafilez.my/files/series/2026/sikov/mi/Nocturne_Ep01.mp4"
+    },
+    {
+      id: "166-2",
+      episodeNumber: 2,
+      title: "Nocturne - Episode 2",
+      description: "Nocturne Episode 2",
+      streamUrl: "https://isatafilez.my/files/series/2026/sikov/mi/Nocturne_Ep02.mp4",
+      downloadUrl: "https://isatafilez.my/files/series/2026/sikov/mi/Nocturne_Ep02.mp4"
+    }
+  ]
+},
 
 
 
