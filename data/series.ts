@@ -23211,7 +23211,7 @@ createdAt: "2026-10-09",
   description: "",
   language: "Agasobanuye",
   genres: ["Romance"],
-  isFeatured: 
+  isFeatured: true,
   createdAt: "2026-12-05",
   explainer: "Rocky Kimomo",
   trailer: "",
