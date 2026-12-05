@@ -15072,7 +15072,30 @@ genres: ["Action"],
     }
   ]
 },
-
+{
+  id: "567",
+  title: "Dominique",
+  slug: "dominique",
+  year: "2024",
+  rating: "8.8",
+  image: "dominique.jpg",
+  description: "",
+  language: "Agasobanuye",
+  genres: ["Action"],
+  isFeatured: true,
+  createdAt: "2026-12-05",
+  explainer: "Gaheza",
+  trailer: "https://www.youtube.com/watch?v=61NwM1CSzBE&pp=ygUbZG9taW5pcXVlIG1vaXZlcyB0cmFpbGxsZXIg0gcJCagIAYcqIYzv",
+  parts: [
+    {
+      id: "567-1",
+      partNumber: 1,
+      title: "Dominique",
+      streamUrl: "https://www.mediafire.com/file/5ce2jn8hfv6k1re/oshakurmovies.partyDominique+-+Gaheza.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/5ce2jn8hfv6k1re/oshakurmovies.partyDominique+-+Gaheza.mp4/file"
+    }
+  ]
+},
 
 ]
 

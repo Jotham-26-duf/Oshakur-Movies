@@ -23227,7 +23227,7 @@ createdAt: "2026-10-09",
     {
       id: "167-2",
       episodeNumber: 2,
-      title: "Sisters' Feud - Episode 2",
+      title: "Sisters Feud - Episode 2",
       description: "Sisters' Feud Season 1 Episode 2",
       streamUrl: "https://www.mediafire.com/file/tz9x4qeua52mlic/S01+-+EP02+-+Sisters'+Feud+-+Rocky.mp4/file",
       downloadUrl: "https://www.mediafire.com/file/tz9x4qeua52mlic/S01+-+EP02+-+Sisters'+Feud+-+Rocky.mp4/file"
@@ -23236,7 +23236,7 @@ createdAt: "2026-10-09",
       id: "167-3",
       episodeNumber: 3,
       title: "Sisters' Feud - Episode 3",
-      description: "Sisters' Feud Season 1 Episode 3",
+      description: "Sisters Feud Season 1 Episode 3",
       streamUrl: "https://www.mediafire.com/file/5hqhl18ia3aon7k/oshakurmovies.party+S01+-+EP03+-+Sisters'+Feud+-+Rocky.mp4/file",
       downloadUrl: "https://www.mediafire.com/file/5hqhl18ia3aon7k/oshakurmovies.party+S01+-+EP03+-+Sisters'+Feud+-+Rocky.mp4/file"
     }
