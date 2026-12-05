@@ -15028,7 +15028,7 @@ genres: ["Action"],
 },
 {
   id: "565",
-  title: "Wonder Woman",
+  title: "Wonder Woman 1",
   slug: "wonder-woman",
   year: "2017",
   rating: "7.3",
