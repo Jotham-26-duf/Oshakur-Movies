@@ -14943,11 +14943,11 @@ genres: ["Action"],
   title: "Drishyam",
   slug: "drishyam",
   year: "2015",
-  rating: "drishyam.jpg",
+  rating: "5.9",
   image: "drishyam.jpg",
   description: "When his family faces criminal charges, a common man uses his street smarts and knowledge of crime films to outsmart the police and protect his loved ones from a complex investigation.",
   language: "Agasobanuye",
-  genres: ["Crime", "Drama", "Mystery", "Thriller"],
+  genres: ["Indian"],
   isFeatured: true,
   createdAt: "2026-12-04",
   explainer: "Rocky",
@@ -14962,6 +14962,38 @@ genres: ["Action"],
     }
   ]
 },
+
+{
+  id: "563",
+  title: "Drishyam 2",
+  slug: "drishyam-2",
+  year: "2022",
+  rating: "8.3",
+  image: "drishyam-2.jpg",
+  description: "Seven years after facing traumatic events, the Salgaonkars have moved on with life. However, unforeseen circumstances threaten to bring dark truths to light.",
+  language: "Agasobanuye",
+  genres: ["Indian"],
+  isFeatured: true,
+  createdAt: "2026-12-05",
+  explainer: "Rocky Kimomo",
+  parts: [
+    {
+      id: "563-1",
+      partNumber: 1,
+      title: "Drishyam 2 - Part A",
+      streamUrl: "https://hgcloud.to/2tqjwnrl9n8a",
+      downloadUrl: "https://www.mediafire.com/file/1y8v3d59s43h3ue/DRISHYAM+2.mp4/file"
+    },
+    {
+      id: "563-2",
+      partNumber: 2,
+      title: "Drishyam 2 - Part B",
+      streamUrl: "https://hgcloud.to/y8j5dzx0ku0u",
+      downloadUrl: "https://www.mediafire.com/file/2wu34e85sf85a4n/DRISHYAM+2+B.mp4/file"
+    }
+  ]
+},
+
 
 ]
 
