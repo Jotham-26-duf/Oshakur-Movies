@@ -11039,10 +11039,20 @@ genres: ["Action"],
       {
         id: "415-1",
         partNumber: 1,
-        title: "RUSH HOUR",
+        title: "RUSH HOUR A",
         streamUrl: "https://www.mediafire.com/file/wtbz6zge771no6p/Rush+Hour+3.mp4/file",
         downloadUrl: "https://www.mediafire.com/file/wtbz6zge771no6p/Rush+Hour+3.mp4/file",
       },
+
+  {
+        id: "415-2",
+        partNumber: 2,
+        title: "RUSH HOUR B",
+        streamUrl: " https://www.mediafire.com/file/vltkszs2unccxb1/Rush+Hour+B.mp4/file",
+        downloadUrl: "https://www.mediafire.com/file/vltkszs2unccxb1/Rush+Hour+B.mp4/file",
+      },
+
+     
     ],
   },
   {
@@ -14990,6 +15000,75 @@ genres: ["Action"],
       title: "Drishyam 2 - Part B",
       streamUrl: "https://hgcloud.to/y8j5dzx0ku0u",
       downloadUrl: "https://www.mediafire.com/file/2wu34e85sf85a4n/DRISHYAM+2+B.mp4/file"
+    }
+  ]
+},
+{
+  id: "564",
+  title: "Johnny English 3: Strikes Again",
+  slug: "johnny-english-3-strikes-again",
+  year: "2018",
+  rating: "6.2",
+  image: "johnny-english-3-strikes-again.jpg",
+  description: "After a cyberattack exposes the identities of undercover agents, Johnny English is called out of retirement to find the mastermind behind the attack and save the day.",
+  language: "Agasobanuye",
+  genres: ["Comedy", "Action"],
+  isFeatured: true,
+  createdAt: "2026-12-05",
+  explainer: "Junior Giti",
+  parts: [
+    {
+      id: "564-1",
+      partNumber: 1,
+      title: "Johnny English 3: Strikes Again",
+      streamUrl: "",
+      downloadUrl: "https://www.mediafire.com/file/ehe521iq5n69jy9/www.agasobanuyenow.com+-+Johnny+English+3+Strikes+Again+-+Junior+Giti.mp4/file"
+    }
+  ]
+},
+{
+  id: "565",
+  title: "Wonder Woman",
+  slug: "wonder-woman",
+  year: "2017",
+  rating: "7.3",
+  image: "wonder-woman.jpg",
+  description: "An Amazon princess leaves her sheltered island home to explore the world and discovers her true powers while fighting to stop a devastating war.",
+  language: "Agasobanuye",
+  genres: ["Action", "Adventure", "Fantasy"],
+  isFeatured: false,
+  createdAt: "2026-12-05",
+  explainer: "P.K",
+  parts: [
+    {
+      id: "565-1",
+      partNumber: 1,
+      title: "Wonder Woman",
+      streamUrl: "",
+      downloadUrl: "https://www.mediafire.com/file/ptjc7atb8ouwh9p/www.agasobanuyenow.com+-+Wonder+Woman+1.mp4/file"
+    }
+  ]
+},
+{
+  id: "566",
+  title: "Wonder Woman 2",
+  slug: "wonder-woman",
+  year: "2020",
+  rating: "5.4",
+  image: "wonder-woman-2.jpg",
+  description: "In 1984, Diana Prince faces a powerful new threat when a mysterious wish-granting artifact brings unexpected consequences and puts the world in danger.",
+  language: "Agasobanuye",
+  genres: ["Action", "Adventure", "Fantasy"],
+  isFeatured: true,
+  createdAt: "2026-12-05",
+  explainer: "B The Great",
+  parts: [
+    {
+      id: "566-1",
+      partNumber: 1,
+      title: "Wonder Woman ",
+      streamUrl: "",
+      downloadUrl: "https://www.mediafire.com/file/dacqufuspsf7dih/www.agasobanuyenow.com+-+Wonder+Woman+2.mp4/file"
     }
   ]
 },
