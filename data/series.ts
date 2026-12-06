@@ -7950,7 +7950,7 @@ createdAt: "2026-10-09",
   year: "2005",
   rating: "N/A",
   image: "prison-break.jpg",
-  isFeatured: false,
+  isFeatured: true,
   createdAt: "2026-10-26",
   description:
     "Prison Break Season 1 follows Michael Scofield's plan to break his brother out of prison, presented in Agasobanuye by JUNIOR.",
@@ -20883,7 +20883,7 @@ createdAt: "2026-10-09",
     year: "",
     rating: "",
     image: "senior-high.jpg",
-    isFeatured: true,
+    isFeatured: false,
     createdAt: "2026-11-19",
     description: "Senior High is a drama series exploring the lives of students as they navigate school, friendships, relationships, personal struggles, and unexpected secrets. Their experiences reveal the challenges of growing up and the complicated realities of life in a school community.",
     language: "",
@@ -23242,7 +23242,658 @@ createdAt: "2026-10-09",
     }
   ]
 },
-
+{
+  id: "168",
+  title: "And The Winner Is Love",
+  slug: "and-the-winner-is-love",
+  year: "",
+  rating: "",
+  image: "and-the-winner-is-love.jpg",
+  description: "",
+  language: "Agasobanuye",
+  genres: ["Drama"],
+  isFeatured: false,
+  createdAt: "2026-12-06",
+  explainer: "B The Great",
+  trailer: "https://youtu.be/GJv_qKPK6uA",
+  episodes: [
+    {
+      id: "168-1",
+      episodeNumber: 1,
+      title: "And The Winner Is Love - Episode 1",
+      description: "And The Winner Is Love Season 1 Episode 1",
+      streamUrl: "https://www.mediafire.com/file_premium/ioasfdynpmupu9o/And_The_Winner_Is_Love_01.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/ioasfdynpmupu9o/And_The_Winner_Is_Love_01.mp4/file"
+    },
+    {
+      id: "168-2",
+      episodeNumber: 2,
+      title: "And The Winner Is Love - Episode 2",
+      description: "And The Winner Is Love Season 1 Episode 2",
+      streamUrl: "https://www.mediafire.com/file_premium/z70j33dr9izf8ij/And_The_Winner_Is_Love_02.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/z70j33dr9izf8ij/And_The_Winner_Is_Love_02.mp4/file"
+    },
+    {
+      id: "168-3",
+      episodeNumber: 3,
+      title: "And The Winner Is Love - Episode 3",
+      description: "And The Winner Is Love Season 1 Episode 3",
+      streamUrl: "https://www.mediafire.com/file_premium/7a92wgnwzgrd27q/And_The_Winner_Is_Love_03.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/7a92wgnwzgrd27q/And_The_Winner_Is_Love_03.mp4/file"
+    },
+    {
+      id: "168-4",
+      episodeNumber: 4,
+      title: "And The Winner Is Love - Episode 4",
+      description: "And The Winner Is Love Season 1 Episode 4",
+      streamUrl: "https://www.mediafire.com/file_premium/ful3gvc3lttteqw/And_The_Winner_Is_Love_04.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/ful3gvc3lttteqw/And_The_Winner_Is_Love_04.mp4/file"
+    },
+    {
+      id: "168-5",
+      episodeNumber: 5,
+      title: "And The Winner Is Love - Episode 5",
+      description: "And The Winner Is Love Season 1 Episode 5",
+      streamUrl: "https://www.mediafire.com/file_premium/4elnwg1rx3dtt0a/And_The_Winner_Is_Love_05.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/4elnwg1rx3dtt0a/And_The_Winner_Is_Love_05.mp4/file"
+    },
+    {
+      id: "168-6",
+      episodeNumber: 6,
+      title: "And The Winner Is Love - Episode 6",
+      description: "And The Winner Is Love Season 1 Episode 6",
+      streamUrl: "https://www.mediafire.com/file_premium/4pyp3dw1438l5fe/And_The_Winner_Is_Love_06.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/4pyp3dw1438l5fe/And_The_Winner_Is_Love_06.mp4/file"
+    },
+    {
+      id: "168-7",
+      episodeNumber: 7,
+      title: "And The Winner Is Love - Episode 7",
+      description: "And The Winner Is Love Season 1 Episode 7",
+      streamUrl: "https://www.mediafire.com/file_premium/wp8bt8cstayc87w/And_The_Winner_Is_Love_07.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/wp8bt8cstayc87w/And_The_Winner_Is_Love_07.mp4/file"
+    },
+    {
+      id: "168-8",
+      episodeNumber: 8,
+      title: "And The Winner Is Love - Episode 8",
+      description: "And The Winner Is Love Season 1 Episode 8",
+      streamUrl: "https://www.mediafire.com/file_premium/4rpoxjkjx92vghi/And_The_Winner_Is_Love_08.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/4rpoxjkjx92vghi/And_The_Winner_Is_Love_08.mp4/file"
+    },
+    {
+      id: "168-9",
+      episodeNumber: 9,
+      title: "And The Winner Is Love - Episode 9",
+      description: "And The Winner Is Love Season 1 Episode 9",
+      streamUrl: "https://www.mediafire.com/file_premium/7nngt2kle62hycb/And_The_Winner_Is_Love_09.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/7nngt2kle62hycb/And_The_Winner_Is_Love_09.mp4/file"
+    },
+    {
+      id: "168-10",
+      episodeNumber: 10,
+      title: "And The Winner Is Love - Episode 10",
+      description: "And The Winner Is Love Season 1 Episode 10",
+      streamUrl: "https://www.mediafire.com/file_premium/bguyeqq5j0fofos/And_The_Winner_Is_Love_10.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/bguyeqq5j0fofos/And_The_Winner_Is_Love_10.mp4/file"
+    },
+    {
+      id: "168-11",
+      episodeNumber: 11,
+      title: "And The Winner Is Love - Episode 11",
+      description: "And The Winner Is Love Season 1 Episode 11",
+      streamUrl: "https://www.mediafire.com/file_premium/o9zi7ubr3k0elfm/And_The_Winner_Is_Love_11.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/o9zi7ubr3k0elfm/And_The_Winner_Is_Love_11.mp4/file"
+    },
+    {
+      id: "168-12",
+      episodeNumber: 12,
+      title: "And The Winner Is Love - Episode 12",
+      description: "And The Winner Is Love Season 1 Episode 12",
+      streamUrl: "https://www.mediafire.com/file_premium/me83ztfe3zzaekb/And_The_Winner_Is_Love_12.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/me83ztfe3zzaekb/And_The_Winner_Is_Love_12.mp4/file"
+    },
+    {
+      id: "168-13",
+      episodeNumber: 13,
+      title: "And The Winner Is Love - Episode 13",
+      description: "And The Winner Is Love Season 1 Episode 13",
+      streamUrl: "https://www.mediafire.com/file_premium/r7hr2ra45srnhhv/And_The_Winner_Is_Love_13.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/r7hr2ra45srnhhv/And_The_Winner_Is_Love_13.mp4/file"
+    },
+    {
+      id: "168-14",
+      episodeNumber: 14,
+      title: "And The Winner Is Love - Episode 14",
+      description: "And The Winner Is Love Season 1 Episode 14",
+      streamUrl: "https://www.mediafire.com/file_premium/14e4nz3uo4gdkgw/And_The_Winner_Is_Love_14.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/14e4nz3uo4gdkgw/And_The_Winner_Is_Love_14.mp4/file"
+    },
+    {
+      id: "168-15",
+      episodeNumber: 15,
+      title: "And The Winner Is Love - Episode 15",
+      description: "And The Winner Is Love Season 1 Episode 15",
+      streamUrl: "https://www.mediafire.com/file_premium/s0mxrhwpmywhxay/And_The_Winner_Is_Love_15.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/s0mxrhwpmywhxay/And_The_Winner_Is_Love_15.mp4/file"
+    },
+    {
+      id: "168-16",
+      episodeNumber: 16,
+      title: "And The Winner Is Love - Episode 16",
+      description: "And The Winner Is Love Season 1 Episode 16",
+      streamUrl: "https://www.mediafire.com/file/zhwscgk91wds7bj/And_The_Winner_Is_Love_16.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/zhwscgk91wds7bj/And_The_Winner_Is_Love_16.mp4/file"
+    },
+    {
+      id: "168-17",
+      episodeNumber: 17,
+      title: "And The Winner Is Love - Episode 17",
+      description: "And The Winner Is Love Season 1 Episode 17",
+      streamUrl: "https://www.mediafire.com/file/j69yqw5xrcji75m/And_The_Winner_Is_Love_17.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/j69yqw5xrcji75m/And_The_Winner_Is_Love_17.mp4/file"
+    },
+    {
+      id: "168-18",
+      episodeNumber: 18,
+      title: "And The Winner Is Love - Episode 18",
+      description: "And The Winner Is Love Season 1 Episode 18",
+      streamUrl: "https://www.mediafire.com/file/1m249w42m0vzklu/And_The_Winner_Is_Love_18.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/1m249w42m0vzklu/And_The_Winner_Is_Love_18.mp4/file"
+    },
+    {
+      id: "168-19",
+      episodeNumber: 19,
+      title: "And The Winner Is Love - Episode 19",
+      description: "And The Winner Is Love Season 1 Episode 19",
+      streamUrl: "https://www.mediafire.com/file/kbdm4hhuo3frzkr/And_The_Winner_Is_Love_19.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/kbdm4hhuo3frzkr/And_The_Winner_Is_Love_19.mp4/file"
+    },
+    {
+      id: "168-20",
+      episodeNumber: 20,
+      title: "And The Winner Is Love - Episode 20",
+      description: "And The Winner Is Love Season 1 Episode 20",
+      streamUrl: "https://www.mediafire.com/file/8vplx3armzxg6q7/And_The_Winner_Is_Love_20.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/8vplx3armzxg6q7/And_The_Winner_Is_Love_20.mp4/file"
+    },
+    {
+      id: "168-21",
+      episodeNumber: 21,
+      title: "And The Winner Is Love - Episode 21",
+      description: "And The Winner Is Love Season 1 Episode 21",
+      streamUrl: "https://www.mediafire.com/file/qtv7yrwbyvwdk09/And_The_Winner_Is_Love_21.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/qtv7yrwbyvwdk09/And_The_Winner_Is_Love_21.mp4/file"
+    },
+    {
+      id: "168-22",
+      episodeNumber: 22,
+      title: "And The Winner Is Love - Episode 22",
+      description: "And The Winner Is Love Season 1 Episode 22",
+      streamUrl: "https://www.mediafire.com/file/k3ss5wkthdm4h7l/And_The_Winner_Is_Love_22.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/k3ss5wkthdm4h7l/And_The_Winner_Is_Love_22.mp4/file"
+    },
+    {
+      id: "168-23",
+      episodeNumber: 23,
+      title: "And The Winner Is Love - Episode 23",
+      description: "And The Winner Is Love Season 1 Episode 23",
+      streamUrl: "https://www.mediafire.com/file/459y93k8ed99orr/And_The_Winner_Is_Love_23.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/459y93k8ed99orr/And_The_Winner_Is_Love_23.mp4/file"
+    },
+    {
+      id: "168-24",
+      episodeNumber: 24,
+      title: "And The Winner Is Love - Episode 24",
+      description: "And The Winner Is Love Season 1 Episode 24",
+      streamUrl: "https://www.mediafire.com/file/0udgsmzgdbvbuy6/And_The_Winner_Is_Love_24.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/0udgsmzgdbvbuy6/And_The_Winner_Is_Love_24.mp4/file"
+    },
+    {
+      id: "168-25",
+      episodeNumber: 25,
+      title: "And The Winner Is Love - Episode 25",
+      description: "And The Winner Is Love Season 1 Episode 25",
+      streamUrl: "https://www.mediafire.com/file/s96w6yqgr3xdan4/And_The_Winner_Is_Love_25.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/s96w6yqgr3xdan4/And_The_Winner_Is_Love_25.mp4/file"
+    },
+    {
+      id: "168-26",
+      episodeNumber: 26,
+      title: "And The Winner Is Love - Episode 26",
+      description: "And The Winner Is Love Season 1 Episode 26",
+      streamUrl: "https://www.mediafire.com/file/87b0o4qnxzya6g6/And_The_Winner_Is_Love_26.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/87b0o4qnxzya6g6/And_The_Winner_Is_Love_26.mp4/file"
+    },
+    {
+      id: "168-27",
+      episodeNumber: 27,
+      title: "And The Winner Is Love - Episode 27",
+      description: "And The Winner Is Love Season 1 Episode 27",
+      streamUrl: "https://www.mediafire.com/file/4xs9gsamycassiz/And_The_Winner_Is_Love_27.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/4xs9gsamycassiz/And_The_Winner_Is_Love_27.mp4/file"
+    },
+    {
+      id: "168-28",
+      episodeNumber: 28,
+      title: "And The Winner Is Love - Episode 28",
+      description: "And The Winner Is Love Season 1 Episode 28",
+      streamUrl: "https://www.mediafire.com/file/kukdv85eoz3wmnb/And_The_Winner_Is_Love_28.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/kukdv85eoz3wmnb/And_The_Winner_Is_Love_28.mp4/file"
+    },
+    {
+      id: "168-29",
+      episodeNumber: 29,
+      title: "And The Winner Is Love - Episode 29",
+      description: "And The Winner Is Love Season 1 Episode 29",
+      streamUrl: "https://www.mediafire.com/file/r3d5m8nanb155q2/And_The_Winner_Is_Love_29.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/r3d5m8nanb155q2/And_The_Winner_Is_Love_29.mp4/file"
+    },
+    {
+      id: "168-30",
+      episodeNumber: 30,
+      title: "And The Winner Is Love - Episode 30",
+      description: "And The Winner Is Love Season 1 Episode 30",
+      streamUrl: "https://www.mediafire.com/file/uq8o5b8xa1l0mnt/And_The_Winner_Is_Love_30.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/uq8o5b8xa1l0mnt/And_The_Winner_Is_Love_30.mp4/file"
+    },
+    {
+      id: "168-31",
+      episodeNumber: 31,
+      title: "And The Winner Is Love - Episode 31",
+      description: "And The Winner Is Love Season 1 Episode 31",
+      streamUrl: "https://www.mediafire.com/file/2x8ugfdb2id9vfj/And_The_Winner_Is_Love_31.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/2x8ugfdb2id9vfj/And_The_Winner_Is_Love_31.mp4/file"
+    },
+    {
+      id: "168-32",
+      episodeNumber: 32,
+      title: "And The Winner Is Love - Episode 32",
+      description: "And The Winner Is Love Season 1 Episode 32",
+      streamUrl: "https://www.mediafire.com/file/lt9ooxaxxdsrbbf/And_The_Winner_Is_Love_32.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/lt9ooxaxxdsrbbf/And_The_Winner_Is_Love_32.mp4/file"
+    },
+    {
+      id: "168-33",
+      episodeNumber: 33,
+      title: "And The Winner Is Love - Episode 33",
+      description: "And The Winner Is Love Season 1 Episode 33",
+      streamUrl: "https://www.mediafire.com/file/cgl6n0blmuypnv9/And_The_Winner_Is_Love_33.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/cgl6n0blmuypnv9/And_The_Winner_Is_Love_33.mp4/file"
+    },
+    {
+      id: "168-34",
+      episodeNumber: 34,
+      title: "And The Winner Is Love - Episode 34",
+      description: "And The Winner Is Love Season 1 Episode 34",
+      streamUrl: "https://www.mediafire.com/file/ml31f6yc92zo40q/And_The_Winner_Is_Love_34.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/ml31f6yc92zo40q/And_The_Winner_Is_Love_34.mp4/file"
+    },
+    {
+      id: "168-35",
+      episodeNumber: 35,
+      title: "And The Winner Is Love - Episode 35",
+      description: "And The Winner Is Love Season 1 Episode 35",
+      streamUrl: "https://www.mediafire.com/file/p1zkkk0tnbebccg/And_The_Winner_Is_Love_35.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/p1zkkk0tnbebccg/And_The_Winner_Is_Love_35.mp4/file"
+    },
+    {
+      id: "168-36",
+      episodeNumber: 36,
+      title: "And The Winner Is Love - Episode 36",
+      description: "And The Winner Is Love Season 1 Episode 36",
+      streamUrl: "https://www.mediafire.com/file/5iycrs0j2xoifah/And_The_Winner_Is_Love_36.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/5iycrs0j2xoifah/And_The_Winner_Is_Love_36.mp4/file"
+    },
+    {
+      id: "168-37",
+      episodeNumber: 37,
+      title: "And The Winner Is Love - Episode 37",
+      description: "And The Winner Is Love Season 1 Episode 37",
+      streamUrl: "https://www.mediafire.com/file/o6b5fhck2l8fpk4/And_The_Winner_Is_Love_37.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/o6b5fhck2l8fpk4/And_The_Winner_Is_Love_37.mp4/file"
+    },
+    {
+      id: "168-38",
+      episodeNumber: 38,
+      title: "And The Winner Is Love - Episode 38",
+      description: "And The Winner Is Love Season 1 Episode 38",
+      streamUrl: "https://www.mediafire.com/file/5wyub6cmwmdby0g/And_The_Winner_Is_Love_38.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/5wyub6cmwmdby0g/And_The_Winner_Is_Love_38.mp4/file"
+    },
+    {
+      id: "168-39",
+      episodeNumber: 39,
+      title: "And The Winner Is Love - Episode 39",
+      description: "And The Winner Is Love Season 1 Episode 39",
+      streamUrl: "https://www.mediafire.com/file/i4sjnue9ghc9ey7/And_The_Winner_Is_Love_39.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/i4sjnue9ghc9ey7/And_The_Winner_Is_Love_39.mp4/file"
+    },
+    {
+      id: "168-40",
+      episodeNumber: 40,
+      title: "And The Winner Is Love - Episode 40",
+      description: "And The Winner Is Love Season 1 Episode 40",
+      streamUrl: "https://www.mediafire.com/file/lu3rjom29t1tyln/And_The_Winner_Is_Love_40.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/lu3rjom29t1tyln/And_The_Winner_Is_Love_40.mp4/file"
+    },
+    {
+      id: "168-41",
+      episodeNumber: 41,
+      title: "And The Winner Is Love - Episode 41",
+      description: "And The Winner Is Love Season 1 Episode 41",
+      streamUrl: "https://www.mediafire.com/file/r2s45w9wcmof5uc/And_The_Winner_Is_Love_41.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/r2s45w9wcmof5uc/And_The_Winner_Is_Love_41.mp4/file"
+    },
+    {
+      id: "168-42",
+      episodeNumber: 42,
+      title: "And The Winner Is Love - Episode 42",
+      description: "And The Winner Is Love Season 1 Episode 42",
+      streamUrl: "https://www.mediafire.com/file/khunhqivvtfxaws/And_The_Winner_Is_Love_42.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/khunhqivvtfxaws/And_The_Winner_Is_Love_42.mp4/file"
+    },
+    {
+      id: "168-43",
+      episodeNumber: 43,
+      title: "And The Winner Is Love - Episode 43",
+      description: "And The Winner Is Love Season 1 Episode 43",
+      streamUrl: "https://www.mediafire.com/file/fdp16ysw1ypk1at/And_The_Winner_Is_Love_43.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/fdp16ysw1ypk1at/And_The_Winner_Is_Love_43.mp4/file"
+    },
+    {
+      id: "168-44",
+      episodeNumber: 44,
+      title: "And The Winner Is Love - Episode 44",
+      description: "And The Winner Is Love Season 1 Episode 44",
+      streamUrl: "https://www.mediafire.com/file/4vq9acjkg9zvp9k/And_The_Winner_Is_Love_44.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/4vq9acjkg9zvp9k/And_The_Winner_Is_Love_44.mp4/file"
+    },
+    {
+      id: "168-45",
+      episodeNumber: 45,
+      title: "And The Winner Is Love - Episode 45",
+      description: "And The Winner Is Love Season 1 Episode 45",
+      streamUrl: "https://www.mediafire.com/file/s5a87raoq97izxv/And_The_Winner_Is_Love_45.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/s5a87raoq97izxv/And_The_Winner_Is_Love_45.mp4/file"
+    },
+    {
+      id: "168-46",
+      episodeNumber: 46,
+      title: "And The Winner Is Love - Episode 46",
+      description: "And The Winner Is Love Season 1 Episode 46",
+      streamUrl: "https://www.mediafire.com/file/dkjut2d65p0naxz/And_The_Winner_Is_Love_46.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/dkjut2d65p0naxz/And_The_Winner_Is_Love_46.mp4/file"
+    },
+    {
+      id: "168-47",
+      episodeNumber: 47,
+      title: "And The Winner Is Love - Episode 47",
+      description: "And The Winner Is Love Season 1 Episode 47",
+      streamUrl: "https://www.mediafire.com/file/c10r4f2wd80p4em/And_The_Winner_Is_Love_47.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/c10r4f2wd80p4em/And_The_Winner_Is_Love_47.mp4/file"
+    },
+    {
+      id: "168-48",
+      episodeNumber: 48,
+      title: "And The Winner Is Love - Episode 48",
+      description: "And The Winner Is Love Season 1 Episode 48",
+      streamUrl: "https://www.mediafire.com/file/haznis1kqqxhxlr/And_The_Winner_Is_Love_48.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/haznis1kqqxhxlr/And_The_Winner_Is_Love_48.mp4/file"
+    }
+  ]
+},
+{
+  id: "169",
+  title: "The Wolf",
+  slug: "the-wolf",
+  year: "2024",
+  rating: "",
+  image: "the-wolf.jpg",
+  description: "Towards the end of the Tang Dynasty, Zhu Wen usurps the throne and establishes the Liang Kingdom. A boy from the wild is rescued by Zhu Wen, who adopts him as a son and renames him Zhu Youwen. Ten years later, Zhu Youwen becomes the Prince of Bo and falls in love with Zhaixing, the daughter of a governor. Despite his status, Zhaixing discovers his kindness and righteousness, and the two become caught in a struggle for power.",
+  language: "Agasobanuye",
+  genres: [ "Drama"],
+  isFeatured: true,
+  createdAt: "2026-12-06",
+  explainer: "B The Great",
+  trailer: "",
+  episodes: [
+    {
+      id: "169-1",
+      episodeNumber: 1,
+      title: "The Wolf - Episodes 1-10",
+      description: "The Wolf Episodes 1-10",
+      streamUrl: "https://www.mediafire.com/folder/vollw6gvn9u9jwn,fyb7id180q9ivc1,3tk3a8gmzkrh0nt,aa820l4ubtk0rbl,iigj27jop2d4a1s,1c45morvnlun6vc,92pmta50p20b2oi,9waf4oqny74t366,m8ky3okrdppey4k,qrtmq3svr8sv7pn/shared",
+      downloadUrl: "https://www.mediafire.com/folder/vollw6gvn9u9jwn,fyb7id180q9ivc1,3tk3a8gmzkrh0nt,aa820l4ubtk0rbl,iigj27jop2d4a1s,1c45morvnlun6vc,92pmta50p20b2oi,9waf4oqny74t366,m8ky3okrdppey4k,qrtmq3svr8sv7pn/shared"
+    },
+    {
+      id: "169-11",
+      episodeNumber: 11,
+      title: "The Wolf - Episodes 11-20",
+      description: "The Wolf Episodes 11-20",
+      streamUrl: "https://www.mediafire.com/folder/fktcvzawhhwg99j,eaz5g3n3lba78xv,wraa9lga92jm9nr,i2jjmfqpcd4n37b,nxv78f6yjmyvviw,29rkgwjxopqh9sw,i0vj8o8qwm5tguu,c43i69g6ehki9oq,sh2jri8cwg7iupa,jqptu5ph6awea07/shared",
+      downloadUrl: "https://www.mediafire.com/folder/fktcvzawhhwg99j,eaz5g3n3lba78xv,wraa9lga92jm9nr,i2jjmfqpcd4n37b,nxv78f6yjmyvviw,29rkgwjxopqh9sw,i0vj8o8qwm5tguu,c43i69g6ehki9oq,sh2jri8cwg7iupa,jqptu5ph6awea07/shared"
+    },
+    {
+      id: "169-21",
+      episodeNumber: 21,
+      title: "The Wolf - Episodes 21-30",
+      description: "The Wolf Episodes 21-30",
+      streamUrl: "https://www.mediafire.com/folder/bg2auex5ov9zol5,jandwo3tx3n7c4l,nriyn2dblx41wzw,skk4wgqs49u5qou,lyma1cleujsj2h3,15jrdqzydbwt0uw,n4lmh3sbo6gzyhj,9jn285qtnvlxlw7,pacmaypx2f37j1t,sztg49mya0q7ur9/shared",
+      downloadUrl: "https://www.mediafire.com/folder/bg2auex5ov9zol5,jandwo3tx3n7c4l,nriyn2dblx41wzw,skk4wgqs49u5qou,lyma1cleujsj2h3,15jrdqzydbwt0uw,n4lmh3sbo6gzyhj,9jn285qtnvlxlw7,pacmaypx2f37j1t,sztg49mya0q7ur9/shared"
+    },
+    {
+      id: "169-31",
+      episodeNumber: 31,
+      title: "The Wolf - Episodes 31-40",
+      description: "The Wolf Episodes 31-40",
+      streamUrl: "https://www.mediafire.com/folder/ysufxiywcfsvltw,9oplkjyfdo4ev3s,5pfnbxvf5wz6ujd,u2r2ehnl34arbhu,groz3l1elmzitn2,sx8frpoydy0erzf,lclrd354y1mi7pz,r57u2sq5wbqyffa,o5xpne8jjs3ey94,7ubytw5lzi8skmj/shared",
+      downloadUrl: "https://www.mediafire.com/folder/ysufxiywcfsvltw,9oplkjyfdo4ev3s,5pfnbxvf5wz6ujd,u2r2ehnl34arbhu,groz3l1elmzitn2,sx8frpoydy0erzf,lclrd354y1mi7pz,r57u2sq5wbqyffa,o5xpne8jjs3ey94,7ubytw5lzi8skmj/shared"
+    },
+    {
+      id: "169-41",
+      episodeNumber: 41,
+      title: "The Wolf - Episodes 41-49 (Final)",
+      description: "The Wolf Episodes 41-49",
+      streamUrl: "https://www.mediafire.com/folder/mqdsoozl38yur4g,jobshihyc65wev5,o7c59lhk6nhnadw,5ddp4l8kkcvcvfv,l4wh12ch2c3u5sh,h9778j0d2e0oj15,vmlz2ap92pflwar,pwrdeymrwxdvzkn,1jbjxc4koqarjt6/shared",
+      downloadUrl: "https://www.mediafire.com/folder/mqdsoozl38yur4g,jobshihyc65wev5,o7c59lhk6nhnadw,5ddp4l8kkcvcvfv,l4wh12ch2c3u5sh,h9778j0d2e0oj15,vmlz2ap92pflwar,pwrdeymrwxdvzkn,1jbjxc4koqarjt6/shared"
+    }
+  ]
+},
+{
+  id: "170",
+  title: "Handsome Siblings",
+  slug: "handsome-siblings",
+  year: "2020",
+  rating: "",
+  image: "handsome-siblings.jpg",
+  description: "Clashing martial arts twins face relentless villains, thorny romance and brotherly rivalry as their troubled pasts catch up to them.",
+  language: "Agasobanuye",
+  genres: ["Action", "Romance", "Drama"],
+  isFeatured: true,
+  createdAt: "2026-12-06",
+  explainer: "B The Great",
+  trailer: "",
+  episodes: [
+    {
+      id: "170-1",
+      episodeNumber: 1,
+      title: "Handsome Siblings - Episode 1",
+      description: "Handsome Siblings Season 1 Episode 1",
+      streamUrl: "https://www.mediafire.com/file_premium/6vxyiji4ugurbm4/Handsome_Siblings_01.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/6vxyiji4ugurbm4/Handsome_Siblings_01.mp4/file"
+    },
+    {
+      id: "170-2",
+      episodeNumber: 2,
+      title: "Handsome Siblings - Episode 2",
+      description: "Handsome Siblings Season 1 Episode 2",
+      streamUrl: "https://www.mediafire.com/file_premium/9rt3psxroct8yv8/Handsome_Siblings_02.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/9rt3psxroct8yv8/Handsome_Siblings_02.mp4/file"
+    },
+    {
+      id: "170-3",
+      episodeNumber: 3,
+      title: "Handsome Siblings - Episode 3",
+      description: "Handsome Siblings Season 1 Episode 3",
+      streamUrl: "https://www.mediafire.com/file_premium/bpzh6s6xhzo4kj3/Handsome_Siblings_03.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/bpzh6s6xhzo4kj3/Handsome_Siblings_03.mp4/file"
+    },
+    {
+      id: "170-4",
+      episodeNumber: 4,
+      title: "Handsome Siblings - Episode 4",
+      description: "Handsome Siblings Season 1 Episode 4",
+      streamUrl: "https://www.mediafire.com/file_premium/05r5udtp6bremyq/Handsome_Siblings_04.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/05r5udtp6bremyq/Handsome_Siblings_04.mp4/file"
+    },
+    {
+      id: "170-5",
+      episodeNumber: 5,
+      title: "Handsome Siblings - Episode 5",
+      description: "Handsome Siblings Season 1 Episode 5",
+      streamUrl: "https://www.mediafire.com/file_premium/2y7c6sdlqbem5du/Handsome_Siblings_05.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/2y7c6sdlqbem5du/Handsome_Siblings_05.mp4/file"
+    },
+    {
+      id: "170-6",
+      episodeNumber: 6,
+      title: "Handsome Siblings - Episode 6",
+      description: "Handsome Siblings Season 1 Episode 6",
+      streamUrl: "https://www.mediafire.com/file_premium/vkuvv8c9uyw4zgs/Handsome_Siblings_06.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/vkuvv8c9uyw4zgs/Handsome_Siblings_06.mp4/file"
+    },
+    {
+      id: "170-7",
+      episodeNumber: 7,
+      title: "Handsome Siblings - Episode 7",
+      description: "Handsome Siblings Season 1 Episode 7",
+      streamUrl: "https://www.mediafire.com/file_premium/r9wyvlelhc9sjnu/Handsome_Siblings_07.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/r9wyvlelhc9sjnu/Handsome_Siblings_07.mp4/file"
+    },
+    {
+      id: "170-8",
+      episodeNumber: 8,
+      title: "Handsome Siblings - Episode 8",
+      description: "Handsome Siblings Season 1 Episode 8",
+      streamUrl: "https://www.mediafire.com/file_premium/iyean4m9kicwvqy/Handsome_Siblings_08.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/iyean4m9kicwvqy/Handsome_Siblings_08.mp4/file"
+    },
+    {
+      id: "170-9",
+      episodeNumber: 9,
+      title: "Handsome Siblings - Episode 9",
+      description: "Handsome Siblings Season 1 Episode 9",
+      streamUrl: "https://www.mediafire.com/file_premium/dqmjdbru50vsgwb/Handsome_Siblings_09.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/dqmjdbru50vsgwb/Handsome_Siblings_09.mp4/file"
+    },
+    {
+      id: "170-10",
+      episodeNumber: 10,
+      title: "Handsome Siblings - Episode 10",
+      description: "Handsome Siblings Season 1 Episode 10",
+      streamUrl: "https://www.mediafire.com/file_premium/vvkxzzut2adpawv/Handsome_Siblings_10.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file_premium/vvkxzzut2adpawv/Handsome_Siblings_10.mp4/file"
+    }
+  ]
+},
+{
+  id: "171",
+  title: "Agent from Above",
+  slug: "agent-from-above",
+  year: "2026",
+  rating: "",
+  image: "agent-from-above.jpg",
+  description: "Bound by a deity's pact, Han Chieh fights demons on Earth. When he uncovers an old enemy's plan for a second invasion, he must fight to save humanity.",
+  language: "Agasobanuye",
+  genres: ["Action", "Fantasy", "Drama"],
+  isFeatured: true,
+  createdAt: "2026-12-06",
+  explainer: "Perfect",
+  trailer: "",
+  episodes: [
+    {
+      id: "171-1",
+      episodeNumber: 1,
+      title: "Agent from Above - Episode 1",
+      description: "Agent from Above Episode 1",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_1.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_1.mp4"
+    },
+    {
+      id: "171-2",
+      episodeNumber: 2,
+      title: "Agent from Above - Episode 2A",
+      description: "Agent from Above Episode 2A",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_2A.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_2A.mp4"
+    },
+    {
+      id: "171-3",
+      episodeNumber: 3,
+      title: "Agent from Above - Episode 2B",
+      description: "Agent from Above Episode 2B",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_2B.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_2B.mp4"
+    },
+    {
+      id: "171-4",
+      episodeNumber: 4,
+      title: "Agent from Above - Episode 3",
+      description: "Agent from Above Episode 3",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_3.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_3.mp4"
+    },
+    {
+      id: "171-5",
+      episodeNumber: 5,
+      title: "Agent from Above - Episode 4",
+      description: "Agent from Above Episode 4",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_Frpom_The_Above_4.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_Frpom_The_Above_4.mp4"
+    },
+    {
+      id: "171-6",
+      episodeNumber: 6,
+      title: "Agent from Above - Episode 5",
+      description: "Agent from Above Episode 5",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_5.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_5.mp4"
+    },
+    {
+      id: "171-7",
+      episodeNumber: 7,
+      title: "Agent from Above - Episode 6",
+      description: "Agent from Above Episode 6",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_6.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_6.mp4"
+    },
+    {
+      id: "171-8",
+      episodeNumber: 8,
+      title: "Agent from Above - Episode 7",
+      description: "Agent from Above Episode 7",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_7.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_7.mp4"
+    },
+    {
+      id: "171-9",
+      episodeNumber: 9,
+      title: "Agent from Above - Episode 8A final",
+      description: "Agent from Above Episode 8A final",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_8A_Final.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_8A_Final.mp4"
+    },
+    {
+      id: "171-10",
+      episodeNumber: 10,
+      title: "Agent from Above - Episode 8B final",
+      description: "Agent from Above Episode 8B final",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_8B_Final.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_8B_Final.mp4"
+    }
+  ]
+},
 
 
 
