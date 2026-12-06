@@ -1666,6 +1666,9 @@
     <loc>https://oshakurmovies.party/movies/wonder-woman</loc>
   </url>
   <url>
+    <loc>https://oshakurmovies.party/movies/dominique</loc>
+  </url>
+  <url>
     <loc>https://oshakurmovies.party/series/beauty-in-black</loc>
   </url>
   <url>
@@ -2195,5 +2198,8 @@
   </url>
   <url>
     <loc>https://oshakurmovies.party/series/nocturne</loc>
+  </url>
+  <url>
+    <loc>https://oshakurmovies.party/series/sisters-feud</loc>
   </url>
 </urlset>

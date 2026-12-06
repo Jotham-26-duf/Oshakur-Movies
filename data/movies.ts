@@ -14909,7 +14909,7 @@ genres: ["Action"],
   description: "",
   language: "Agasobanuye",
   genres: ["Action"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-03",
   explainer: "Sankara",
   trailer: "",
@@ -14958,7 +14958,7 @@ genres: ["Action"],
   description: "When his family faces criminal charges, a common man uses his street smarts and knowledge of crime films to outsmart the police and protect his loved ones from a complex investigation.",
   language: "Agasobanuye",
   genres: ["Indian"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-04",
   explainer: "Rocky",
   trailer: "https://www.youtube.com/watch?v=BSZZwBaNQAA&pp=ygUMZHJpc2h5YW0uanBn",
@@ -15096,7 +15096,61 @@ genres: ["Action"],
     }
   ]
 },
-
+{
+  id: "567",
+  title: "Hi-Five",
+  slug: "hi-five",
+  year: "2025",
+  rating: "",
+  image: "hi-five.jpg",
+  description: "After receiving organs from a mysterious donor, five ordinary people gain incredible powers and team up as HI-FIVE to stop a power-hungry cult leader from absorbing their abilities for godlike domination.",
+  language: "Korean",
+  genres: ["Action"],
+  isFeatured: true,
+  createdAt: "2026-12-06T10:00:00.000Z",
+  explainer: "PERFECT",
+  trailer: "",
+  parts: [
+    {
+      id: "567-1",
+      partNumber: 1,
+      title: "Hi-Five",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Fperf%2FHigh_Five_2026_Perfect.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Fperf%2FHigh_Five_2026_Perfect.mp4"
+    }
+  ]
+},
+{
+  id: "568",
+  title: "Detective Chen",
+  slug: "detective-chen",
+  year: "2022",
+  rating: "",
+  image: "detective-chen.jpg",
+  description: "A rookie Shanghai police captain disguises himself as a student to investigate a murder at a local high school. However, he hates studying and must juggle homework with solving the crime.",
+  language: "Chinese",
+  genres: ["Drama"],
+  isFeatured: true,
+  createdAt: "2026-12-06T10:00:00.000Z",
+  explainer: "PERFECT",
+  trailer: "",
+  parts: [
+    {
+      id: "568-1",
+      partNumber: 1,
+      title: "Detective Chen - Part A",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Fperf%2FDetective_Chen_A_2026.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Fperf%2FDetective_Chen_A_2026.mp4"
+    },
+    {
+      id: "568-2",
+      partNumber: 2,
+      title: "Detective Chen - Part B",
+      streamUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Fperf%2FDetective_Chen_B_2026.mp4",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Fperf%2FDetective_Chen_B_2026.mp4"
+    }
+  ]
+},
 ]
 
 
