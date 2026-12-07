@@ -15013,7 +15013,7 @@ genres: ["Action"],
   description: "After a cyberattack exposes the identities of undercover agents, Johnny English is called out of retirement to find the mastermind behind the attack and save the day.",
   language: "Agasobanuye",
   genres: ["Comedy", "Action"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-05",
   explainer: "Junior Giti",
   parts: [
@@ -15059,7 +15059,7 @@ genres: ["Action"],
   description: "In 1984, Diana Prince faces a powerful new threat when a mysterious wish-granting artifact brings unexpected consequences and puts the world in danger.",
   language: "Agasobanuye",
   genres: ["Action", "Adventure", "Fantasy"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-05",
   explainer: "B The Great",
   parts: [
@@ -15082,7 +15082,7 @@ genres: ["Action"],
   description: "",
   language: "Agasobanuye",
   genres: ["Action"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-05",
   explainer: "Gaheza",
   trailer: "https://www.youtube.com/watch?v=61NwM1CSzBE&pp=ygUbZG9taW5pcXVlIG1vaXZlcyB0cmFpbGxsZXIg0gcJCagIAYcqIYzv",
@@ -15106,7 +15106,7 @@ genres: ["Action"],
   description: "After receiving organs from a mysterious donor, five ordinary people gain incredible powers and team up as HI-FIVE to stop a power-hungry cult leader from absorbing their abilities for godlike domination.",
   language: "Korean",
   genres: ["Action"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-06T10:00:00.000Z",
   explainer: "PERFECT",
   trailer: "",
@@ -15151,6 +15151,39 @@ genres: ["Action"],
     }
   ]
 },
+
+{
+  id: "569",
+  title: "Drishyam 3",
+  slug: "drishyam-3",
+  year: "2026",
+  rating: "",
+  image: "drishyam-3.jpg",
+  description: "To protect his family and their dark secret, Georgekutty faces an organized new threat. As walls close in and cracks widen, how much more is he willing to sacrifice?",
+  language: "Malayalam",
+  genres: ["Indian"],
+  isFeatured: true,
+  createdAt: "2026-12-07T10:00:00.000Z",
+  explainer: "Rocky  Kimomo",
+  trailer: "https://www.youtube.com/watch?v=IqdYzKAD4zs&pp=ygUOZHJpc2h5YW0tMy5qcGc%3D",
+  parts: [
+    {
+      id: "569-1",
+      partNumber: 1,
+      title: "Drishyam 3 - Part 1",
+      streamUrl: "https://drive.google.com/file/d/1PviSGYgWXg3UliiRrCbBH-JPNAmubWjg/view?usp=drivesdk",
+      downloadUrl: "https://drive.google.com/file/d/1PviSGYgWXg3UliiRrCbBH-JPNAmubWjg/view?usp=drivesdk"
+    },
+    {
+      id: "569-2",
+      partNumber: 2,
+      title: "Drishyam 3 - Part 2",
+      streamUrl: "https://drive.google.com/file/d/1odCZdHDS0AKktmhIRinonsKomNzdgHEv/view",
+      downloadUrl: "https://drive.google.com/file/d/1odCZdHDS0AKktmhIRinonsKomNzdgHEv/view"
+    }
+  ]
+},
+
 ]
 
 
