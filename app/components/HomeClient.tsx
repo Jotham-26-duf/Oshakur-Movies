@@ -29,7 +29,9 @@ function newestFirst<T extends { createdAt: string }>(items: readonly T[]) {
 function uniqueEntries(entries: readonly CatalogEntry[]) {
   const seen = new Set<string>();
   return entries.filter(({ type, item }) => {
-    const identity = `${type}:${item.id}`;
+    const identity = type === "series"
+      ? `series:${item.id}:${item.slug}`
+      : `movie:${item.id}`;
     if (seen.has(identity)) return false;
     seen.add(identity);
     return true;
@@ -43,7 +45,7 @@ function SectionHeading({ title, href, subtitle }: { title: string; href?: strin
 function CardRow({ entries, onExplainerClick, ranked = false }: { entries: CatalogEntry[]; onExplainerClick?: (name: string) => void; ranked?: boolean }) {
   const unique = uniqueEntries(entries);
   if (!unique.length) return <p className="home-empty">No titles available in this collection yet.</p>;
-  return <div className="home-card-row">{unique.map(({ type, item }, index) => <div className="home-card-slot" key={`${type}-${item.id}`}>{ranked && <span className="home-rank" aria-label={`Rank ${index + 1}`}>{index + 1}</span>}<MovieCard title={item.title} year={item.year} rating={item.rating} image={item.image} slug={item.slug} hrefPrefix={type === "series" ? "/series" : "/movies"} explainer={item.explainer} createdAt={item.createdAt} genres={item.genres} partCount={type === "movie" ? item.parts.length : undefined} episodeCount={type === "series" ? (item as HomeSeries).episodeCount : undefined} onExplainerClick={onExplainerClick} /></div>)}</div>;
+  return <div className="home-card-row">{unique.map(({ type, item }, index) => <div className="home-card-slot" key={type === "series" ? `series-${item.id}-${item.slug}` : `movie-${item.id}`}>{ranked && <span className="home-rank" aria-label={`Rank ${index + 1}`}>{index + 1}</span>}<MovieCard title={item.title} year={item.year} rating={item.rating} image={item.image} slug={item.slug} hrefPrefix={type === "series" ? "/series" : "/movies"} explainer={item.explainer} createdAt={item.createdAt} genres={item.genres} partCount={type === "movie" ? item.parts.length : undefined} episodeCount={type === "series" ? (item as HomeSeries).episodeCount : undefined} onExplainerClick={onExplainerClick} /></div>)}</div>;
 }
 
 export default function HomeClient({ movies, series: seriesSummaries }: HomeClientProps) {
@@ -52,7 +54,7 @@ export default function HomeClient({ movies, series: seriesSummaries }: HomeClie
   const movieEntries = useMemo(() => movies.map((item) => ({ type: "movie" as const, item })), [movies]);
   const seriesEntries = useMemo(() => uniqueEntries(allSeries.map((item) => ({ type: "series" as const, item }))), [allSeries]);
   const allEntries = useMemo(() => uniqueEntries([...movieEntries, ...seriesEntries]), [movieEntries, seriesEntries]);
-  const recent = useMemo(() => newestFirst(allEntries.map((entry) => ({ ...entry, key: `${entry.type}:${entry.item.id}`, createdAt: entry.item.createdAt }))).filter((entry, index, arr) => arr.findIndex((other) => other.key === entry.key) === index).slice(0, 12), [allEntries]);
+  const recent = useMemo(() => newestFirst(allEntries.map((entry) => ({ ...entry, key: entry.type === "series" ? `series:${entry.item.id}:${entry.item.slug}` : `movie:${entry.item.id}`, createdAt: entry.item.createdAt }))).filter((entry, index, arr) => arr.findIndex((other) => other.key === entry.key) === index).slice(0, 12), [allEntries]);
   const trending = useMemo(() => {
     const featured = allEntries.filter(({ item }) => item.isFeatured);
     return newestFirst(featured.map((entry) => ({ ...entry, createdAt: entry.item.createdAt }))).slice(0, 8);
@@ -88,7 +90,7 @@ export default function HomeClient({ movies, series: seriesSummaries }: HomeClie
         return <section key={genre}><SectionHeading title={genre} href={`/genre/${GENRE_SLUGS[genre]}`} /><CardRow entries={matches.slice(0, 12)} onExplainerClick={(name) => setSelectedExplainer(normalizeExplainerName(name))} /></section>;
       })}
     </div>
-    {activeExplainer && <div className="fixed inset-0 z-[100] grid place-items-center bg-black/80 p-4" onClick={() => setSelectedExplainer(null)}><section role="dialog" aria-modal="true" aria-label={`${activeExplainer.name} narrator profile`} className="w-full max-w-lg rounded-2xl border border-white/10 bg-[#101010] p-6" onClick={(event) => event.stopPropagation()}><button type="button" className="float-right text-white/60 hover:text-white" onClick={() => setSelectedExplainer(null)} aria-label="Close narrator profile">✕</button><h2 className="text-xl font-bold">{activeExplainer.name}</h2><p className="mt-2 text-sm text-white/60">{activeExplainer.movies.length} associated movies</p><div className="mt-5 max-h-[55vh] space-y-2 overflow-y-auto">{activeExplainer.movies.map((movie) => <Link key={movie.id} href={`/movies/${movie.slug}`} onClick={() => setSelectedExplainer(null)} className="block rounded-lg border border-white/10 p-3 text-sm hover:border-[#E50914]/50">{movie.title}</Link>)}{activeExplainer.series.map((item) => <Link key={item.id} href={`/series/${item.slug}`} onClick={() => setSelectedExplainer(null)} className="block rounded-lg border border-white/10 p-3 text-sm hover:border-[#E50914]/50">{item.title} <span className="text-white/50">(series)</span></Link>)}</div></section></div>}
+    {activeExplainer && <div className="fixed inset-0 z-[100] grid place-items-center bg-black/80 p-4" onClick={() => setSelectedExplainer(null)}><section role="dialog" aria-modal="true" aria-label={`${activeExplainer.name} narrator profile`} className="w-full max-w-lg rounded-2xl border border-white/10 bg-[#101010] p-6" onClick={(event) => event.stopPropagation()}><button type="button" className="float-right text-white/60 hover:text-white" onClick={() => setSelectedExplainer(null)} aria-label="Close narrator profile">✕</button><h2 className="text-xl font-bold">{activeExplainer.name}</h2><p className="mt-2 text-sm text-white/60">{activeExplainer.movies.length} associated movies</p><div className="mt-5 max-h-[55vh] space-y-2 overflow-y-auto">{activeExplainer.movies.map((movie) => <Link key={movie.id} href={`/movies/${movie.slug}`} onClick={() => setSelectedExplainer(null)} className="block rounded-lg border border-white/10 p-3 text-sm hover:border-[#E50914]/50">{movie.title}</Link>)}{activeExplainer.series.map((item) => <Link key={`${item.id}-${item.slug}`} href={`/series/${item.slug}`} onClick={() => setSelectedExplainer(null)} className="block rounded-lg border border-white/10 p-3 text-sm hover:border-[#E50914]/50">{item.title} <span className="text-white/50">(series)</span></Link>)}</div></section></div>}
     <SiteBottom />
   </main>;
 }

@@ -17,7 +17,6 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  const seriesForCount = new Map(series.map((item) => [item.id, item.episodes.length]));
   const websiteJsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -38,7 +37,7 @@ export default function Home() {
         movies={movies}
         series={getSeriesSummaries().map((item) => ({
           ...item,
-          episodeCount: seriesForCount.get(item.id) ?? 0,
+          episodeCount: series.find((entry) => entry.slug === item.slug)?.episodes.length ?? 0,
         }))}
       />
     </>

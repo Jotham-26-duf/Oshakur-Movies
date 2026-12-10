@@ -1309,7 +1309,7 @@ export const series: Series[] = [
         downloadUrl: "https://www.mediafire.com/file/l1mxdb4vsiqdvlb/A_BONA_FIDE_KILLER_EP05_PART_1.mp4/file"
       },
       {
-        id: "150-5",
+        id: "catalog-10-6",
         episodeNumber: 6,
         title: "Episode 6",
         description: "The investigation continues as more secrets begin to emerge.",
@@ -2935,7 +2935,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/6dwidaerm65r2sn/Coven_Academy_S1E4.mp4/file"
       },
       {
-        id: "28-1",
+        id: "catalog-28-1",
         episodeNumber: 1,
         title: "COVEN ACADEMY - Season 1 Episode 1",
         description: "COVEN ACADEMY Season 1 Episode 1. Agasobanuye by Sikov.",
@@ -2943,7 +2943,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fsiko%2FCoven_Academy_S1E1.mp4"
       },
       {
-        id: "28-2",
+        id: "catalog-28-2",
         episodeNumber: 2,
         title: "COVEN ACADEMY - Season 1 Episode 2",
         description: "COVEN ACADEMY Season 1 Episode 2. Agasobanuye by Sikov.",
@@ -2951,7 +2951,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fsiko%2FCoven_Academy_S1E2.mp4"
       },
       {
-        id: "28-3",
+        id: "catalog-28-3",
         episodeNumber: 3,
         title: "COVEN ACADEMY - Season 1 Episode 3",
         description: "COVEN ACADEMY Season 1 Episode 3. Agasobanuye by Sikov.",
@@ -2959,7 +2959,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fsiko%2FCoven_Academy_S1E3.mp4"
       },
       {
-        id: "28-4",
+        id: "catalog-28-4",
         episodeNumber: 4,
         title: "COVEN ACADEMY - Season 1 Episode 4",
         description: "COVEN ACADEMY Season 1 Episode 4. Agasobanuye by Sikov.",
@@ -3069,7 +3069,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/ampj10yp17da4gm/WITCHER_BLOOD_ORGIN_EP1A.mp4/file"
       },
       {
-        id: "30-1",
+        id: "catalog-30-1",
         episodeNumber: 1,
         title: "Episode 1 Part B",
         description: "The Witcher: Blood Origin Season 1, Episode 1 Part B.",
@@ -3077,7 +3077,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/4erhd27squ8zbnq/WITCHER_BLOOD_ORGIN_EP1B.mp4/file"
       },
       {
-        id: "30-1",
+        id: "catalog-30-1x",
         episodeNumber: 1,
         title: "Episode 1 Part C",
         description: "The Witcher: Blood Origin Season 1, Episode 1 Part C.",
@@ -3101,7 +3101,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/801003aojk7io5z/WITCHER_BLOOD_ORGIN_EP3A.mp4/file"
       },
       {
-        id: "30-3",
+        id: "catalog-30-3",
         episodeNumber: 3,
         title: "Episode 3 Part B",
         description: "The Witcher: Blood Origin Season 1, Episode 3 Part B.",
@@ -3635,7 +3635,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file_premium/atk8rs32585goda/GRISSE_1.avi/file"
       },
       {
-        id: "37-1",
+        id: "catalog-37-1",
         episodeNumber: 1,
         title: "Episode 1 Part B",
         description: "Grisse, Episode 1 Part B.",
@@ -3667,7 +3667,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file_premium/vre1q69dsy1orwu/GRISSE_4.avi/file"
       },
       {
-        id: "37-4",
+        id: "catalog-37-4",
         episodeNumber: 4,
         title: "Episode 4 Part B",
         description: "Grisse, Episode 4 Part B.",
@@ -4796,7 +4796,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/x7frx0eyjgbm39q/THE+WORST+OF+EVIL+EP+2A.mp4/file"
       },
       {
-        id: "50-2",
+        id: "catalog-50-2",
         episodeNumber: 2,
         title: "Episode 2B",
         description: "The Worst of Evil, Episode 2, Part B.",
@@ -5006,7 +5006,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/xr4n96zvb9i7vu0/MY+DESKMATE+13+A.mp4/file"
       },
       {
-        id: "51-13",
+        id: "catalog-51-13",
         episodeNumber: 13,
         title: "Episode 13B",
         description: "My Deskmate, Episode 13, Part B.",
@@ -5054,7 +5054,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/jep1r2pe9mz16tj/MY+DESKMATE+18+A.mp4/file"
       },
       {
-        id: "51-18",
+        id: "catalog-51-18",
         episodeNumber: 18,
         title: "Episode 18B",
         description: "My Deskmate, Episode 18, Part B.",
@@ -5070,7 +5070,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/1pchwwy9wq2mvn4/MY_DESKMATE_EP_19_A.mp4/file"
       },
       {
-        id: "51-19",
+        id: "catalog-51-19",
         episodeNumber: 19,
         title: "Episode 19B",
         description: "My Deskmate, Episode 19, Part B.",
@@ -5086,7 +5086,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/lstnytna3siycpe/MY_DESKMATE_EP_20_A.mp4/file"
       },
       {
-        id: "51-20",
+        id: "catalog-51-20",
         episodeNumber: 20,
         title: "Episode 20B",
         description: "My Deskmate, Episode 20, Part B.",
@@ -5102,7 +5102,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/0uycvtj7i99t658/MY+DESKMATE+21+A.mp4/file"
       },
       {
-        id: "51-21",
+        id: "catalog-51-21",
         episodeNumber: 21,
         title: "Episode 21B",
         description: "My Deskmate, Episode 21, Part B.",
@@ -5126,7 +5126,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/fkxp9agrkms8rhw/MY_DESKMATE_23_A.mp4/file"
       },
       {
-        id: "51-23",
+        id: "catalog-51-23",
         episodeNumber: 23,
         title: "Episode 23B",
         description: "My Deskmate, Episode 23, Part B.",
@@ -5436,7 +5436,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/yby9nj2xv0poz2y/FAKE_PROFILE_S02EP10_FINAL.mp4/file"
       },
       {
-        id: "54-1",
+        id: "catalog-54-1",
         episodeNumber: 1,
         title: "Episode 1",
         description: "FAKE PROFILE Season 2, Episode 1, presented by ROCK KIMOMO.",
@@ -5444,7 +5444,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/sjbf3d3woeclwv7/FAKE+PROFILE+S02EP1.mp4/file"
       },
       {
-        id: "54-2",
+        id: "catalog-54-2",
         episodeNumber: 2,
         title: "Episode 2",
         description: "FAKE PROFILE Season 2, Episode 2, presented by ROCK KIMOMO.",
@@ -5452,7 +5452,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/k7ibidx1zj6395n/FAKE+PROFILE+S02E2.mp4/file"
       },
       {
-        id: "54-4",
+        id: "catalog-54-4",
         episodeNumber: 4,
         title: "Episode 4",
         description: "FAKE PROFILE Season 2, Episode 4, presented by ROCK KIMOMO.",
@@ -5460,7 +5460,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/je1lmcrc3wvs73k/FAKE_PROFILE_S02EP4.mp4/file"
       },
       {
-        id: "54-5",
+        id: "catalog-54-5",
         episodeNumber: 5,
         title: "Episode 5",
         description: "FAKE PROFILE Season 2, Episode 5, presented by ROCK KIMOMO.",
@@ -5468,7 +5468,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/yfp3l3og1usla5v/FAKE+PROFILE+S02EP5.mp4/file"
       },
       {
-        id: "54-6",
+        id: "catalog-54-6",
         episodeNumber: 6,
         title: "Episode 6",
         description: "FAKE PROFILE Season 2, Episode 6, presented by ROCK KIMOMO.",
@@ -5476,7 +5476,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/lvnon9o9959zibx/FAKE+PROFILE+S02EP6.mp4/file"
       },
       {
-        id: "54-7",
+        id: "catalog-54-7",
         episodeNumber: 7,
         title: "Episode 7",
         description: "FAKE PROFILE Season 2, Episode 7, presented by ROCK KIMOMO.",
@@ -5484,7 +5484,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/cfxmg85i5em3my1/FAKE+PROFILE+S02E7.mp4/file"
       },
       {
-        id: "54-8",
+        id: "catalog-54-8",
         episodeNumber: 8,
         title: "Episode 8",
         description: "FAKE PROFILE Season 2, Episode 8, presented by ROCK KIMOMO.",
@@ -5492,7 +5492,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/y2h5qsw0x7wkhtj/FAKE_PROFILE_S02EP8_ikora_nezza_ibyuzuye_100%2525_idafite_ibibazo_nkiyabanje.mp4/file"
       },
       {
-        id: "54-9",
+        id: "catalog-54-9",
         episodeNumber: 9,
         title: "Episode 9",
         description: "FAKE PROFILE Season 2, Episode 9, presented by ROCK KIMOMO.",
@@ -5500,7 +5500,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/zefese0kdinufih/FAKE_PROFILE_S02EP9.mp4/file"
       },
       {
-        id: "54-10",
+        id: "catalog-54-10",
         episodeNumber: 10,
         title: "Episode 10 (Finale)",
         description: "FAKE PROFILE Season 2, Episode 10 (Finale), presented by ROCK KIMOMO.",
@@ -7950,7 +7950,7 @@ createdAt: "2026-10-09",
   year: "2005",
   rating: "N/A",
   image: "prison-break.jpg",
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-10-26",
   description:
     "Prison Break Season 1 follows Michael Scofield's plan to break his brother out of prison, presented in Agasobanuye by JUNIOR.",
@@ -8568,7 +8568,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/714r38to3q18v5j/BERLIN_S02E2.mp4/file"
       },
       {
-        id: "80-2",
+        id: "catalog-80-2",
         episodeNumber: 2,
         title: "BERLIN S02 - Episode 2B",
         description: "Berlin Season 2 Episode 2B, Agasobanuye by ROCK KIMOMO.",
@@ -8700,7 +8700,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/lnsov32eye6r16f/Lupin_S01_Ep_01_A.mp4/file"
       },
       {
-        id: "82-1",
+        id: "catalog-82-1",
         episodeNumber: 1,
         title: "LUPIN S01 - Episode 1B",
         description: "Lupin Season 1 Episode 1B, Agasobanuye by ROCK KIMOMO.",
@@ -8774,7 +8774,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/n2hvxnf8ag19yv1/BEAUTY_IN_BLACK_E02_A.mp4/file"
       },
       {
-        id: "83-2",
+        id: "catalog-83-2",
         episodeNumber: 2,
         title: "BEAUTY IN BLACK - Episode 2 Part B",
         description: "Beauty in Black Episode 2 Part B, Agasobanuye by Rock Kimomo.",
@@ -10847,7 +10847,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/7otqaz5mucqv8yj/HONG_GIL_DONG_EP16_A.mp4/file"
       },
       {
-        id: "102-16",
+        id: "catalog-102-16",
         episodeNumber: 16,
         title: "THE REBEL: HONG GIL DONG - Episode 16B",
         description: "THE REBEL: HONG GIL DONG Season 1 Episode 16B.",
@@ -10863,7 +10863,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/v6e8jz5mik0siw7/HONG_GIL_DONG_EP17A.mp4/file"
       },
       {
-        id: "102-17",
+        id: "catalog-102-17",
         episodeNumber: 17,
         title: "THE REBEL: HONG GIL DONG - Episode 17B",
         description: "THE REBEL: HONG GIL DONG Season 1 Episode 17B.",
@@ -10887,7 +10887,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/14axzb5tomqe0ns/HONG_GIL_DONG_EP19A.mp4/file"
       },
       {
-        id: "102-19",
+        id: "catalog-102-19",
         episodeNumber: 19,
         title: "THE REBEL: HONG GIL DONG - Episode 19B",
         description: "THE REBEL: HONG GIL DONG Season 1 Episode 19B.",
@@ -10903,7 +10903,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/gc08rs9u96yxcty/HONG_GIL_DONG_EP20A.mp4/file"
       },
       {
-        id: "102-20",
+        id: "catalog-102-20",
         episodeNumber: 20,
         title: "THE REBEL: HONG GIL DONG - Episode 20B",
         description: "THE REBEL: HONG GIL DONG Season 1 Episode 20B.",
@@ -10919,7 +10919,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/4s0e1n5fbzgs9np/HONG_GIL_DONG_EP21A.mp4/file"
       },
       {
-        id: "102-21",
+        id: "catalog-102-21",
         episodeNumber: 21,
         title: "THE REBEL: HONG GIL DONG - Episode 21B",
         description: "THE REBEL: HONG GIL DONG Season 1 Episode 21B.",
@@ -10935,7 +10935,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/7ssbj5suieozge8/HONG_GIL_DONG_EP22A.mp4/file"
       },
       {
-        id: "102-22",
+        id: "catalog-102-22",
         episodeNumber: 22,
         title: "THE REBEL: HONG GIL DONG - Episode 22B",
         description: "THE REBEL: HONG GIL DONG Season 1 Episode 22B.",
@@ -10951,7 +10951,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/c78ot6eqp9a8ub1/HONG_GIL_DONG_EP23A.mp4/file"
       },
       {
-        id: "102-23",
+        id: "catalog-102-23",
         episodeNumber: 23,
         title: "THE REBEL: HONG GIL DONG - Episode 23B",
         description: "THE REBEL: HONG GIL DONG Season 1 Episode 23B.",
@@ -10991,7 +10991,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/ykz0x29s9ae8h2h/HONG_GIL_DONG_EP27A.mp4/file"
       },
       {
-        id: "102-27",
+        id: "catalog-102-27",
         episodeNumber: 27,
         title: "THE REBEL: HONG GIL DONG - Episode 27B",
         description: "THE REBEL: HONG GIL DONG Season 1 Episode 27B.",
@@ -11007,7 +11007,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/a2nlex27djylz1m/HONG_GIL_DONG_EP28A.mp4/file"
       },
       {
-        id: "102-28",
+        id: "catalog-102-28",
         episodeNumber: 28,
         title: "THE REBEL: HONG GIL DONG - Episode 28B",
         description: "THE REBEL: HONG GIL DONG Season 1 Episode 28B.",
@@ -11023,7 +11023,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/rhgno78173j6szg/HONG_GIL_DONG_EP29C.mp4/file"
       },
       {
-        id: "102-29",
+        id: "catalog-102-29",
         episodeNumber: 29,
         title: "THE REBEL: HONG GIL DONG - Episode 29B",
         description: "THE REBEL: HONG GIL DONG Season 1 Episode 29B.",
@@ -11039,7 +11039,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/qjjcisbfosb9a6j/HONG_GIL_DONG_EP30A_final.mp4/file"
       },
       {
-        id: "102-30",
+        id: "catalog-102-30",
         episodeNumber: 30,
         title: "THE REBEL: HONG GIL DONG - Episode 30B Final",
         description: "THE REBEL: HONG GIL DONG Season 1 Episode 30B Final.",
@@ -12836,7 +12836,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/52hwoixj0jh2ild/salakaar_ep3.mp4/file"
       },
       {
-        id: "119-3",
+        id: "catalog-119-3",
         episodeNumber: 3,
         title: "SALAKAAR - Episode 3 Part B",
         description: "SALAKAAR Episode 3 Part B.",
@@ -13018,7 +13018,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/wj7t71ipqk8r5hj/50_STATES_OF_FRIGHT_HD_EP6_A.mp4/file"
       },
       {
-        id: "121-6",
+        id: "catalog-121-6",
         episodeNumber: 6,
         title: "50 STATES OF FRIGHT - Episode 6 Part B",
         description: "50 STATES OF FRIGHT Episode 6 Part B.",
@@ -13257,7 +13257,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/dn81qhgzuhpj8ks/Lady.Voyeur.S01E10final.mp4/file"
       },
       {
-        id: "123-10",
+        id: "catalog-123-10",
         episodeNumber: 10,
         title: "LADY VOYEUR - Episode 10A",
         description: "LADY VOYEUR Episode 10A.",
@@ -13290,7 +13290,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/004qpj3q9kd0gw9/1.mp4/file"
       },
       {
-        id: "124-1",
+        id: "catalog-124-1",
         episodeNumber: 1,
         title: "LIVE UP TO YOUR NAME - Episode 1 B",
         description: "LIVE UP TO YOUR NAME Episode 1 B.",
@@ -13314,7 +13314,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/rojyj4ukbwd18rk/3a.mp4/file"
       },
       {
-        id: "124-3",
+        id: "catalog-124-3",
         episodeNumber: 3,
         title: "LIVE UP TO YOUR NAME - Episode 3 B",
         description: "LIVE UP TO YOUR NAME Episode 3 B.",
@@ -13346,7 +13346,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/ng5ic7qlnowpnkk/6a.mp4/file"
       },
       {
-        id: "124-6",
+        id: "catalog-124-6",
         episodeNumber: 6,
         title: "LIVE UP TO YOUR NAME - Episode 6 B",
         description: "LIVE UP TO YOUR NAME Episode 6 B.",
@@ -13426,7 +13426,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/z72cifuie94ya13/15.mp4/file"
       },
       {
-        id: "124-15",
+        id: "catalog-124-15",
         episodeNumber: 15,
         title: "LIVE UP TO YOUR NAME - Episode 15 B",
         description: "LIVE UP TO YOUR NAME Episode 15 B.",
@@ -13458,7 +13458,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/32k0vvqz8zt9mfc/18a.mp4/file"
       },
       {
-        id: "124-18",
+        id: "catalog-124-18",
         episodeNumber: 18,
         title: "LIVE UP TO YOUR NAME - Episode 18 B",
         description: "LIVE UP TO YOUR NAME Episode 18 B.",
@@ -13482,7 +13482,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/apq8fd16q00ou83/20A.mp4/file"
       },
       {
-        id: "124-20",
+        id: "catalog-124-20",
         episodeNumber: 20,
         title: "LIVE UP TO YOUR NAME - Episode 20 B",
         description: "LIVE UP TO YOUR NAME Episode 20 B.",
@@ -16060,7 +16060,7 @@ createdAt: "2026-10-09",
         downloadUrl: "http://isatafilez.my/files/series/2026/philipins/nowforever/NOW_AND_FOREVER_EP38.mp4"
       },
       {
-        id: "132-38",
+        id: "catalog-131-38",
         episodeNumber: 38,
         title: "NOW AND FOREVER - Episode 38",
         description: "NOW AND FOREVER Episode 38.",
@@ -18678,7 +18678,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fgreat%2Fwhite%2FREALM_S_NIGHT_RAIN_DL_EP18.mp4"
       },
       {
-        id: "142-15",
+        id: "catalog-141-15",
         episodeNumber: 15,
         title: "REALM'S NIGHT RAIN - Episode 15",
         description: "REALM'S NIGHT RAIN Episode 15.",
@@ -18686,7 +18686,7 @@ createdAt: "2026-10-09",
         downloadUrl: "http://isatafilez.my/files/series/2026/chinese/great/real/REALM_S_NIGHT_RAIN_DL_EP15.mp4"
       },
       {
-        id: "142-16",
+        id: "catalog-141-16",
         episodeNumber: 16,
         title: "REALM'S NIGHT RAIN - Episode 16",
         description: "REALM'S NIGHT RAIN Episode 16.",
@@ -18694,7 +18694,7 @@ createdAt: "2026-10-09",
         downloadUrl: "http://isatafilez.my/files/series/2026/chinese/great/real/REALMS_NIGHT_RAIN_DL_EP16.mp4"
       },
       {
-        id: "142-17",
+        id: "catalog-141-17",
         episodeNumber: 17,
         title: "REALM'S NIGHT RAIN - Episode 17",
         description: "REALM'S NIGHT RAIN Episode 17.",
@@ -18702,7 +18702,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fgreat%2Fwhite%2FREALM_S_NIGHT_RAIN_DL_EP17.mp4"
       },
       {
-        id: "142-18",
+        id: "catalog-141-18",
         episodeNumber: 18,
         title: "REALM'S NIGHT RAIN - Episode 18",
         description: "REALM'S NIGHT RAIN Episode 18.",
@@ -20226,7 +20226,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://mega.nz/file/aGZDmRrY#v-cPWRFi78K-lPEcOOiPgfminacCoOqiZqlXdckRLJQ"
       },
       {
-        id: "154-4",
+        id: "catalog-153-4",
         episodeNumber: 4,
         title: "RAISING DION S1 FINAL AGASOBANUYE - Episode 4B",
         description: "RAISING DION S1 FINAL AGASOBANUYE Episode 4B.",
@@ -20250,7 +20250,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://mega.nz/file/OehhULII#KAF-WHP-v1VhC2H-aDCDJbENwTYU4Y3eni_42GhlSDU"
       },
       {
-        id: "154-6",
+        id: "catalog-153-6",
         episodeNumber: 6,
         title: "RAISING DION S1 FINAL AGASOBANUYE - Episode 6B",
         description: "RAISING DION S1 FINAL AGASOBANUYE Episode 6B.",
@@ -20266,7 +20266,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://mega.nz/file/DLRllJKA#nM9yI6m_tumSxNXbKOSCnL7xi0xugS7libOIy-XuvIw"
       },
       {
-        id: "154-7",
+        id: "catalog-153-7",
         episodeNumber: 7,
         title: "RAISING DION S1 FINAL AGASOBANUYE - Episode 7B",
         description: "RAISING DION S1 FINAL AGASOBANUYE Episode 7B.",
@@ -20282,7 +20282,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://mega.nz/file/Lax0jKyR#7laFZUQ-TzwvZzzEw_3NbL_elJoU9Ux3C4zGgqoKRb4"
       },
       {
-        id: "154-8",
+        id: "catalog-153-8",
         episodeNumber: 8,
         title: "RAISING DION S1 FINAL AGASOBANUYE - Episode 8B",
         description: "RAISING DION S1 FINAL AGASOBANUYE Episode 8B.",
@@ -20298,7 +20298,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://mega.nz/file/qX5zQYyZ#IwM1jWh07PkJmDxbnvO_QSxfeN8Rjikp7k8Cyvi-v6I"
       },
       {
-        id: "154-9",
+        id: "catalog-153-9",
         episodeNumber: 9,
         title: "RAISING DION S1 FINAL AGASOBANUYE - Episode 9B Final",
         description: "RAISING DION S1 FINAL AGASOBANUYE Episode 9B Final.",
@@ -20484,7 +20484,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fgreat%2Fwhite%2FWITHIN_THE_GRIP_EP17.mp4"
       },
       {
-        id: "155-19",
+        id: "catalog-154-19",
         episodeNumber: 19,
         title: "WITHIN THE GRIP - Episode 19",
         description: "WITHIN THE GRIP Episode 19.",
@@ -20492,7 +20492,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fgreat%2Fwhite%2FWITHIN_THE_GRIP_EP19.mp4"
       },
       {
-        id: "155-20",
+        id: "catalog-154-20",
         episodeNumber: 20,
         title: "WITHIN THE GRIP - Episode 20",
         description: "WITHIN THE GRIP Episode 20.",
@@ -20831,7 +20831,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fsav%2Fdavinc%2FDAVINCIS_DEMONS_S2_EP_9A.mp4"
       },
       {
-        id: "159-9",
+        id: "catalog-158-9",
         episodeNumber: 9,
         title: "DA VINCI'S DEMONS - S2 Episode 9B",
         description: "Da Vinci's Demons Season 2 Episode 9B",
@@ -21048,7 +21048,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/850qh0te9zr006r/Me-s1-ep6A.mp4/file"
       },
       {
-        id: "162-6",
+        id: "catalog-161-6",
         episodeNumber: 6,
         title: "ME - S1 Episode 6B",
         description: "Me Season 1 Episode 6B - Part B",
@@ -21072,7 +21072,7 @@ createdAt: "2026-10-09",
         downloadUrl: "https://www.mediafire.com/file/0tmxw9rpy31ti7k/Me-s1-ep9A.mp4/file"
       },
       {
-        id: "162-9",
+        id: "catalog-161-9",
         episodeNumber: 9,
         title: "ME - S1 Episode 9B",
         description: "Me Season 1 Episode 9B - Part B",
@@ -22683,8 +22683,8 @@ createdAt: "2026-10-09",
   ]
 },
 {
-  id: "172",
   title: "CAN'T BUY ME LOVE",
+  id: "196",
   slug: "cant-buy-me-love",
   year: "2023–2024",
   rating: "6.7",
@@ -22698,7 +22698,7 @@ createdAt: "2026-10-09",
   trailer: "",
   episodes: [
     {
-      id: "172-1",
+      id: "catalog-172-1",
       episodeNumber: 1,
       title: "CAN'T BUY ME LOVE Episodes 1-10",
       description: "Episodes 1-10. Aired: 11/20/2024",
@@ -22706,7 +22706,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/folder/ax2k0xm6p1spjx3,j7yz7jtx9u1pa18,rcbabttvkhg8c9u,1yq5z0djkub7nb9,kds3b7mghf06r2m,6rrdbv22zv1hubp,gn92c0etr16btob,ghfoscz60ruwzco,9rmem5m5cy15hvf,te7pi2xv19o0yoe/shared"
     },
     {
-      id: "172-2",
+      id: "catalog-172-11",
       episodeNumber: 11,
       title: "CAN'T BUY ME LOVE Episodes 11-20",
       description: "Episodes 11-20. Aired: 11/20/2024",
@@ -22714,7 +22714,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/folder/7i97vsnxk4i8rhw,ekjguk0ntcok1t6,ndi4efcdfyx70h6,1uhfg9fcd6audfw,q1ntqaukn18yizs,3d5dvqfnavp1pj6,m255o19777uu4da,tfn3f3oudacu4or,6gr0srusnpxv1fr,w0rbyyfjbg98yxq/shared"
     },
     {
-      id: "172-3",
+      id: "catalog-172-21",
       episodeNumber: 21,
       title: "CAN'T BUY ME LOVE Episodes 21-30",
       description: "Episodes 21-30. Aired: 11/20/2024",
@@ -22722,7 +22722,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/folder/410keqoyf66gitq,a1pskq1lc5y68y2,cynfcuzxux0ana3,7hb7y410okswepb,pdkgetnrkan2kr7,bkmp4a7l39q4fqp9,9ygt74jkmoh4o07,4fb0i62gic4l1as,snx2lc6j4hqh39y,4nj1970q7dnqvd9/shared"
     },
     {
-      id: "172-4",
+      id: "catalog-172-31",
       episodeNumber: 31,
       title: "CAN'T BUY ME LOVE Episodes 31-40",
       description: "Episodes 31-40. Aired: 11/20/2024",
@@ -22730,7 +22730,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/folder/3s76ztn2sadyy4d,fe8rmyiewf1fjbq,4tuda20aw53d4dv,toc64bb5ewpz49m,6v9657d7i2y080p,6d8054t02pb0ofb,fcvddfvqyj8v3d2,4sm96dy52dornwt,4zjl6kwrll5z8ky,hyfls285tv3tmgs/shared"
     },
     {
-      id: "172-5",
+      id: "catalog-172-41",
       episodeNumber: 41,
       title: "CAN'T BUY ME LOVE Episodes 41-50",
       description: "Episodes 41-50. Aired: 11/20/2024",
@@ -22738,7 +22738,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/folder/jwhom2sxwca1eds,fbrxi3n7ls4n53p,gurmh24lgsky4xb,0kttdmseepwmrrg,v65fb4vpas77dlb,vfl8hw6m1guxs92,lh3qhtm4j79wf38,y8dx5qtgpwivnzu/shared"
     },
     {
-      id: "172-6",
+      id: "catalog-172-51",
       episodeNumber: 51,
       title: "CAN'T BUY ME LOVE Episodes 51-60",
       description: "Episodes 51-60. Aired: 11/20/2024",
@@ -22746,7 +22746,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/folder/78vj6sb9zsqhjuc,uh8bihzu8pom4nd,g9n9b8wi5ybguz3,7ns47kkolk1ierl,ru37v1gynayutwk,809hcq4ui0vncdn,jszn4qau4anza77,ue6efri82w1dn4n,xjbniyq7ywew40f,nu5qhr6w2mhy3dj/shared"
     },
     {
-      id: "172-7",
+      id: "catalog-172-60",
       episodeNumber: 60,
       title: "CAN'T BUY ME LOVE Episodes 60-70",
       description: "Episodes 60-70. Aired: 11/20/2024",
@@ -22754,7 +22754,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/folder/fg3vkxms1mhe4ex,css9ysr3ml62elo,joaaj8qv32po4rs,ipbhi9mx96znnhs,l26zlsuwcgpyqax,pda8acs9ozm6wtu,9vphx4sdx4cn1ps,k3mbv729ndf3hct,a57z1wganu5h6da,ekp5ebjeaudv262/shared"
     },
     {
-      id: "172-8",
+      id: "catalog-172-71",
       episodeNumber: 71,
       title: "CAN'T BUY ME LOVE Episodes 71-80",
       description: "Episodes 71-80. Aired: 11/20/2024",
@@ -22762,7 +22762,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/folder/yaldhym472qt56q,9z7l5i8o29gfib6,zuhrvvt0sq7m1ox,g2vj4qoab803b55,3zyxo7n6ohi69dd,npdxfyabhnnolmn,di4nhb5yq97r4v3,lut16v2lym3dzye,gu80ujxyops2rc1,jzx4iyg2xg1fsv9/shared"
     },
     {
-      id: "172-9",
+      id: "catalog-172-81",
       episodeNumber: 81,
       title: "CAN'T BUY ME LOVE Episodes 81-90",
       description: "Episodes 81-90. Aired: 11/20/2024",
@@ -22770,7 +22770,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/folder/yaldhym472qt56q,9z7l5i8o29gfib6,zuhrvvt0sq7m1ox,g2vj4qoab803b55,3zyxo7n6ohi69dd,npdxfyabhnnolmn,di4nhb5yq97r4v3,lut16v2lym3dzye,gu80ujxyops2rc1,jzx4iyg2xg1fsv9/shared"
     },
     {
-      id: "172-10",
+      id: "catalog-172-91",
       episodeNumber: 91,
       title: "CAN'T BUY ME LOVE Episodes 91-100",
       description: "Episodes 91-100. Aired: 11/20/2024",
@@ -22778,7 +22778,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/folder/48o4wvlkzg61kj9,j7kdrm9yan899vs,pxda5hy7acd5zm6,k72g39zho67sgjd,5icbpgceqjghu0x,iiqznxjm8bp5zdu,hdfw1x7reoqh0yt,elvneq81ox9k43x,2louzwe658rcezs,qoe5lsvmzzti94y/shared"
     },
     {
-      id: "172-11",
+      id: "catalog-172-101",
       episodeNumber: 101,
       title: "CAN'T BUY ME LOVE Episodes 101-110",
       description: "Episodes 101-110. Aired: 11/20/2024",
@@ -22786,7 +22786,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/folder/rngk8on071zt17m,u3ju8nu3ijmnld1,c0uwxy0tnxeh49q,3ig4n0jt1y4l1yi,men8v80e2oomoue,zkj925nwlf4751r,tz9f1nubon4wjdr,9ylkep1znegs1lp,tg97n7xeaai2oqg,nx85d2ylmxpur1d/shared"
     },
     {
-      id: "172-12",
+      id: "catalog-172-111",
       episodeNumber: 111,
       title: "CAN'T BUY ME LOVE Episodes 111-120",
       description: "Episodes 111-120. Aired: 11/20/2024",
@@ -22794,7 +22794,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/folder/ym923itwvdoei4s,idqcr8ubco7chp7,lmhn63es78mulux,yc5ar4ik8gospmd,noi8c8ncjpv2fk8,14mwov8padh1i1n,8g0pt4dedsmlyi4,jlta9js846dwqcf,quermly75x7wpn4,1entr9izm069y1q/shared"
     },
     {
-      id: "172-13",
+      id: "catalog-172-121",
       episodeNumber: 121,
       title: "CAN'T BUY ME LOVE Episodes 121-130",
       description: "Episodes 121-130. Aired: 11/20/2024",
@@ -22802,7 +22802,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/folder/6jn84ui6fjl9f0d,6my2cgm98s13gfw,joqrv4vxoa7em5i,esn5gm9bh6o2b0z,wekd5k6rzo09i4n,7d2ihglcpggm6th,1qlaxdf9ra9aarj,lcmvresps1yirlw,j33sejjnzulyiuw,cxihv6i364ou526/shared"
     },
     {
-      id: "172-14",
+      id: "catalog-172-131",
       episodeNumber: 131,
       title: "CAN'T BUY ME LOVE Episodes 131-140",
       description: "Episodes 131-140. Aired: 11/20/2024",
@@ -22810,7 +22810,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/folder/woh362ra520clxu,ja23qgbf9jph9f7,4em4g8153v3qjtq,watdhp18xxz67sm,q7w2a5cc3aw8f8y,o9v7vmeh6g7rqah/shared"
     },
     {
-      id: "172-15",
+      id: "catalog-172-141",
       episodeNumber: 141,
       title: "CAN'T BUY ME LOVE Final",
       description: "Final episode. Aired: 11/20/2024",
@@ -22984,7 +22984,7 @@ createdAt: "2026-10-09",
 {
   id: "175",
   title: "CRIMINAL JUSTICE",
-  slug: "criminal-justice",
+  slug: "criminal-justice-2026",
   year: "",
   rating: "",
   image: "criminal-justice.jpg",
@@ -23039,7 +23039,7 @@ createdAt: "2026-10-09",
   ]
 },
 {
-  id: "164",
+  id: "187",
   title: "Banshee",
   slug: "banshee",
   year: "2013",
@@ -23136,7 +23136,7 @@ createdAt: "2026-10-09",
   ]
 },
 {
-  id: "165",
+  id: "188",
   title: "Banshee - S2",
   slug: "banshee-s2",
   year: "2013",
@@ -23151,7 +23151,7 @@ createdAt: "2026-10-09",
   trailer: "",
   episodes: [
     {
-      id: "165-1",
+      id: "catalog-177-1",
       episodeNumber: 1,
       title: "BANSHEE S2 - Episode 1",
       description: "Banshee Season 2 Episode 1",
@@ -23159,7 +23159,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fpk%2Fbody%2Fbanshee_so2ep1.mp4"
     },
     {
-      id: "165-2",
+      id: "catalog-177-2",
       episodeNumber: 2,
       title: "BANSHEE S2 - Episode 2",
       description: "Banshee Season 2 Episode 2",
@@ -23169,7 +23169,7 @@ createdAt: "2026-10-09",
   ]
 },
 {
-  id: "166",
+  id: "189",
   title: "Nocturne",
   slug: "nocturne",
   year: "2026",
@@ -23184,7 +23184,7 @@ createdAt: "2026-10-09",
   trailer: "https://www.youtube.com/watch?v=AaEy1f2Dgys&pp=ygUVbm9jdHVybmUuanBnIHRyYWlsZXIg",
   episodes: [
     {
-      id: "166-1",
+      id: "catalog-178-1",
       episodeNumber: 1,
       title: "Nocturne - Episode 1",
       description: "Nocturne Episode 1",
@@ -23192,7 +23192,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series/2026/sikov/mi/Nocturne_Ep01.mp4"
     },
     {
-      id: "166-2",
+      id: "catalog-178-2",
       episodeNumber: 2,
       title: "Nocturne - Episode 2",
       description: "Nocturne Episode 2",
@@ -23202,7 +23202,7 @@ createdAt: "2026-10-09",
   ]
 },
 {
-  id: "167",
+  id: "190",
   title: "Sisters Feud",
   slug: "sisters-feud",
   year: "",
@@ -23211,13 +23211,13 @@ createdAt: "2026-10-09",
   description: "",
   language: "Agasobanuye",
   genres: ["Romance"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-05",
   explainer: "Rocky Kimomo",
   trailer: "",
   episodes: [
     {
-      id: "167-1",
+      id: "catalog-179-1",
       episodeNumber: 1,
       title: "Sisters' Feud - Episode 1",
       description: "Sisters' Feud Season 1 Episode 1",
@@ -23225,7 +23225,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file/vns3eqzdyu536h6/www.agasobanuyenow.com+-+S01+-+EP01+-+Sisters'+Feud+-+Rocky.mp4/file"
     },
     {
-      id: "167-2",
+      id: "catalog-179-2",
       episodeNumber: 2,
       title: "Sisters Feud - Episode 2",
       description: "Sisters' Feud Season 1 Episode 2",
@@ -23233,7 +23233,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file/tz9x4qeua52mlic/S01+-+EP02+-+Sisters'+Feud+-+Rocky.mp4/file"
     },
       {
-      id: "167-3",
+      id: "catalog-179-3",
       episodeNumber: 3,
       title: "Sisters' Feud - Episode 3",
       description: "Sisters Feud Season 1 Episode 3",
@@ -23243,7 +23243,7 @@ createdAt: "2026-10-09",
   ]
 },
 {
-  id: "168",
+  id: "191",
   title: "And The Winner Is Love",
   slug: "and-the-winner-is-love",
   year: "",
@@ -23258,7 +23258,7 @@ createdAt: "2026-10-09",
   trailer: "https://youtu.be/GJv_qKPK6uA",
   episodes: [
     {
-      id: "168-1",
+      id: "catalog-180-1",
       episodeNumber: 1,
       title: "And The Winner Is Love - Episode 1",
       description: "And The Winner Is Love Season 1 Episode 1",
@@ -23266,7 +23266,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/ioasfdynpmupu9o/And_The_Winner_Is_Love_01.mp4/file"
     },
     {
-      id: "168-2",
+      id: "catalog-180-2",
       episodeNumber: 2,
       title: "And The Winner Is Love - Episode 2",
       description: "And The Winner Is Love Season 1 Episode 2",
@@ -23274,7 +23274,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/z70j33dr9izf8ij/And_The_Winner_Is_Love_02.mp4/file"
     },
     {
-      id: "168-3",
+      id: "catalog-180-3",
       episodeNumber: 3,
       title: "And The Winner Is Love - Episode 3",
       description: "And The Winner Is Love Season 1 Episode 3",
@@ -23282,7 +23282,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/7a92wgnwzgrd27q/And_The_Winner_Is_Love_03.mp4/file"
     },
     {
-      id: "168-4",
+      id: "catalog-180-4",
       episodeNumber: 4,
       title: "And The Winner Is Love - Episode 4",
       description: "And The Winner Is Love Season 1 Episode 4",
@@ -23290,7 +23290,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/ful3gvc3lttteqw/And_The_Winner_Is_Love_04.mp4/file"
     },
     {
-      id: "168-5",
+      id: "catalog-180-5",
       episodeNumber: 5,
       title: "And The Winner Is Love - Episode 5",
       description: "And The Winner Is Love Season 1 Episode 5",
@@ -23298,7 +23298,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/4elnwg1rx3dtt0a/And_The_Winner_Is_Love_05.mp4/file"
     },
     {
-      id: "168-6",
+      id: "catalog-180-6",
       episodeNumber: 6,
       title: "And The Winner Is Love - Episode 6",
       description: "And The Winner Is Love Season 1 Episode 6",
@@ -23306,7 +23306,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/4pyp3dw1438l5fe/And_The_Winner_Is_Love_06.mp4/file"
     },
     {
-      id: "168-7",
+      id: "catalog-180-7",
       episodeNumber: 7,
       title: "And The Winner Is Love - Episode 7",
       description: "And The Winner Is Love Season 1 Episode 7",
@@ -23314,7 +23314,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/wp8bt8cstayc87w/And_The_Winner_Is_Love_07.mp4/file"
     },
     {
-      id: "168-8",
+      id: "catalog-180-8",
       episodeNumber: 8,
       title: "And The Winner Is Love - Episode 8",
       description: "And The Winner Is Love Season 1 Episode 8",
@@ -23322,7 +23322,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/4rpoxjkjx92vghi/And_The_Winner_Is_Love_08.mp4/file"
     },
     {
-      id: "168-9",
+      id: "catalog-180-9",
       episodeNumber: 9,
       title: "And The Winner Is Love - Episode 9",
       description: "And The Winner Is Love Season 1 Episode 9",
@@ -23330,7 +23330,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/7nngt2kle62hycb/And_The_Winner_Is_Love_09.mp4/file"
     },
     {
-      id: "168-10",
+      id: "catalog-180-10",
       episodeNumber: 10,
       title: "And The Winner Is Love - Episode 10",
       description: "And The Winner Is Love Season 1 Episode 10",
@@ -23338,7 +23338,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/bguyeqq5j0fofos/And_The_Winner_Is_Love_10.mp4/file"
     },
     {
-      id: "168-11",
+      id: "catalog-180-11",
       episodeNumber: 11,
       title: "And The Winner Is Love - Episode 11",
       description: "And The Winner Is Love Season 1 Episode 11",
@@ -23346,7 +23346,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/o9zi7ubr3k0elfm/And_The_Winner_Is_Love_11.mp4/file"
     },
     {
-      id: "168-12",
+      id: "catalog-180-12",
       episodeNumber: 12,
       title: "And The Winner Is Love - Episode 12",
       description: "And The Winner Is Love Season 1 Episode 12",
@@ -23354,7 +23354,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/me83ztfe3zzaekb/And_The_Winner_Is_Love_12.mp4/file"
     },
     {
-      id: "168-13",
+      id: "catalog-180-13",
       episodeNumber: 13,
       title: "And The Winner Is Love - Episode 13",
       description: "And The Winner Is Love Season 1 Episode 13",
@@ -23644,7 +23644,7 @@ createdAt: "2026-10-09",
   ]
 },
 {
-  id: "169",
+  id: "192",
   title: "The Wolf",
   slug: "the-wolf",
   year: "2024",
@@ -23659,7 +23659,7 @@ createdAt: "2026-10-09",
   trailer: "",
   episodes: [
     {
-      id: "169-1",
+      id: "catalog-181-1",
       episodeNumber: 1,
       title: "The Wolf - Episodes 1-10",
       description: "The Wolf Episodes 1-10",
@@ -23701,7 +23701,7 @@ createdAt: "2026-10-09",
   ]
 },
 {
-  id: "170",
+  id: "193",
   title: "Handsome Siblings",
   slug: "handsome-siblings",
   year: "2020",
@@ -23716,7 +23716,7 @@ createdAt: "2026-10-09",
   trailer: "",
   episodes: [
     {
-      id: "170-1",
+      id: "catalog-182-1",
       episodeNumber: 1,
       title: "Handsome Siblings - Episode 1",
       description: "Handsome Siblings Season 1 Episode 1",
@@ -23724,7 +23724,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/6vxyiji4ugurbm4/Handsome_Siblings_01.mp4/file"
     },
     {
-      id: "170-2",
+      id: "catalog-182-2",
       episodeNumber: 2,
       title: "Handsome Siblings - Episode 2",
       description: "Handsome Siblings Season 1 Episode 2",
@@ -23732,7 +23732,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/9rt3psxroct8yv8/Handsome_Siblings_02.mp4/file"
     },
     {
-      id: "170-3",
+      id: "catalog-182-3",
       episodeNumber: 3,
       title: "Handsome Siblings - Episode 3",
       description: "Handsome Siblings Season 1 Episode 3",
@@ -23740,7 +23740,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/bpzh6s6xhzo4kj3/Handsome_Siblings_03.mp4/file"
     },
     {
-      id: "170-4",
+      id: "catalog-182-4",
       episodeNumber: 4,
       title: "Handsome Siblings - Episode 4",
       description: "Handsome Siblings Season 1 Episode 4",
@@ -23748,7 +23748,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/05r5udtp6bremyq/Handsome_Siblings_04.mp4/file"
     },
     {
-      id: "170-5",
+      id: "catalog-182-5",
       episodeNumber: 5,
       title: "Handsome Siblings - Episode 5",
       description: "Handsome Siblings Season 1 Episode 5",
@@ -23756,7 +23756,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/2y7c6sdlqbem5du/Handsome_Siblings_05.mp4/file"
     },
     {
-      id: "170-6",
+      id: "catalog-182-6",
       episodeNumber: 6,
       title: "Handsome Siblings - Episode 6",
       description: "Handsome Siblings Season 1 Episode 6",
@@ -23764,7 +23764,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/vkuvv8c9uyw4zgs/Handsome_Siblings_06.mp4/file"
     },
     {
-      id: "170-7",
+      id: "catalog-182-7",
       episodeNumber: 7,
       title: "Handsome Siblings - Episode 7",
       description: "Handsome Siblings Season 1 Episode 7",
@@ -23772,7 +23772,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/r9wyvlelhc9sjnu/Handsome_Siblings_07.mp4/file"
     },
     {
-      id: "170-8",
+      id: "catalog-182-8",
       episodeNumber: 8,
       title: "Handsome Siblings - Episode 8",
       description: "Handsome Siblings Season 1 Episode 8",
@@ -23780,7 +23780,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/iyean4m9kicwvqy/Handsome_Siblings_08.mp4/file"
     },
     {
-      id: "170-9",
+      id: "catalog-182-9",
       episodeNumber: 9,
       title: "Handsome Siblings - Episode 9",
       description: "Handsome Siblings Season 1 Episode 9",
@@ -23788,7 +23788,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/dqmjdbru50vsgwb/Handsome_Siblings_09.mp4/file"
     },
     {
-      id: "170-10",
+      id: "catalog-182-10",
       episodeNumber: 10,
       title: "Handsome Siblings - Episode 10",
       description: "Handsome Siblings Season 1 Episode 10",
@@ -23798,7 +23798,7 @@ createdAt: "2026-10-09",
   ]
 },
 {
-  id: "171",
+  id: "194",
   title: "Agent from Above",
   slug: "agent-from-above",
   year: "2026",
@@ -23813,7 +23813,7 @@ createdAt: "2026-10-09",
   trailer: "",
   episodes: [
     {
-      id: "171-1",
+      id: "catalog-183-1",
       episodeNumber: 1,
       title: "Agent from Above - Episode 1",
       description: "Agent from Above Episode 1",
@@ -23821,7 +23821,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_1.mp4"
     },
     {
-      id: "171-2",
+      id: "catalog-183-2",
       episodeNumber: 2,
       title: "Agent from Above - Episode 2A",
       description: "Agent from Above Episode 2A",
@@ -23829,7 +23829,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_2A.mp4"
     },
     {
-      id: "171-3",
+      id: "catalog-183-3",
       episodeNumber: 3,
       title: "Agent from Above - Episode 2B",
       description: "Agent from Above Episode 2B",
@@ -23837,7 +23837,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_2B.mp4"
     },
     {
-      id: "171-4",
+      id: "catalog-183-4",
       episodeNumber: 4,
       title: "Agent from Above - Episode 3",
       description: "Agent from Above Episode 3",
@@ -23845,7 +23845,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_3.mp4"
     },
     {
-      id: "171-5",
+      id: "catalog-183-5",
       episodeNumber: 5,
       title: "Agent from Above - Episode 4",
       description: "Agent from Above Episode 4",
@@ -23853,7 +23853,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_Frpom_The_Above_4.mp4"
     },
     {
-      id: "171-6",
+      id: "catalog-183-6",
       episodeNumber: 6,
       title: "Agent from Above - Episode 5",
       description: "Agent from Above Episode 5",
@@ -23861,7 +23861,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_5.mp4"
     },
     {
-      id: "171-7",
+      id: "catalog-183-7",
       episodeNumber: 7,
       title: "Agent from Above - Episode 6",
       description: "Agent from Above Episode 6",
@@ -23869,7 +23869,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_6.mp4"
     },
     {
-      id: "171-8",
+      id: "catalog-183-8",
       episodeNumber: 8,
       title: "Agent from Above - Episode 7",
       description: "Agent from Above Episode 7",
@@ -23877,7 +23877,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_7.mp4"
     },
     {
-      id: "171-9",
+      id: "catalog-183-9",
       episodeNumber: 9,
       title: "Agent from Above - Episode 8A final",
       description: "Agent from Above Episode 8A final",
@@ -23885,7 +23885,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fchinese%2Fagen%2FAgent_From_The_Above_8A_Final.mp4"
     },
     {
-      id: "171-10",
+      id: "catalog-183-10",
       episodeNumber: 10,
       title: "Agent from Above - Episode 8B final",
       description: "Agent from Above Episode 8B final",
@@ -23896,7 +23896,7 @@ createdAt: "2026-10-09",
 },
 
 {
-  id: "172",
+  id: "195",
   title: "Threesome +18",
   slug: "threesome",
   year: "2021",
@@ -23911,7 +23911,7 @@ createdAt: "2026-10-09",
   trailer: "",
   episodes: [
     {
-      id: "172-1",
+      id: "catalog-184-1",
       episodeNumber: 1,
       title: "Threesome - Episode 1",
       description: "Threesome Episode 1",
@@ -23919,7 +23919,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file/a7316o5wvnswmej/some+Ep1.mp4/file"
     },
     {
-      id: "172-2",
+      id: "catalog-184-2",
       episodeNumber: 2,
       title: "Threesome - Episode 2",
       description: "Threesome Episode 2",
@@ -23930,7 +23930,7 @@ createdAt: "2026-10-09",
 },
 
 {
-  id: "173",
+  id: "176",
   title: "Moving",
   slug: "moving",
   year: "2023",
@@ -23945,7 +23945,7 @@ createdAt: "2026-10-09",
   trailer: "",
   episodes: [
     {
-      id: "173-1",
+      id: "176-1",
       episodeNumber: 1,
       title: "Moving - Episode 1",
       description: "Moving Episode 1",
@@ -23953,7 +23953,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fperf%2Fnews%2FMoving_1_Perfect.mp4"
     },
     {
-      id: "173-2",
+      id: "176-2",
       episodeNumber: 2,
       title: "Moving - Episode 2",
       description: "Moving Episode 2",
@@ -23961,7 +23961,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fperf%2Fnews%2FMoving_2_Perfect.mp4"
     },
     {
-      id: "173-3",
+      id: "176-3",
       episodeNumber: 3,
       title: "Moving - Episode 3",
       description: "Moving Episode 3",
@@ -23969,7 +23969,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series/2026/america/perf/news/Moving_3_Perfect.mp4"
     },
     {
-      id: "173-4",
+      id: "176-4",
       episodeNumber: 4,
       title: "Moving - Episode 4",
       description: "Moving Episode 4",
@@ -23977,7 +23977,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fperf%2Fnews%2FMoving_4_Perfect.mp4"
     },
     {
-      id: "173-5",
+      id: "176-5",
       episodeNumber: 5,
       title: "Moving - Episode 5",
       description: "Moving Episode 5",
@@ -23990,6 +23990,63 @@ createdAt: "2026-10-09",
 
 
 
+  {
+  id: "177",
+  title: "Innocent Defendant",
+  slug: "innocent-defendant",
+  year: "",
+  rating: "",
+  image: "innocent-defendant.jpg",
+  description: "",
+  language: "",
+  genres: ["Drama"],
+  isFeatured:  true,
+  createdAt: "2026-12-10",
+  explainer: "Rocky Kimomo",
+  trailer: "",
+  episodes: [
+    {
+      id: "177-1",
+      episodeNumber: 1,
+      title: "Innocent Defendant - Episode 1",
+      description: "Innocent Defendant Episode 1",
+      streamUrl: "https://vsembed.com/ncz0a",
+      downloadUrl: "https://www.mediafire.com/file/iqs42c3a2u8bvf7/Innocent+Defendant+S01e01hd.mp4/file"
+    },
+    {
+      id: "177-2",
+      episodeNumber: 2,
+      title: "Innocent Defendant - Episode 2",
+      description: "Innocent Defendant Episode 2",
+      streamUrl: "https://vsembed.com/ykjdf",
+      downloadUrl: "https://www.mediafire.com/file/fuky5i3xxpc6xkc/Innocent+Defendant+S01e02+Hd.mp4/file"
+    },
+    {
+      id: "177-3",
+      episodeNumber: 3,
+      title: "Innocent Defendant - Episode 3",
+      description: "Innocent Defendant Episode 3",
+      streamUrl: "https://vsembed.com/3y3cd",
+      downloadUrl: "https://www.mediafire.com/file/64orsljlrhtdsku/Innocent_Defendant_S01e03_Hd.mp4/file"
+    },
+    {
+      id: "177-4",
+      episodeNumber: 4,
+      title: "Innocent Defendant - Episode 4",
+      description: "Innocent Defendant Episode 4",
+      streamUrl: "https://vsembed.com/sqiz8",
+      downloadUrl: "https://www.mediafire.com/file/5w3oorsosw504ou/Innocent_Defendant_S01e04_Hd.mp4/file"
+    },
+    {
+      id: "177-5",
+      episodeNumber: 5,
+      title: "Innocent Defendant - Episode 5",
+      description: "Innocent Defendant Episode 5",
+      streamUrl: "https://vsembed.com/hiym3",
+      downloadUrl: ""
+    }
+  ]
+},
 ];
 
 const seriesSummaries: readonly SeriesSummary[] = Object.freeze(series.map((item) => {
