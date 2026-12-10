@@ -14983,7 +14983,7 @@ genres: ["Action"],
   description: "Seven years after facing traumatic events, the Salgaonkars have moved on with life. However, unforeseen circumstances threaten to bring dark truths to light.",
   language: "Agasobanuye",
   genres: ["Indian"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-05",
   explainer: "Rocky Kimomo",
   parts: [
@@ -15130,7 +15130,7 @@ genres: ["Action"],
   description: "A rookie Shanghai police captain disguises himself as a student to investigate a murder at a local high school. However, he hates studying and must juggle homework with solving the crime.",
   language: "Chinese",
   genres: ["Drama"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-06T10:00:00.000Z",
   explainer: "PERFECT",
   trailer: "",
@@ -15183,6 +15183,32 @@ genres: ["Action"],
     }
   ]
 },
+
+{
+  id: "570",
+  title: "Wildwood",
+  slug: "wildwood",
+  year: "2026",
+  rating: "",
+  image: "wildwood.jpg",
+  description: "Wildwood is a 2026 PG-13 stop-motion animated fantasy film from Laika Studios, directed by Travis Knight and written by Chris Butler. Based on Colin Meloy's novel, illustrated by Carson Ellis, the film follows a magical fantasy adventure filled with mystery and extraordinary creatures.",
+  language: "English",
+  genres: ["Animation", "Fantasy"],
+  isFeatured: false,
+  createdAt: "2026-12-10T00:00:00.000Z",
+  explainer: "Perfect",
+  trailer: "",
+  parts: [
+    {
+      id: "570-1",
+      partNumber: 1,
+      title: "Wildwood",
+      streamUrl: "https://vsembed.com/05apf",
+      downloadUrl: "https://www.mediafire.com/file/mg9mnbvptbthmxx/WILDWOOD+2026+perfect+cartoon.mp4/file"
+    }
+  ]
+},
+
 
 ]
 
