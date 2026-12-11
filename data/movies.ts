@@ -15162,7 +15162,7 @@ genres: ["Action"],
   description: "To protect his family and their dark secret, Georgekutty faces an organized new threat. As walls close in and cracks widen, how much more is he willing to sacrifice?",
   language: "Malayalam",
   genres: ["Indian"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-07T10:00:00.000Z",
   explainer: "Rocky  Kimomo",
   trailer: "https://www.youtube.com/watch?v=IqdYzKAD4zs&pp=ygUOZHJpc2h5YW0tMy5qcGc%3D",
@@ -15194,7 +15194,7 @@ genres: ["Action"],
   description: "Wildwood is a 2026 PG-13 stop-motion animated fantasy film from Laika Studios, directed by Travis Knight and written by Chris Butler. Based on Colin Meloy's novel, illustrated by Carson Ellis, the film follows a magical fantasy adventure filled with mystery and extraordinary creatures.",
   language: "English",
   genres: ["Animation", "Fantasy"],
-  isFeatured: false,
+  isFeatured: true,
   createdAt: "2026-12-10T00:00:00.000Z",
   explainer: "Perfect",
   trailer: "",
@@ -15205,6 +15205,31 @@ genres: ["Action"],
       title: "Wildwood",
       streamUrl: "https://vsembed.com/05apf",
       downloadUrl: "https://www.mediafire.com/file/mg9mnbvptbthmxx/WILDWOOD+2026+perfect+cartoon.mp4/file"
+    }
+  ]
+},
+
+{
+  id: "571",
+  title: "Gifted Hands: The Ben Carson Story",
+  slug: "gifted-hands-the-ben-carson-story",
+  year: "",
+  rating: "",
+  image: "gifted-hands-the-ben-carson-story.jpg",
+  description: "Gifted Hands: The Ben Carson Story is a biographical drama about the life of Dr. Ben Carson, following his journey from a challenging childhood to becoming a world-renowned neurosurgeon.",
+  language: "English",
+  genres: ["Drama", "Biography"],
+  isFeatured: true,
+  createdAt: "2026-12-11T00:00:00.000Z",
+  explainer: "Gaheza Simba",
+  trailer: "",
+  parts: [
+    {
+      id: "571-1",
+      partNumber: 1,
+      title: "Gifted Hands: The Ben Carson Story",
+      streamUrl: "https://vsembed.com/wyvpp",
+      downloadUrl: "https://www.mediafire.com/file/sira916l0e201r1/Gifted+Hands+Hd.mp4/file"
     }
   ]
 },

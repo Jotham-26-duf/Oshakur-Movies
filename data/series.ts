@@ -21097,7 +21097,7 @@ createdAt: "2026-10-09",
     year: "",
     rating: "",
     image: "shadow-punisher.jpg",
-    isFeatured: false,
+    isFeatured: true,
     createdAt: "2026-11-19",
     description: "Shadow Punisher is an action and thriller series centered on justice, revenge, and the confrontation between those who seek to punish wrongdoing and the forces standing in their way. The story explores conflict, danger, and the consequences of fighting against powerful enemies.",
     language: "",
@@ -21266,7 +21266,22 @@ createdAt: "2026-10-09",
   streamUrl: "http://isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E20.mp4",
   downloadUrl: "http://isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E20.mp4"
 },
-
+{
+  id: "163-21",
+  episodeNumber: 21,
+  title: "SHADOW PUNISHER - Episode 21",
+  description: "Shadow Punisher Episode21",
+  streamUrl: "https://yawe.isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E21.mp4",
+  downloadUrl: "https://yawe.isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E21.mp4"
+},
+{
+  id: "163-22",
+  episodeNumber: 22,
+  title: "SHADOW PUNISHER - Episode 22",
+  description: "Shadow Punisher Episode22",
+  streamUrl: "https://yawe.isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E22.mp4",
+  downloadUrl: "https://yawe.isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E22.mp4"
+},
 
 
 
@@ -24047,6 +24062,83 @@ createdAt: "2026-10-09",
     }
   ]
 },
+{
+  id: "178",
+  title: "Hotel King",
+  slug: "hotel-king",
+  year: "2014",
+  rating: "",
+  image: "hotel-king.jpg",
+  description: "A hotel manager and an heiress form an unlikely team in love and revenge as they try to protect her family’s legacy.",
+  language: "",
+  genres: ["Drama", "Romance"],
+  isFeatured: true,
+  createdAt: "2026-12-11",
+  explainer: "Rocky Kimomo",
+  trailer: "",
+  episodes: [
+    {
+      id: "178-1",
+      episodeNumber: 1,
+      title: "Hotel King - Episode 1",
+      description: "Hotel King Episode 1",
+      streamUrl: "",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Frocky%2Flawless%2FHotel_King_Ep1.mp4"
+    },
+    {
+      id: "178-2",
+      episodeNumber: 2,
+      title: "Hotel King - Episode 2",
+      description: "Hotel King Episode 2",
+      streamUrl: "",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Frocky%2Flawless%2FHotel_King_Ep2.mp4"
+    },
+    {
+      id: "178-3",
+      episodeNumber: 3,
+      title: "Hotel King - Episode 3",
+      description: "Hotel King Episode 3",
+      streamUrl: "",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Frocky%2Flawless%2FHotel_King_Ep3.mp4"
+    },
+    {
+      id: "178-4",
+      episodeNumber: 4,
+      title: "Hotel King - Episode 4",
+      description: "Hotel King Episode 4",
+      streamUrl: "",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Frocky%2Flawless%2FHotel_King_Ep4.mp4"
+    }
+  ]
+},
+{
+  id: "179",
+  title: "Dating Alys Perez",
+  slug: "dating-alys-perez",
+  year: "2026",
+  rating: "",
+  image: "dating-alys-perez.jpg",
+  description: "A young woman in a happy relationship returns to her hometown – but her ex is also back, and he still makes her heart race.",
+  language: "",
+  genres: ["Drama", "Romance"],
+  isFeatured: false,
+  createdAt: "2026-12-11",
+  explainer: "Sikov",
+  trailer: "",
+  episodes: [
+    {
+      id: "179-1",
+      episodeNumber: 1,
+      title: "Dating Alys Perez - Episode 1",
+      description: "Dating Alys Perez Episode 1",
+      streamUrl: "",
+      downloadUrl: "https://isatafilez.my/files/series/2026/sikov/mi/Dating_alys_perez_Ep1.mp4"
+    }
+  ]
+},
+
+
+
 ];
 
 const seriesSummaries: readonly SeriesSummary[] = Object.freeze(series.map((item) => {
