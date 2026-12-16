@@ -15194,7 +15194,7 @@ genres: ["Action"],
   description: "Wildwood is a 2026 PG-13 stop-motion animated fantasy film from Laika Studios, directed by Travis Knight and written by Chris Butler. Based on Colin Meloy's novel, illustrated by Carson Ellis, the film follows a magical fantasy adventure filled with mystery and extraordinary creatures.",
   language: "English",
   genres: ["Animation", "Fantasy"],
-  isFeatured: false,
+  isFeatured: true,
   createdAt: "2026-12-10T00:00:00.000Z",
   explainer: "Perfect",
   trailer: "",
@@ -15233,7 +15233,30 @@ genres: ["Action"],
     }
   ]
 },
-
+{
+  id: "572",
+  title: "Bad Day",
+  slug: "bad-day",
+  year: "2026",
+  rating: "",
+  image: "bad-day.jpg",
+  description: "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+  language: "English",
+  genres: ["Comedy"],
+  isFeatured: false,
+  createdAt: "2026-12-16T00:00:00.000Z",
+  explainer: "Sikov",
+  trailer: "https://www.youtube.com/watch?v=zHSYXDLH4io",
+  parts: [
+    {
+      id: "572-1",
+      partNumber: 1,
+      title: "Bad Day",
+      streamUrl: "",
+      downloadUrl: "http://isatafilez.my/files/series/2026/sikov/BAD_DAY.mp4"
+    }
+  ]
+},
 
 ]
 

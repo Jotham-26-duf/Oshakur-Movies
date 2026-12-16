@@ -23668,7 +23668,7 @@ createdAt: "2026-10-09",
   description: "Towards the end of the Tang Dynasty, Zhu Wen usurps the throne and establishes the Liang Kingdom. A boy from the wild is rescued by Zhu Wen, who adopts him as a son and renames him Zhu Youwen. Ten years later, Zhu Youwen becomes the Prince of Bo and falls in love with Zhaixing, the daughter of a governor. Despite his status, Zhaixing discovers his kindness and righteousness, and the two become caught in a struggle for power.",
   language: "Agasobanuye",
   genres: [ "Drama"],
-  isFeatured: true,
+  isFeatured: false
   createdAt: "2026-12-06",
   explainer: "B The Great",
   trailer: "",
