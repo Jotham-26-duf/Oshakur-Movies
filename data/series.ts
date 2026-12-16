@@ -21097,7 +21097,7 @@ createdAt: "2026-10-09",
     year: "",
     rating: "",
     image: "shadow-punisher.jpg",
-    isFeatured: true,
+    isFeatured: false,
     createdAt: "2026-11-19",
     description: "Shadow Punisher is an action and thriller series centered on justice, revenge, and the confrontation between those who seek to punish wrongdoing and the forces standing in their way. The story explores conflict, danger, and the consequences of fighting against powerful enemies.",
     language: "",
@@ -23369,7 +23369,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/me83ztfe3zzaekb/And_The_Winner_Is_Love_12.mp4/file"
     },
     {
-      id: "catalog-180-13",
+      id: "",
       episodeNumber: 13,
       title: "And The Winner Is Love - Episode 13",
       description: "And The Winner Is Love Season 1 Episode 13",
@@ -23668,7 +23668,7 @@ createdAt: "2026-10-09",
   description: "Towards the end of the Tang Dynasty, Zhu Wen usurps the throne and establishes the Liang Kingdom. A boy from the wild is rescued by Zhu Wen, who adopts him as a son and renames him Zhu Youwen. Ten years later, Zhu Youwen becomes the Prince of Bo and falls in love with Zhaixing, the daughter of a governor. Despite his status, Zhaixing discovers his kindness and righteousness, and the two become caught in a struggle for power.",
   language: "Agasobanuye",
   genres: [ "Drama"],
-  isFeatured: false
+  isFeatured: false,
   createdAt: "2026-12-06",
   explainer: "B The Great",
   trailer: "",
@@ -23725,7 +23725,7 @@ createdAt: "2026-10-09",
   description: "Clashing martial arts twins face relentless villains, thorny romance and brotherly rivalry as their troubled pasts catch up to them.",
   language: "Agasobanuye",
   genres: ["Action", "Romance", "Drama"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-06",
   explainer: "B The Great",
   trailer: "",
@@ -23822,7 +23822,7 @@ createdAt: "2026-10-09",
   description: "Bound by a deity's pact, Han Chieh fights demons on Earth. When he uncovers an old enemy's plan for a second invasion, he must fight to save humanity.",
   language: "Agasobanuye",
   genres: ["Action", "Fantasy", "Drama"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-06",
   explainer: "Perfect",
   trailer: "",
@@ -23954,7 +23954,7 @@ createdAt: "2026-10-09",
   description: "Children who live in hiding with superpowers, along with their parents who live with painful secrets of the past, face enormous dangers together.",
   language: "Agasobanuye",
   genres: ["Action", "Fantasy", "Drama"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-10",
   explainer: "Perfect",
   trailer: "",
@@ -23998,7 +23998,55 @@ createdAt: "2026-10-09",
       description: "Moving Episode 5",
       streamUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fperf%2Fnews%2FMoving_5_Perfect.mp4",
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Fperf%2Fnews%2FMoving_5_Perfect.mp4"
-    }
+    },
+    {
+  id: "176-6",
+  episodeNumber: 6,
+  title: "Moving - Episode 6",
+  description: "Moving Episode 6",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Fperf%2Fsold%2FMoving_6_Perfect.mp4"
+},
+{
+  id: "176-7",
+  episodeNumber: 7,
+  title: "Moving - Episode 7",
+  description: "Moving Episode 7",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Fperf%2Fsold%2FMoving_7_Perfect.mp4"
+},
+{
+  id: "176-8",
+  episodeNumber: 8,
+  title: "Moving - Episode 8",
+  description: "Moving Episode 8",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Fperf%2Fsold%2FMoving_8_Perfect.mp4"
+},
+{
+  id: "176-9",
+  episodeNumber: 9,
+  title: "Moving - Episode 9",
+  description: "Moving Episode 9",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Fperf%2Fsold%2FMoving_9_Perfect.mp4"
+},
+{
+  id: "176-10",
+  episodeNumber: 10,
+  title: "Moving - Episode 10",
+  description: "Moving Episode 10",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Fperf%2Fsold%2FMoving_10_Perfect.mp4"
+},
+{
+  id: "176-11",
+  episodeNumber: 11,
+  title: "Moving - Episode 11",
+  description: "Moving Episode 11",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Fperf%2Fsold%2FMoving_11_Perfect.mp4"
+}
   ]
 },
 
@@ -24015,7 +24063,7 @@ createdAt: "2026-10-09",
   description: "",
   language: "",
   genres: ["Drama"],
-  isFeatured:  true,
+  isFeatured:  false,
   createdAt: "2026-12-10",
   explainer: "Rocky Kimomo",
   trailer: "",
@@ -24072,7 +24120,7 @@ createdAt: "2026-10-09",
   description: "A hotel manager and an heiress form an unlikely team in love and revenge as they try to protect her family’s legacy.",
   language: "",
   genres: ["Drama", "Romance"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-11",
   explainer: "Rocky Kimomo",
   trailer: "",
@@ -24136,6 +24184,298 @@ createdAt: "2026-10-09",
     }
   ]
 },
+
+{
+  id: "180",
+  title: "Nocturne",
+  slug: "nocturne",
+  year: "",
+  rating: "",
+  image: "",
+  description: "",
+  language: "",
+  genres: ["Action"],
+  isFeatured: false,
+  createdAt: "2026-12-16",
+  explainer: "Skov",
+  trailer: "",
+  episodes: [
+    {
+      id: "180-1",
+      episodeNumber: 1,
+      title: "Nocturne - Episode 1",
+      description: "Nocturne Episode 1",
+      streamUrl: "https://vsembed.com/jl5su",
+      downloadUrl: "https://www.mediafire.com/file/2grn46rt6v2qa1b/Nocturne+Ep-1.mp4/file"
+    },
+    {
+      id: "180-2",
+      episodeNumber: 2,
+      title: "Nocturne - Episode 2",
+      description: "Nocturne Episode 2",
+      streamUrl: "https://vsembed.com/usq5z",
+      downloadUrl: "https://www.mediafire.com/file/4owljxlmkqbvrgn/Nocturne+Ep-2.mp4/file"
+    },
+    {
+      id: "180-3",
+      episodeNumber: 3,
+      title: "Nocturne - Episode 3",
+      description: "Nocturne Episode 3",
+      streamUrl: "https://vsembed.com/3mzmj",
+      downloadUrl: "https://www.mediafire.com/file/zsqmptnjfacdsj5/Nocturne+Ep-3.mp4/file"
+    },
+    {
+      id: "180-4",
+      episodeNumber: 4,
+      title: "Nocturne - Episode 4",
+      description: "Nocturne Episode 4",
+      streamUrl: "https://vsembed.com/eujzo",
+      downloadUrl: "https://www.mediafire.com/file/u8bsgn3md46pp5o/Nocturne+Ep-4.mp4/file"
+    },
+    {
+      id: "180-5",
+      episodeNumber: 5,
+      title: "Nocturne - Episode 5",
+      description: "Nocturne Episode 5",
+      streamUrl: "https://vsembed.com/notg8",
+      downloadUrl: "https://www.mediafire.com/file/bzfwrm1rc0uf0pe/Nocturne+Ep-5.mp4/file"
+    },
+    {
+      id: "180-6",
+      episodeNumber: 6,
+      title: "Nocturne - Episode 6",
+      description: "Nocturne Episode 6",
+      streamUrl: "https://vsembed.com/u5s07",
+      downloadUrl: "https://www.mediafire.com/file/2lg2ctf3tbmfzuo/Nocturne+Ep-6.mp4/file"
+    },
+    {
+      id: "180-7",
+      episodeNumber: 7,
+      title: "Nocturne - Episode 7",
+      description: "Nocturne Episode 7",
+      streamUrl: "https://vsembed.com/5dcdc",
+      downloadUrl: "https://www.mediafire.com/file/5jup0haelgbx1wi/Nocturne+Ep-7.mp4/file"
+    },
+    {
+      id: "180-8",
+      episodeNumber: 8,
+      title: "Nocturne - Episode 8",
+      description: "Nocturne Episode 8",
+      streamUrl: "https://vsembed.com/gkwqh",
+      downloadUrl: "https://www.mediafire.com/file/r4ffu4bupd6b3bs/Nocturne+Ep-8.mp4/file"
+    }
+  ]
+},
+
+{
+  id: "181",
+  title: "Bodyguard",
+  slug: "bodyguard",
+  year: "",
+  rating: "",
+  image: "bodyguard.jpg",
+  description: "",
+  language: "",
+  genres: ["Action"],
+  isFeatured: false,
+  createdAt: "2026-12-16",
+  explainer: "PK - The Sound",
+  trailer: "",
+  episodes: [
+    {
+      id: "181-1",
+      episodeNumber: 1,
+      title: "Bodyguard - Episode 1",
+      description: "Bodyguard Episode 1",
+      streamUrl: "https://vsembed.com/jitvr",
+      downloadUrl: "https://www.mediafire.com/file/i4zb4agk5f2x10l/Bodyguard+Ep1+Hd.mp4/file"
+    },
+    {
+      id: "181-2",
+      episodeNumber: 2,
+      title: "Bodyguard - Episode 2",
+      description: "Bodyguard Episode 2",
+      streamUrl: "https://vsembed.com/facsl",
+      downloadUrl: "https://www.mediafire.com/file/5d9d781kxx2nm51/Bodyguard+Ep2+.mp4/file"
+    },
+    {
+      id: "181-3",
+      episodeNumber: 3,
+      title: "Bodyguard - Episode 3",
+      description: "Bodyguard Episode 3",
+      streamUrl: "https://vsembed.com/zsyup",
+      downloadUrl: "https://www.mediafire.com/file/aedrfvvv6ffvo2p/BodyGuard+Ep3+.mp4/file"
+    },
+    {
+      id: "181-4",
+      episodeNumber: 4,
+      title: "Bodyguard - Episode 4",
+      description: "Bodyguard Episode 4",
+      streamUrl: "https://vsembed.com/8n8b9",
+      downloadUrl: "https://www.mediafire.com/file/n6az6t5p8xgzl3s/Bodyguard+Ep4+.mp4/file"
+    },
+    {
+      id: "181-5",
+      episodeNumber: 5,
+      title: "Bodyguard - Episode 5",
+      description: "Bodyguard Episode 5",
+      streamUrl: "https://vsembed.com/jusoe",
+      downloadUrl: "https://www.mediafire.com/file/saimcfvuqrdsms6/Bodyguard+Ep5+.mp4/file"
+    },
+    {
+      id: "181-6",
+      episodeNumber: 6,
+      title: "Bodyguard - Episode 6",
+      description: "Bodyguard Episode 6",
+      streamUrl: "https://vsembed.com/ddu4f",
+      downloadUrl: "https://vsembed.com/download/ddu4f"
+    }
+  ]
+},
+
+{
+  id: "182",
+  title: "Threesome - S2",
+  slug: "threesome-s2",
+  year: "2021",
+  rating: "",
+  image: "threesome-s2.jpg",
+  description: "David and Siri are a young couple living in London. During a night out, they meet Camille and a flirtatious game arises where the boundaries are gradually dissolved. In an act of drunken curiosity, they have a threesome.",
+  language: "",
+  genres: ["Drama"],
+  isFeatured: true,
+  createdAt: "2026-12-16",
+  explainer: "Sankara",
+  trailer: "https://www.youtube.com/watch?v=1OvazaMgVc4",
+  episodes: [
+    {
+      id: "182-1",
+      episodeNumber: 1,
+      title: "Threesome - S2 Episode 1",
+      description: "Threesome Season 2 Episode 1",
+      streamUrl: "",
+      downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/new/THREESOME_S2_EP1.mp4"
+    },
+    {
+      id: "182-2",
+      episodeNumber: 2,
+      title: "Threesome - S2 Episode 2",
+      description: "Threesome Season 2 Episode 2",
+      streamUrl: "",
+      downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/new/THREESOME_S2_EP2mp4.mp4"
+    },
+
+{
+  id: "catalog-184-2",
+  episodeNumber: 2,
+  title: "Threesome - Episode 2",
+  description: "Threesome Episode 2",
+  streamUrl: "https://vsembed.com/bjct3",
+  downloadUrl: "https://www.mediafire.com/file/77uf9defvbc95ws/Some+Ep2.mp4/file"
+},
+{
+  id: "184-3",
+  episodeNumber: 3,
+  title: "Threesome - Episode 3",
+  description: "Threesome Episode 3",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/Threesome_Ep3.mp4"
+},
+{
+  id: "184-4",
+  episodeNumber: 4,
+  title: "Threesome - Episode 4",
+  description: "Threesome Episode 4",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/Threesome_Ep4.mp4"
+},
+{
+  id: "184-5",
+  episodeNumber: 5,
+  title: "Threesome - Episode 5",
+  description: "Threesome Episode 5",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/Threesome_Ep5.mp4"
+},
+{
+  id: "184-6",
+  episodeNumber: 6,
+  title: "Threesome - Episode 6",
+  description: "Threesome Episode 6",
+  streamUrl: "",
+  downloadUrl: "http://isatafilez.my/files/series/2026/america/sanka/seas/Threesome_Ep6.mp4"
+},
+{
+  id: "184-7",
+  episodeNumber: 7,
+  title: "Threesome - Episode 7",
+  description: "Threesome Episode 7",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/new/Threesome_Ep7.mp4"
+},
+{
+  id: "184-8",
+  episodeNumber: 8,
+  title: "Threesome - Episode 8",
+  description: "Threesome Episode 8",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/new/Threesome_Ep8.mp4"
+}
+
+  ]
+},
+{
+  id: "183",
+  title: "Queen of the South",
+  slug: "queen-of-the-south",
+  year: "2016",
+  rating: "",
+  image: "queen-fo-the-south.jpg",
+  description: "Teresa flees Mexico after her drug-runner boyfriend is murdered. Settling in Dallas, she looks to become the country's reigning drug smuggler and to avenge her lover's murder.",
+  language: "",
+  genres: ["Crime", "Drama", "Thriller"],
+  isFeatured: true,
+  createdAt: "2026-12-16",
+  explainer: "Rocky",
+  trailer: "",
+  episodes: [
+    {
+      id: "183-1",
+      episodeNumber: 1,
+      title: "Queen of the South - Episode 1A",
+      description: "Queen of the South Episode 1A",
+      streamUrl: "",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Frocky%2Fsea%2Fsalem%2FQUEEN_OF_SOUTH_S01_A.mp4"
+    },
+    {
+      id: "183-2",
+      episodeNumber: 2,
+      title: "Queen of the South - Episode 1B",
+      description: "Queen of the South Episode 1B",
+      streamUrl: "",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Frocky%2Fsea%2Fsalem%2FQUEEN_OF_SOUTH_S01_B.mp4"
+    },
+    {
+      id: "183-3",
+      episodeNumber: 3,
+      title: "Queen of the South - Episode 2",
+      description: "Queen of the South Episode 2",
+      streamUrl: "",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Frocky%2Fsea%2Fsalem%2FQUEEN_OF_SOUTH_S02.mp4"
+    },
+    {
+      id: "183-4",
+      episodeNumber: 4,
+      title: "Queen of the South - Episode 3",
+      description: "Queen of the South Episode 3",
+      streamUrl: "",
+      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Frocky%2Fsea%2Fsalem%2FQUEEN_OF_SOUTH_S03.mp4"
+    }
+  ]
+},
+
+
+
 
 
 
