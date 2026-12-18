@@ -10710,7 +10710,7 @@ createdAt: "2026-10-09",
   year: "2017",
   rating: "N/A",
   image: "the-rebel-hong-gil-dong.jpg",
-  isFeatured: false,
+  isFeatured: true,
   createdAt: "2026-11-05",
   description: "The Rebel: Hong Gil Dong is a historical action drama following the life of a legendary figure who challenges corruption and fights for the oppressed. The supplied links cover Season 1, Episodes 1–4.",
   language: "Korean",
@@ -21282,6 +21282,38 @@ createdAt: "2026-10-09",
   streamUrl: "https://yawe.isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E22.mp4",
   downloadUrl: "https://yawe.isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E22.mp4"
 },
+{
+  id: "163-23",
+  episodeNumber: 23,
+  title: "SHADOW PUNISHER - Episode 23",
+  description: "Shadow Punisher Episode 23",
+  streamUrl: "https://www.mediafire.com/file/ps3xp83fahs6e9p/SHADOW_PUNISHER_E23.mp4/file",
+  downloadUrl: "https://www.mediafire.com/file/ps3xp83fahs6e9p/SHADOW_PUNISHER_E23.mp4/file"
+},
+{
+  id: "163-24",
+  episodeNumber: 24,
+  title: "SHADOW PUNISHER - Episode 24",
+  description: "Shadow Punisher Episode 24",
+  streamUrl: "https://www.mediafire.com/file/dlgrzmuourrnxp2/SHADOW_PUNISHER_E24.mp4/file",
+  downloadUrl: "https://www.mediafire.com/file/dlgrzmuourrnxp2/SHADOW_PUNISHER_E24.mp4/file"
+},
+{
+  id: "163-25",
+  episodeNumber: 25,
+  title: "SHADOW PUNISHER - Episode 25",
+  description: "Shadow Punisher Episode 25",
+  streamUrl: "https://www.mediafire.com/file/uq7f1vq6jbavjis/SHADOW+PUNISHER+E25.mp4/file",
+  downloadUrl: "https://www.mediafire.com/file/uq7f1vq6jbavjis/SHADOW+PUNISHER+E25.mp4/file"
+},
+{
+  id: "163-26",
+  episodeNumber: 26,
+  title: "SHADOW PUNISHER - Episode 26",
+  description: "Shadow Punisher Episode 26",
+  streamUrl: "https://www.mediafire.com/file/0mhj1h9v2wbyezt/SHADOW_PUNISHER_E26.mp4/file",
+  downloadUrl: "https://www.mediafire.com/file/0mhj1h9v2wbyezt/SHADOW_PUNISHER_E26.mp4/file"
+}
 
 
 
@@ -22094,7 +22126,32 @@ createdAt: "2026-10-09",
   description: "Blossom in Darkness Episode 4",
   streamUrl: "https://www.mediafire.com/file/to9kto5cfypmxzj/BLOSSOM_IN_DARKNESS_EP04.mp4/file",
   downloadUrl: "https://www.mediafire.com/file/to9kto5cfypmxzj/BLOSSOM_IN_DARKNESS_EP04.mp4/file"
+},
+{
+  id: "169-6",
+  episodeNumber: 6,
+  title: "BLOSSOM IN DARKNESS Episode 6",
+  description: "Blossom in Darkness Episode 6",
+  streamUrl: "https://www.mediafire.com/file/ghipsgyfrolaenh/BLOSSOM+IN+DARKNESS+EP06.mp4/file",
+  downloadUrl: "https://www.mediafire.com/file/ghipsgyfrolaenh/BLOSSOM+IN+DARKNESS+EP06.mp4/file"
+},
+{
+  id: "169-7",
+  episodeNumber: 7,
+  title: "BLOSSOM IN DARKNESS Episode 7",
+  description: "Blossom in Darkness Episode 7",
+  streamUrl: "https://www.mediafire.com/file/j15tt9vw3ebftxc/BLOSSOM_IN_DARKNESS_EP07.mp4/file",
+  downloadUrl: "https://www.mediafire.com/file/j15tt9vw3ebftxc/BLOSSOM_IN_DARKNESS_EP07.mp4/file"
+},
+{
+  id: "169-8",
+  episodeNumber: 8,
+  title: "BLOSSOM IN DARKNESS Episode 8",
+  description: "Blossom in Darkness Episode 8",
+  streamUrl: "https://www.mediafire.com/file/pu6zcfw93mddn0z/BLOSSOM_IN_DARKNESS_EP08.mp4/file",
+  downloadUrl: "https://www.mediafire.com/file/pu6zcfw93mddn0z/BLOSSOM_IN_DARKNESS_EP08.mp4/file"
 }
+
   ]
 },
 
@@ -23213,7 +23270,55 @@ createdAt: "2026-10-09",
       description: "Nocturne Episode 2",
       streamUrl: "https://isatafilez.my/files/series/2026/sikov/mi/Nocturne_Ep02.mp4",
       downloadUrl: "https://isatafilez.my/files/series/2026/sikov/mi/Nocturne_Ep02.mp4"
-    }
+    },
+    {
+  id: "catalog-178-3",
+  episodeNumber: 3,
+  title: "Nocturne - Episode 3",
+  description: "Nocturne Episode 3",
+  streamUrl: "https://www.mediafire.com/file/zsqmptnjfacdsj5/Nocturne+Ep-3.mp4/file",
+  downloadUrl: "https://www.mediafire.com/file/zsqmptnjfacdsj5/Nocturne+Ep-3.mp4/file"
+},
+{
+  id: "catalog-178-4",
+  episodeNumber: 4,
+  title: "Nocturne - Episode 4",
+  description: "Nocturne Episode 4",
+  streamUrl: "https://www.mediafire.com/file/u8bsgn3md46pp5o/Nocturne+Ep-4.mp4/file",
+  downloadUrl: "https://www.mediafire.com/file/u8bsgn3md46pp5o/Nocturne+Ep-4.mp4/file"
+},
+{
+  id: "catalog-178-5",
+  episodeNumber: 5,
+  title: "Nocturne - Episode 5",
+  description: "Nocturne Episode 5",
+  streamUrl: "https://www.mediafire.com/file/bzfwrm1rc0uf0pe/Nocturne+Ep-5.mp4/file",
+  downloadUrl: "https://www.mediafire.com/file/bzfwrm1rc0uf0pe/Nocturne+Ep-5.mp4/file"
+},
+{
+  id: "catalog-178-6",
+  episodeNumber: 6,
+  title: "Nocturne - Episode 6",
+  description: "Nocturne Episode 6",
+  streamUrl: "https://www.mediafire.com/file/2lg2ctf3tbmfzuo/Nocturne+Ep-6.mp4/file",
+  downloadUrl: "https://www.mediafire.com/file/2lg2ctf3tbmfzuo/Nocturne+Ep-6.mp4/file"
+},
+{
+  id: "catalog-178-7",
+  episodeNumber: 7,
+  title: "Nocturne - Episode 7",
+  description: "Nocturne Episode 7",
+  streamUrl: "https://www.mediafire.com/file/5jup0haelgbx1wi/Nocturne+Ep-7.mp4/file",
+  downloadUrl: "https://www.mediafire.com/file/5jup0haelgbx1wi/Nocturne+Ep-7.mp4/file"
+},
+{
+  id: "catalog-178-8",
+  episodeNumber: 8,
+  title: "Nocturne - Episode 8",
+  description: "Nocturne Episode 8",
+  streamUrl: "https://www.mediafire.com/file/r4ffu4bupd6b3bs/Nocturne+Ep-8.mp4/file",
+  downloadUrl: "https://www.mediafire.com/file/r4ffu4bupd6b3bs/Nocturne+Ep-8.mp4/file"
+}
   ]
 },
 {
@@ -23369,7 +23474,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file_premium/me83ztfe3zzaekb/And_The_Winner_Is_Love_12.mp4/file"
     },
     {
-      id: "",
+      id: " ",
       episodeNumber: 13,
       title: "And The Winner Is Love - Episode 13",
       description: "And The Winner Is Love Season 1 Episode 13",
@@ -23920,27 +24025,75 @@ createdAt: "2026-10-09",
   description: "Threesome is a Swedish romantic drama series created and directed by Lisa Linnertorp. It follows Siri and David, a young couple in London whose seven-year relationship is tested after a spontaneous threesome.",
   language: "Agasobanuye",
   genres: ["Romance", "Drama"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-10",
   explainer: "Sankara Da Premier",
   trailer: "",
   episodes: [
-    {
-      id: "catalog-184-1",
-      episodeNumber: 1,
-      title: "Threesome - Episode 1",
-      description: "Threesome Episode 1",
-      streamUrl: "https://vsembed.com/clv2e",
-      downloadUrl: "https://www.mediafire.com/file/a7316o5wvnswmej/some+Ep1.mp4/file"
-    },
-    {
-      id: "catalog-184-2",
-      episodeNumber: 2,
-      title: "Threesome - Episode 2",
-      description: "Threesome Episode 2",
-      streamUrl: "https://vsembed.com/bjct3",
-      downloadUrl: "https://www.mediafire.com/file/77uf9defvbc95ws/Some+Ep2.mp4/file"
-    }
+   {
+    id: "catalog-195-1",
+    episodeNumber: 1,
+    title: "Threesome - Episode 1",
+    description: "Threesome Episode 1",
+    streamUrl: "https://vsembed.com/clv2e",
+    downloadUrl: "https://www.mediafire.com/file/a7316o5wvnswmej/some+Ep1.mp4/file"
+  },
+  {
+    id: "catalog-195-2",
+    episodeNumber: 2,
+    title: "Threesome - Episode 2",
+    description: "Threesome Episode 2",
+    streamUrl: "https://vsembed.com/bjct3",
+    downloadUrl: "https://www.mediafire.com/file/77uf9defvbc95ws/Some+Ep2.mp4/file"
+  },
+  {
+    id: "catalog-195-3",
+    episodeNumber: 3,
+    title: "Threesome - Episode 3",
+    description: "Threesome Episode 3",
+    streamUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/Threesome_Ep3.mp4",
+    downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/Threesome_Ep3.mp4"
+  },
+  {
+    id: "catalog-195-4",
+    episodeNumber: 4,
+    title: "Threesome - Episode 4",
+    description: "Threesome Episode 4",
+    streamUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/Threesome_Ep4.mp4",
+    downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/Threesome_Ep4.mp4"
+  },
+  {
+    id: "catalog-195-5",
+    episodeNumber: 5,
+    title: "Threesome - Episode 5",
+    description: "Threesome Episode 5",
+    streamUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/Threesome_Ep5.mp4",
+    downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/Threesome_Ep5.mp4"
+  },
+  {
+    id: "catalog-195-6",
+    episodeNumber: 6,
+    title: "Threesome - Episode 6",
+    description: "Threesome Episode 6",
+    streamUrl: "http://isatafilez.my/files/series/2026/america/sanka/seas/Threesome_Ep6.mp4",
+    downloadUrl: "http://isatafilez.my/files/series/2026/america/sanka/seas/Threesome_Ep6.mp4"
+  },
+  {
+    id: "catalog-195-7",
+    episodeNumber: 7,
+    title: "Threesome - Episode 7",
+    description: "Threesome Episode 7",
+    streamUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/new/Threesome_Ep7.mp4",
+    downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/new/Threesome_Ep7.mp4"
+  },
+  {
+    id: "catalog-195-8",
+    episodeNumber: 8,
+    title: "Threesome - Episode 8",
+    description: "Threesome Episode 8",
+    streamUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/new/Threesome_Ep8.mp4",
+    downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/new/Threesome_Ep8.mp4"
+  }
   ]
 },
 
@@ -24191,7 +24344,7 @@ createdAt: "2026-10-09",
   slug: "nocturne",
   year: "",
   rating: "",
-  image: "",
+  image: "nocturne.jpg",
   description: "",
   language: "",
   genres: ["Action"],
@@ -24365,62 +24518,7 @@ createdAt: "2026-10-09",
       downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/new/THREESOME_S2_EP2mp4.mp4"
     },
 
-{
-  id: "catalog-184-2",
-  episodeNumber: 2,
-  title: "Threesome - Episode 2",
-  description: "Threesome Episode 2",
-  streamUrl: "https://vsembed.com/bjct3",
-  downloadUrl: "https://www.mediafire.com/file/77uf9defvbc95ws/Some+Ep2.mp4/file"
-},
-{
-  id: "184-3",
-  episodeNumber: 3,
-  title: "Threesome - Episode 3",
-  description: "Threesome Episode 3",
-  streamUrl: "",
-  downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/Threesome_Ep3.mp4"
-},
-{
-  id: "184-4",
-  episodeNumber: 4,
-  title: "Threesome - Episode 4",
-  description: "Threesome Episode 4",
-  streamUrl: "",
-  downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/Threesome_Ep4.mp4"
-},
-{
-  id: "184-5",
-  episodeNumber: 5,
-  title: "Threesome - Episode 5",
-  description: "Threesome Episode 5",
-  streamUrl: "",
-  downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/Threesome_Ep5.mp4"
-},
-{
-  id: "184-6",
-  episodeNumber: 6,
-  title: "Threesome - Episode 6",
-  description: "Threesome Episode 6",
-  streamUrl: "",
-  downloadUrl: "http://isatafilez.my/files/series/2026/america/sanka/seas/Threesome_Ep6.mp4"
-},
-{
-  id: "184-7",
-  episodeNumber: 7,
-  title: "Threesome - Episode 7",
-  description: "Threesome Episode 7",
-  streamUrl: "",
-  downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/new/Threesome_Ep7.mp4"
-},
-{
-  id: "184-8",
-  episodeNumber: 8,
-  title: "Threesome - Episode 8",
-  description: "Threesome Episode 8",
-  streamUrl: "",
-  downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/seas/new/Threesome_Ep8.mp4"
-}
+
 
   ]
 },
@@ -24473,8 +24571,136 @@ createdAt: "2026-10-09",
     }
   ]
 },
-
-
+{
+  id: "184",
+  title: "Hidden Love",
+  slug: "hidden-love",
+  year: "2023",
+  rating: "",
+  image: "riGzESa9N9toumP9OhMmg0QvFPD.jpg",
+  description: "Since high school, Sang Zhi has had a crush on Duan Jiaxu. When fate brings them together again, they find a chance to embark on a sweet relationship.",
+  language: "",
+  genres: ["Romance", "Drama"],
+  isFeatured: true,
+  createdAt: "2026-12-18",
+  explainer: "Jonathan",
+  trailer: "",
+  episodes: [
+    {
+      id: "hidden-love-1",
+      episodeNumber: 1,
+      title: "Hidden Love - Episode 1",
+      description: "Hidden Love Episode 1",
+      streamUrl: "https://www.mediafire.com/file/1yv5aw0a0c6np6p/Hidden+Love+Ep1.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/1yv5aw0a0c6np6p/Hidden+Love+Ep1.mp4/file"
+    },
+    {
+      id: "hidden-love-2",
+      episodeNumber: 2,
+      title: "Hidden Love - Episode 2",
+      description: "Hidden Love Episode 2",
+      streamUrl: "https://www.mediafire.com/file/zpg4bd0jh6d7o0q/Hidden+Love+Ep2.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/zpg4bd0jh6d7o0q/Hidden+Love+Ep2.mp4/file"
+    },
+    {
+      id: "hidden-love-3",
+      episodeNumber: 3,
+      title: "Hidden Love - Episode 3",
+      description: "Hidden Love Episode 3",
+      streamUrl: "https://www.mediafire.com/file/c13wcg6spd8get4/Hidden+Love+Ep3.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/c13wcg6spd8get4/Hidden+Love+Ep3.mp4/file"
+    },
+    {
+      id: "hidden-love-4",
+      episodeNumber: 4,
+      title: "Hidden Love - Episode 4",
+      description: "Hidden Love Episode 4",
+      streamUrl: "https://www.mediafire.com/file/ewt49zbfb77xolq/Hidden+Love+Ep4.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/ewt49zbfb77xolq/Hidden+Love+Ep4.mp4/file"
+    },
+    {
+      id: "hidden-love-5",
+      episodeNumber: 5,
+      title: "Hidden Love - Episode 5",
+      description: "Hidden Love Episode 5",
+      streamUrl: "https://www.mediafire.com/file/rnoe3449lpvd4lm/Hidden_Love_Ep5.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/rnoe3449lpvd4lm/Hidden_Love_Ep5.mp4/file"
+    },
+    {
+      id: "hidden-love-6",
+      episodeNumber: 6,
+      title: "Hidden Love - Episode 6",
+      description: "Hidden Love Episode 6",
+      streamUrl: "https://www.mediafire.com/file/5vkmymceknnmdl8/Hidden_Love_Ep6.mp4/file",
+      downloadUrl: "https://www.mediafire.com/file/5vkmymceknnmdl8/Hidden_Love_Ep6.mp4/file"
+    }
+  ]
+},
+{
+  id: "178",
+  title: "Hong Gil Dong The Hero",
+  slug: "hong-gil-dong-the-hero",
+  year: "",
+  rating: "",
+  image: "hong-gil-dong-the-hero.jpg",
+  description: "Hong Gil Dong The Hero",
+  language: "",
+  genres: ["Drama"],
+  isFeatured: true,
+  createdAt: "2026-12-18",
+  explainer: "Junior Giti",
+  trailer: "",
+  episodes: [
+    {
+      id: "hong-gil-dong-the-hero-1",
+      episodeNumber: 1,
+      title: "Hong Gil Dong The Hero - Episode 1",
+      description: "Hong Gil Dong The Hero Episode 1",
+      streamUrl: "https://vsembed.com/j9yz8",
+      downloadUrl: "https://www.mediafire.com/file/tuamnaal3spejp7/Hong_Gil_Dong_The_Hero_S01e01_Hd.mp4/file"
+    },
+    {
+      id: "hong-gil-dong-the-hero-2",
+      episodeNumber: 2,
+      title: "Hong Gil Dong The Hero - Episode 2",
+      description: "Hong Gil Dong The Hero Episode 2",
+      streamUrl: "https://vsembed.com/5p3pi",
+      downloadUrl: "https://www.mediafire.com/file/cljb9y9mmh4e7ad/Hong_Gil_Dong_The_Hero_S01e02_Hd.mp4/file"
+    },
+    {
+      id: "hong-gil-dong-the-hero-3",
+      episodeNumber: 3,
+      title: "Hong Gil Dong The Hero - Episode 3",
+      description: "Hong Gil Dong The Hero Episode 3",
+      streamUrl: "https://vsembed.com/uhjcd",
+      downloadUrl: "https://www.mediafire.com/file/ybkoo23qr3ofu7f/Hong+Gil+Dong+The+Hero+S01e03+Hd.mp4/file"
+    },
+    {
+      id: "hong-gil-dong-the-hero-4",
+      episodeNumber: 4,
+      title: "Hong Gil Dong The Hero - Episode 4",
+      description: "Hong Gil Dong The Hero Episode 4",
+      streamUrl: "https://vsembed.com/rfxsf",
+      downloadUrl: "https://www.mediafire.com/file/7bnmpd9cme2k79d/Hong+Gil+Dong+The+Hero+S01e04+Hd.mp4/file"
+    },
+    {
+      id: "hong-gil-dong-the-hero-5",
+      episodeNumber: 5,
+      title: "Hong Gil Dong The Hero - Episode 5",
+      description: "Hong Gil Dong The Hero Episode 5",
+      streamUrl: "https://vsembed.com/6zs03",
+      downloadUrl: "https://www.mediafire.com/file/ma4rmc0oz90x42b/Hong+Gil+Dong+The+Hero+S01e05+Hd.mp4/file"
+    },
+    {
+      id: "hong-gil-dong-the-hero-6",
+      episodeNumber: 6,
+      title: "Hong Gil Dong The Hero - Episode 6",
+      description: "Hong Gil Dong The Hero Episode 6",
+      streamUrl: "https://vsembed.com/i7cd8",
+      downloadUrl: "https://www.mediafire.com/file/y4pnr4hsdd8afg7/Hong+Gil+Dong+The+Hero+S01e06+Hd.mp4/file"
+    }
+  ]
+}
 
 
 

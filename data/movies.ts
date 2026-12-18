@@ -15194,7 +15194,7 @@ genres: ["Action"],
   description: "Wildwood is a 2026 PG-13 stop-motion animated fantasy film from Laika Studios, directed by Travis Knight and written by Chris Butler. Based on Colin Meloy's novel, illustrated by Carson Ellis, the film follows a magical fantasy adventure filled with mystery and extraordinary creatures.",
   language: "English",
   genres: ["Animation", "Fantasy"],
-  isFeatured: true,
+  isFeatured: false,
   createdAt: "2026-12-10T00:00:00.000Z",
   explainer: "Perfect",
   trailer: "",
@@ -15242,8 +15242,8 @@ genres: ["Action"],
   image: "bad-day.jpg",
   description: "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
   language: "English",
-  genres: ["Comedy"],
-  isFeatured: false,
+  genres: ["Action"],
+  isFeatured: true,
   createdAt: "2026-12-16T00:00:00.000Z",
   explainer: "Sikov",
   trailer: "https://www.youtube.com/watch?v=zHSYXDLH4io",
@@ -15257,7 +15257,133 @@ genres: ["Action"],
     }
   ]
 },
-
+{
+  id: "573",
+  title: "Project Power",
+  slug: "project-power",
+  year: "2020",
+  rating: "6.4",
+  image: "project-power.jpg",
+  description: "An ex-soldier, a teen and a cop collide in New Orleans as they hunt for the source behind a dangerous new pill that grants users temporary superpowers.",
+  language: "English",
+  genres: ["Action"],
+  isFeatured: true,
+  createdAt: "2026-12-18T00:00:00.000Z",
+  explainer: "RPK",
+  trailer: "",
+  parts: [
+    {
+      id: "573-1",
+      partNumber: 1,
+      title: "Project Power",
+      streamUrl: "",
+      downloadUrl: "https://www.mediafire.com/file/ping0xmgdefw8ia/Project.Power..mp4/file?action=check"
+    }
+  ]
+},
+{
+  id: "574",
+  title: "AVA",
+  slug: "ava",
+  year: "2020",
+  rating: "5.8",
+  image: "ava.jpg",
+  description: "A black ops assassin is forced to fight for her own survival after a job goes dangerously wrong.",
+  language: "English",
+  genres: ["Action"],
+  isFeatured: true,
+  createdAt: "2026-12-18T00:00:00.000Z",
+  explainer: "RPK",
+  trailer: "",
+  parts: [
+    {
+      id: "574-1",
+      partNumber: 1,
+      title: "AVA",
+      streamUrl: "",
+      downloadUrl: "https://www.mediafire.com/file/ycuguwcbco53thg/Ava.mp4/file?action=check"
+    }
+  ]
+},
+{
+  id: "575",
+  title: "PETER PAN",
+  slug: "peter-pan",
+  year: "2026",
+  rating: "0.0",
+  image: "peter-pan.jpg",
+  description: "NUJAIDALLY JESHI Ngozi kumusigiti wa Answar muri CINEVA STUDIO",
+  language: "Unknown",
+  genres: ["Action"],
+  isFeatured: true,
+  createdAt: "2026-12-18T00:00:00.000Z",
+  explainer: "Siniya kwifarashi",
+  trailer: "",
+  parts: [
+    {
+      id: "575-1",
+      partNumber: 1,
+      title: "PETER PAN",
+      streamUrl: "",
+      downloadUrl: "https://www.mediafire.com/file/v9pq0rv44k508qy/Peter+Pan+Siniya+Hd.mp4/file?action=check"
+    }
+  ]
+},
+{
+  id: "576",
+  title: "MOSUL",
+  slug: "mosul",
+  year: "2019",
+  rating: "0.0",
+  image: "mosul.jpg",
+  description: "When ISIS took their homes, families and city, one group of men fought to take it all back. Based on true events, this is the story of the Nineveh SWAT team, a renegade police unit who waged a guerrilla operation against ISIS in a desperate struggle to save their home city of Mosul.",
+  language: "English",
+  genres: ["Action", "War", "Drama"],
+  isFeatured: true,
+  createdAt: "2026-12-18T00:00:00.000Z",
+  explainer: "Junior",
+  trailer: "",
+  parts: [
+    {
+      id: "576-1",
+      partNumber: 1,
+      title: "MOSUL - Part 1",
+      streamUrl: "",
+      downloadUrl: "https://www.mediafire.com/file/pf3i5295rusn7qr/MOSUL_WAR_2021A.mp4/file"
+    },
+    {
+      id: "576-2",
+      partNumber: 2,
+      title: "MOSUL - Part 2",
+      streamUrl: "",
+      downloadUrl: "https://www.mediafire.com/file/q1mduwqffttj1f0/MOSUL_WAR_2021B.mp4/file"
+    }
+  ]
+},
+{
+  id: "577",
+  title: "KATE",
+  slug: "kate",
+  year: "2022",
+  rating: "0.0",
+  image: "kate.jpg",
+  description: "A black ops assassin who has been poisoned has just 24 hours to get revenge on her enemies before she dies.",
+  language: "English",
+  genres: ["Action", "Thriller"],
+  isFeatured: true,
+  createdAt: "2026-12-18T00:00:00.000Z",
+  explainer: "ROCKY KIMOMO",
+  trailer: "",
+  parts: [
+    {
+      id: "577-1",
+      partNumber: 1,
+      title: "KATE",
+      streamUrl: "",
+      downloadUrl: "https://www.mediafire.com/file/jn9jhhn4a338sbi/KATE+cinevaa.store.mp4/file?action=check"
+    }
+  ]
+},
 ]
 
 
