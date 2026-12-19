@@ -15384,6 +15384,38 @@ genres: ["Action"],
     }
   ]
 },
+
+{
+  id: "578",
+  title: "Proxies - Rocky",
+  slug: "proxies-rocky",
+  year: "2026",
+  rating: "",
+  image: "proxies-rocky.jpg",
+  description: "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+  language: "",
+  genres: ["Action", "Mystery"],
+  isFeatured: true,
+  createdAt: "2026-12-19T00:00:00.000Z",
+  explainer: "ROCKY KIMOMO",
+  trailer: "https://www.youtube.com/watch?v=drVqSxPSa6w",
+  parts: [
+    {
+      id: "578-1",
+      partNumber: 1,
+      title: "Proxies - Rocky",
+      streamUrl: "https://isatafilez.my/files/series/2026/america/rocky/movi/PROXIES_A.mp4",
+      downloadUrl: "https://isatafilez.my/files/series/2026/america/rocky/movi/PROXIES_A.mp4"
+    },
+    {
+      id: "578-2",
+      partNumber: 2,
+      title: "Proxies - Rocky (Part 2)",
+      streamUrl: "https://isatafilez.my/files/series/2026/america/rocky/movi/PROXIES_B.mp4",
+      downloadUrl: "https://isatafilez.my/files/series/2026/america/rocky/movi/PROXIES_B.mp4"
+    }
+  ]
+},
 ]
 
 
