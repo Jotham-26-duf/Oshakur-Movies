@@ -15416,8 +15416,38 @@ genres: ["Action"],
     }
   ]
 },
+{
+  id: "579",
+  title: "Ramayana: Rise of a Legend",
+  slug: "ramayana-rise-of-a-legend",
+  year: "2026",
+  rating: "",
+  image: "ramayana-rise-of-a-legend.jpg",
+  description: "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+  language: "",
+  genres: ["Action", "Adventure", "Drama"],
+  isFeatured: true,
+  createdAt: "2026-12-20T00:00:00.000Z",
+  explainer: "PERFECT",
+  trailer: "https://www.youtube.com/watch?v=AYkPRN874m8",
+  parts: [
+    {
+      id: "579-1",
+      partNumber: 1,
+      title: "Ramayana: Rise of a Legend",
+      streamUrl: "https://isatafilez.my/files/series/2026/ind/perf/RAMAYANA_A_2026.mp4",
+      downloadUrl: "https://isatafilez.my/files/series/2026/ind/perf/RAMAYANA_A_2026.mp4"
+    },
+    {
+      id: "579-2",
+      partNumber: 2,
+      title: "Ramayana: Rise of a Legend (Part 2)",
+      streamUrl: "https://isatafilez.my/files/series/2026/ind/perf/RAMAYANA_B_2026.mp4",
+      downloadUrl: "https://isatafilez.my/files/series/2026/ind/perf/RAMAYANA_B_2026.mp4"
+    }
+  ]
+},
 ]
-
 
 
 

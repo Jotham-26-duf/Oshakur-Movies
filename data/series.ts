@@ -24561,14 +24561,86 @@ createdAt: "2026-10-09",
       streamUrl: "",
       downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Frocky%2Fsea%2Fsalem%2FQUEEN_OF_SOUTH_S02.mp4"
     },
-    {
-      id: "183-4",
-      episodeNumber: 4,
-      title: "Queen of the South - Episode 3",
-      description: "Queen of the South Episode 3",
-      streamUrl: "",
-      downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Frocky%2Fsea%2Fsalem%2FQUEEN_OF_SOUTH_S03.mp4"
-    }
+  {
+  id: "183-4",
+  episodeNumber: 4,
+  title: "Queen of the South - Episode 4",
+  description: "Queen of the South Episode 4",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Frocky%2Fsea%2Fsalem%2FQUEEN_OF_SOUTH_S01_HD_EP4.mp4"
+},
+{
+  id: "183-5",
+  episodeNumber: 5,
+  title: "Queen of the South - Episode 5",
+  description: "Queen of the South Episode 5",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Frocky%2Fsea%2Fsalem%2FQUEEN_OF_SOUTH_S01_HD_EP5.mp4"
+},
+{
+  id: "183-6",
+  episodeNumber: 6,
+  title: "Queen of the South - Episode 6",
+  description: "Queen of the South Episode 6",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Frocky%2Fsea%2Fsalem%2FQUEEN_OF_SOUTH_S01_HD_EP6.mp4"
+},
+{
+  id: "183-7",
+  episodeNumber: 7,
+  title: "Queen of the South - Episode 7",
+  description: "Queen of the South Episode 7",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Frocky%2Fsea%2Fsalem%2FQueen_Of_South_Ep7.mp4"
+},
+{
+  id: "183-8",
+  episodeNumber: 8,
+  title: "Queen of the South - Episode 8",
+  description: "Queen of the South Episode 8",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Frocky%2Fsea%2Fsalem%2FQueen_Of_South_Ep8.mp4"
+},
+{
+  id: "183-9",
+  episodeNumber: 9,
+  title: "Queen of the South - Episode 9",
+  description: "Queen of the South Episode 9",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Frocky%2Fsea%2Fsalem%2FQueen_Of_South_Ep9.mp4"
+},
+{
+  id: "183-10",
+  episodeNumber: 10,
+  title: "Queen of the South - Episode 10",
+  description: "Queen of the South Episode 10",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Frocky%2Fsea%2Fsalem%2FQueen_Of_South_Ep10.mp4"
+},
+{
+  id: "183-11",
+  episodeNumber: 11,
+  title: "Queen of the South - Episode 11",
+  description: "Queen of the South Episode 11",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Frocky%2Fsea%2Fsalem%2FQueen_Of_South_Ep11.mp4"
+},
+{
+  id: "183-12",
+  episodeNumber: 12,
+  title: "Queen of the South - Episode 12",
+  description: "Queen of the South Episode 12",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Frocky%2Fsea%2Fsalem%2FQueen_Of_South_Ep12mp4.mp4"
+},
+{
+  id: "183-13",
+  episodeNumber: 13,
+  title: "Queen of the South - Episode 13 Final",
+  description: "Queen of the South Episode 13 Final",
+  streamUrl: "",
+  downloadUrl: "https://isatafilez.my/files/series%2F2026%2Famerica%2Frocky%2Fsea%2Fsalem%2FQueen_Of_South_Ep13final.mp4"
+},
   ]
 },
 {
