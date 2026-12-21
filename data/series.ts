@@ -21097,7 +21097,7 @@ createdAt: "2026-10-09",
     year: "",
     rating: "",
     image: "shadow-punisher.jpg",
-    isFeatured: false,
+    isFeatured: true,
     createdAt: "2026-11-19",
     description: "Shadow Punisher is an action and thriller series centered on justice, revenge, and the confrontation between those who seek to punish wrongdoing and the forces standing in their way. The story explores conflict, danger, and the consequences of fighting against powerful enemies.",
     language: "",
@@ -21313,6 +21313,22 @@ createdAt: "2026-10-09",
   description: "Shadow Punisher Episode 26",
   streamUrl: "https://www.mediafire.com/file/0mhj1h9v2wbyezt/SHADOW_PUNISHER_E26.mp4/file",
   downloadUrl: "https://www.mediafire.com/file/0mhj1h9v2wbyezt/SHADOW_PUNISHER_E26.mp4/file"
+},
+{
+    id: "163-27",
+    episodeNumber: 27,
+    title: "SHADOW PUNISHER - Episode 27",
+    description: "Shadow Punisher Episode 27",
+    streamUrl: "https://isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E27.mp4",
+    downloadUrl: "https://isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E27.mp4"
+},
+{
+    id: "163-28",
+    episodeNumber: 28,
+    title: "SHADOW PUNISHER - Episode 28",
+    description: "Shadow Punisher Episode 28",
+    streamUrl: "https://isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E28.mp4",
+    downloadUrl: "https://isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E28.mp4"
 }
 
 
@@ -22150,6 +22166,22 @@ createdAt: "2026-10-09",
   description: "Blossom in Darkness Episode 8",
   streamUrl: "https://www.mediafire.com/file/pu6zcfw93mddn0z/BLOSSOM_IN_DARKNESS_EP08.mp4/file",
   downloadUrl: "https://www.mediafire.com/file/pu6zcfw93mddn0z/BLOSSOM_IN_DARKNESS_EP08.mp4/file"
+},
+{
+    id: "169-9",
+    episodeNumber: 9,
+    title: "BLOSSOM IN DARKNESS Episode 9",
+    description: "Blossom in Darkness Episode 9",
+    streamUrl: "https://isatafilez.my/files/series/2026/chinese/great/shadow/new/BLOSSOM_IN_DARKNESS_EP09.mp4",
+    downloadUrl: "https://isatafilez.my/files/series/2026/chinese/great/shadow/new/BLOSSOM_IN_DARKNESS_EP09.mp4"
+},
+{
+    id: "169-10",
+    episodeNumber: 10,
+    title: "BLOSSOM IN DARKNESS Episode 10",
+    description: "Blossom in Darkness Episode 10",
+    streamUrl: "https://isatafilez.my/files/series/2026/chinese/great/shadow/new/BLOSSOM_IN_DARKNESS_EP10.mp4",
+    downloadUrl: "https://isatafilez.my/files/series/2026/chinese/great/shadow/new/BLOSSOM_IN_DARKNESS_EP10.mp4"
 }
 
   ]
@@ -23250,7 +23282,7 @@ createdAt: "2026-10-09",
   description: "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
   language: "Agasobanuye",
   genres: ["Crime", "Drama", "Mystery", "Thriller"],
-  isFeatured: false,
+  isFeatured: true,
   createdAt: "2026-12-04",
   explainer: "Sikov",
   trailer: "https://www.youtube.com/watch?v=AaEy1f2Dgys&pp=ygUVbm9jdHVybmUuanBnIHRyYWlsZXIg",
@@ -23318,7 +23350,15 @@ createdAt: "2026-10-09",
   description: "Nocturne Episode 8",
   streamUrl: "https://www.mediafire.com/file/r4ffu4bupd6b3bs/Nocturne+Ep-8.mp4/file",
   downloadUrl: "https://www.mediafire.com/file/r4ffu4bupd6b3bs/Nocturne+Ep-8.mp4/file"
-}
+},
+{
+  id: "catalog-178-9",
+  episodeNumber: 9,
+  title: "Nocturne - Episode ",
+  description: "Nocturne Episode 9",
+  streamUrl: "https://isatafilez.my/files/series/2026/sikov/mi/NOCTURNE__Ep9.mp4",
+  downloadUrl: "https://isatafilez.my/files/series/2026/sikov/mi/NOCTURNE__Ep9.mp4"
+},
   ]
 },
 {
@@ -24334,7 +24374,23 @@ createdAt: "2026-10-09",
       description: "Dating Alys Perez Episode 1",
       streamUrl: "",
       downloadUrl: "https://isatafilez.my/files/series/2026/sikov/mi/Dating_alys_perez_Ep1.mp4"
-    }
+    },
+    {
+    id: "179-2",
+    episodeNumber: 2,
+    title: "Dating Alys Perez - Episode 2",
+    description: "Dating Alys Perez Episode 2",
+    streamUrl: "",
+    downloadUrl: "https://isatafilez.my/files/series/2026/sikov/mi/Dating_alys_perez_Ep2.mp4"
+},
+{
+    id: "179-3",
+    episodeNumber: 3,
+    title: "Dating Alys Perez - Episode 3",
+    description: "Dating Alys Perez Episode 3",
+    streamUrl: "",
+    downloadUrl: "https://isatafilez.my/files/series/2026/sikov/mi/Dating_alys_perez_Ep3.mp4"
+}
   ]
 },
 
