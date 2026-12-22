@@ -24845,7 +24845,56 @@ createdAt: "2026-10-09",
       downloadUrl: "https://www.mediafire.com/file/y4pnr4hsdd8afg7/Hong+Gil+Dong+The+Hero+S01e06+Hd.mp4/file"
     }
   ]
-}
+},
+{
+  id: "179",
+  title: "Key to the Phoenix Heart",
+  slug: "key-to-the-phoenix-heart",
+  year: "2026",
+  rating: "6.5",
+  image: "b.webp",
+  description: "The evil general forcefully marries the money-grubbing fake heiress who is obsessed with mechanical arts. From a contractual couple to exposing each other's true identities in a life-and-death situation, their mutual love and hatred intensify. They uncover court conspiracies, shatter deadly chaos, and safeguard the peace of the nation.",
+  language: "",
+  genres: ["Adventure"],
+  isFeatured: true,
+  createdAt: "2026-12-22",
+  explainer: "B The Great",
+  trailer: "",
+  episodes: [
+    {
+      id: "key-to-the-phoenix-heart-1",
+      episodeNumber: 1,
+      title: "Key to the Phoenix Heart - Episode 1",
+      description: "Key to the Phoenix Heart Episode 1",
+      streamUrl: "",
+      downloadUrl: "https://www.mediafire.com/file/npq6ttcocipxlup/KEY_TO_THE_PHOENIX_HEART_EP01.mp4/file"
+    },
+    {
+      id: "key-to-the-phoenix-heart-2",
+      episodeNumber: 2,
+      title: "Key to the Phoenix Heart - Episode 2",
+      description: "Key to the Phoenix Heart Episode 2",
+      streamUrl: "",
+      downloadUrl: "https://www.mediafire.com/file/c8s7x6kiac6jq80/KEY+TO+THE+PHOENIX+HEART+EP02.mp4/file"
+    },
+    {
+      id: "key-to-the-phoenix-heart-3",
+      episodeNumber: 3,
+      title: "Key to the Phoenix Heart - Episode 3",
+      description: "Key to the Phoenix Heart Episode 3",
+      streamUrl: "",
+      downloadUrl: "https://www.mediafire.com/file/q5yafzqxr5uji7z/KEY_TO_THE_PHOENIX_HEART_EP03.mp4/file"
+    },
+    {
+      id: "key-to-the-phoenix-heart-4",
+      episodeNumber: 4,
+      title: "Key to the Phoenix Heart - Episode 4",
+      description: "Key to the Phoenix Heart Episode 4",
+      streamUrl: "",
+      downloadUrl: "https://www.mediafire.com/file/npi0lya5qxf9bea/KEY_TO_THE_PHOENIX_HEART_EP04.mp4/file"
+    }
+  ]
+},
 
 
 
