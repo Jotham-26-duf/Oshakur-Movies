@@ -21329,7 +21329,24 @@ createdAt: "2026-10-09",
     description: "Shadow Punisher Episode 28",
     streamUrl: "https://isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E28.mp4",
     downloadUrl: "https://isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E28.mp4"
+},
+{
+    id: "163-29",
+    episodeNumber: 29,
+    title: "SHADOW PUNISHER - Episode 29",
+    description: "Shadow Punisher Episode 29",
+    streamUrl: "https://yawe.isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E29.mp4",
+    downloadUrl: "https://yawe.isatafilez.my/files/series/2026/chinese/great/shadow/new/SHADOW_PUNISHER_E29.mp4"
+},
+{
+    id: "163-30",
+    episodeNumber: 30,
+    title: "SHADOW PUNISHER - Episode 30 (Finale)",
+    description: "Shadow Punisher Episode 30 - Finale",
+    streamUrl: "https://yawe.isatafilez.my/files/series/2026/chinese/great/shadow/SHADOW_PUNISHER_E30_FINALE.mp4",
+    downloadUrl: "https://yawe.isatafilez.my/files/series/2026/chinese/great/shadow/SHADOW_PUNISHER_E30_FINALE.mp4"
 }
+
 
 
 
