@@ -15495,6 +15495,30 @@ genres: ["Action"],
         }
     ]
 },
+{
+    id: "582",
+    title: "The Big 4",
+    slug: "the-big-4",
+    year: "2022",
+    rating: "",
+    image: "the-big-4.jpg",
+    description: "A by-the-book female detective teams up with four down-on-their-luck assassins to investigate her father's murder.",
+    language: "",
+    genres: ["Action", "Comedy", "Crime"],
+    isFeatured: true,
+    createdAt: "2026-12-24T00:00:00.000Z",
+    explainer: "SANKARA",
+    trailer: "https://www.youtube.com/watch?v=sQQJEiESrK0",
+    parts: [
+        {
+            id: "582-1",
+            partNumber: 1,
+            title: "The Big 4",
+            streamUrl: "https://isatafilez.my/files/series/2026/america/sanka/movie/The_Big_4.mp4",
+            downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/movie/The_Big_4.mp4"
+        }
+    ]
+},
 ]
 
 
