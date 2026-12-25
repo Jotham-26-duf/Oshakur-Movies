@@ -87,7 +87,6 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "WebSite",
               name: siteName,
-              alternateName: "OSHAKUR",
               url: siteUrl,
             }).replace(/</g, "\\u003c"),
           }}

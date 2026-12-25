@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import HomeClient from "./components/HomeClient";
 import { movies } from "@/data/movies";
 import { getSeriesSummaries, series } from "@/data/series";
-import { createOpenGraphMetadata, siteName, siteUrl } from "./seo";
+import { createOpenGraphMetadata, siteUrl } from "./seo";
 
 export const metadata: Metadata = {
   alternates: {
@@ -17,30 +17,14 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  const websiteJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    name: siteName,
-    alternateName: "Oshakur Movies",
-    url: siteUrl,
-  };
-
   return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(websiteJsonLd).replace(/</g, "\\u003c"),
-        }}
-      />
-      <HomeClient
+    <HomeClient
         movies={movies}
         series={getSeriesSummaries().map((item) => ({
           ...item,
           episodeCount: series.find((entry) => entry.slug === item.slug)?.episodes.length ?? 0,
         }))}
       />
-    </>
   );
 }
 
