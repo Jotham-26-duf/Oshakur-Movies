@@ -15457,7 +15457,7 @@ genres: ["Action"],
     description: "Two loser high school students meet a wandering old man with unparalleled martial arts skills. Together, they not only strive to restore justice to their city but also unravel the mystery of the old man's identity.",
     language: "",
     genres: ["Action", "Comedy"],
-    isFeatured: true,
+    isFeatured: false,
     createdAt: "2026-12-21T00:00:00.000Z",
     explainer: "PERFECT",
     trailer: "https://www.youtube.com/watch?v=PjTv1FGW2rs",
@@ -15481,7 +15481,7 @@ genres: ["Action"],
     description: "A college sits on ancient Kalinga kingdom land. Behind it, a forest well holds a princess's spirit, imprisoned centuries ago. Students accidentally break the seal on New Year's Eve, triggering comedic chaos.",
     language: "",
     genres: ["Comedy", "Horror"],
-    isFeatured: true,
+    isFeatured: false,
     createdAt: "2026-12-21T00:00:00.000Z",
     explainer: "PERFECT",
     trailer: "https://www.youtube.com/watch?v=WwrXZQLok8A",
@@ -15516,6 +15516,37 @@ genres: ["Action"],
             title: "The Big 4",
             streamUrl: "https://isatafilez.my/files/series/2026/america/sanka/movie/The_Big_4.mp4",
             downloadUrl: "https://isatafilez.my/files/series/2026/america/sanka/movie/The_Big_4.mp4"
+        }
+    ]
+},
+{
+    id: "583",
+    title: "Ramayana - Rocky",
+    slug: "ramayana-rocky",
+    year: "2026",
+    rating: "",
+    image: "ramayana-rocky.jpg",
+    description: "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+    language: "",
+    genres: ["Action", "Adventure", "Drama"],
+    isFeatured: true,
+    createdAt: "2026-12-25T00:00:00.000Z",
+    explainer: "Rocky",
+    trailer: "https://www.youtube.com/watch?v=AYkPRN874m8",
+    parts: [
+        {
+            id: "583-1",
+            partNumber: 1,
+            title: "Ramayana - Part A",
+            streamUrl: "https://isatafilez.my/files/series/2026/india/rocky/RAMAYANA_A.mp4",
+            downloadUrl: "https://isatafilez.my/files/series/2026/india/rocky/RAMAYANA_A.mp4"
+        },
+        {
+            id: "583-2",
+            partNumber: 2,
+            title: "Ramayana - Part B",
+            streamUrl: "https://isatafilez.my/files/series/2026/india/rocky/RAMAYANA_B.mp4",
+            downloadUrl: "https://isatafilez.my/files/series/2026/india/rocky/RAMAYANA_B.mp4"
         }
     ]
 },
