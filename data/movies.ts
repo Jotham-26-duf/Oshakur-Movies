@@ -15505,7 +15505,7 @@ genres: ["Action"],
     description: "A by-the-book female detective teams up with four down-on-their-luck assassins to investigate her father's murder.",
     language: "",
     genres: ["Action", "Comedy", "Crime"],
-    isFeatured: true,
+    isFeatured: false,
     createdAt: "2026-12-24T00:00:00.000Z",
     explainer: "SANKARA",
     trailer: "https://www.youtube.com/watch?v=sQQJEiESrK0",
@@ -15550,6 +15550,64 @@ genres: ["Action"],
         }
     ]
 },
+{
+    id: "584",
+    title: "The Night Driver",
+    slug: "the-night-driver",
+    year: "2026",
+    rating: "",
+    image: "the-night-driver.jpg",
+    description: "Hurdis Matheson, a traveling pharmaceutical salesman, is desperate to return home to his wife Cheryl and family after surviving a run-in with a psychotic killer, only to be stalked relentlessly by him across the country.",
+    language: "",
+    genres: ["Thriller"],
+    isFeatured: true,
+    createdAt: "2026-12-26T00:00:00.000Z",
+    explainer: "Perfect",
+    trailer: "https://www.youtube.com/watch?v=pmlpw7ZCg10",
+    parts: [
+        {
+            id: "584-1",
+            partNumber: 1,
+            title: "The Night Driver - Perfect",
+            streamUrl: "https://yawe.isatafilez.me/files/series%2F2026%2Famerica%2Fperf%2FTHE_NIGHT_DRIVER_2026_perfect.mp4",
+            downloadUrl: "https://yawe.isatafilez.me/files/series%2F2026%2Famerica%2Fperf%2FTHE_NIGHT_DRIVER_2026_perfect.mp4"
+        }
+    ]
+},
+{
+    id: "585",
+    title: "Maleficent",
+    slug: "maleficent",
+    year: "2014",
+    rating: "",
+    image: "maleficent.jpg",
+    description: "A powerful fairy named Maleficent becomes the protector of a young princess after a betrayal awakens her desire for revenge, revealing the untold story behind the legendary Sleeping Beauty villain.",
+    language: "",
+    genres: ["Fantasy", "Adventure", "Drama"],
+    isFeatured: true,
+    createdAt: "2026-12-26T00:00:00.000Z",
+    explainer: "Sankara",
+    trailer: "https://www.youtube.com/watch?v=LaArkjF7AnM",
+    parts: [
+        {
+            id: "585-1",
+            partNumber: 1,
+            title: "Maleficent - Sankara",
+            streamUrl: "https://yawe.isatafilez.my/files/Newthi%2FSankara%2FMaleficent_BY_SANKAR.mp4",
+            downloadUrl: "https://yawe.isatafilez.my/files/Newthi%2FSankara%2FMaleficent_BY_SANKAR.mp4"
+        }
+    ]
+},
+
+
+
+
+
+
+
+
+
+
 ]
 
 
