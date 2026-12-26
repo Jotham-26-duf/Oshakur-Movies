@@ -15598,8 +15598,100 @@ genres: ["Action"],
         }
     ]
 },
-
-
+{
+    id: "586",
+    title: "SAKAMOTO DAYS",
+    slug: "sakamoto-days",
+    year: "2026",
+    rating: "",
+    image: "sakamoto-days.jpg",
+    description: "After getting married and having a daughter, a retired legendary hitman must protect his family when his past catches up to him.",
+    language: "",
+    genres: ["Action", "Comedy", "Crime"],
+    isFeatured: true,
+    createdAt: "2026-12-26T00:00:00.000Z",
+    explainer: "Master P",
+    trailer: "https://www.youtube.com/watch?v=o9R0rgP_19s",
+    parts: [
+        {
+            id: "586-1",
+            partNumber: 1,
+            title: "SAKAMOTO DAYS - Master P",
+            streamUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Fsankara%2FSakamoto_Days_-_Master_P.mp4",
+            downloadUrl: "https://isatafilez.my/files/series%2F2026%2Fkorea%2Fsankara%2FSakamoto_Days_-_Master_P.mp4"
+        }
+    ]
+},
+{
+    id: "587",
+    title: "Scene",
+    slug: "scene",
+    year: "2026",
+    rating: "7.8",
+    image: "scene.jpg",
+    description: "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+    language: "",
+    genres: ["Action"],
+    isFeatured: true,
+    createdAt: "2026-12-26T00:00:00.000Z",
+    explainer: "Perfect",
+    parts: [
+        {
+            id: "587-1",
+            partNumber: 1,
+            title: "Scene - Perfect",
+            streamUrl: "https://www.mediafire.com/file/kp3yyav609mfa4l/Scene_2026_Perfect.mp4/file",
+            downloadUrl: "https://www.mediafire.com/file/kp3yyav609mfa4l/Scene_2026_Perfect.mp4/file"
+        }
+    ]
+},
+{
+    id: "588",
+    title: "Rashtra Kavach Om",
+    slug: "rashtra-kavach-om",
+    year: "2022",
+    rating: "4.9",
+    image: "rashtra-kavach-om.jpg",
+    description: "Om, a special forces para commando officer, loses his memory while fighting enemies. After recovering from amnesia, Om is on a mission to save the nation from terrorists. As he fights the challenges the mission presents, he learns a shocking truth about his life.",
+    language: "",
+    genres: ["Adventure", "Action", "Thriller"],
+    isFeatured: true,
+    createdAt: "2026-12-26T00:00:00.000Z",
+    explainer: "B The Great",
+    parts: [
+        {
+            id: "588-1",
+            partNumber: 1,
+            title: "Rashtra Kavach Om - B The Great",
+            streamUrl: "https://www.mediafire.com/file/xciu1i54h3l84sg/Rashtra_Kavach_Om.mp4/file",
+            downloadUrl: "https://www.mediafire.com/file/xciu1i54h3l84sg/Rashtra_Kavach_Om.mp4/file"
+        }
+    ]
+},
+{
+    id: "589",
+    title: "MOWGLI",
+    slug: "mowgli",
+    year: "",
+    rating: "",
+    image: "mowgli.jpg",
+    description: "NUJAIDALLY JESHI Ngozi kumusigiti wa Answar muri CINEVA STUDIO",
+    language: "",
+    genres: ["Adventure"],
+    isFeatured: true,
+    createdAt: "2026-12-26T00:00:00.000Z",
+    explainer: "GAHEZA SIMBA",
+    trailer: "https://www.youtube.com/watch?v=0dclNQV71-k",
+    parts: [
+        {
+            id: "589-1",
+            partNumber: 1,
+            title: "MOWGLI - GAHEZA SIMBA",
+            streamUrl: "https://www.mediafire.com/file/6kf51zzc27uu20g/MOWGLI.mp4/file",
+            downloadUrl: "https://www.mediafire.com/file/6kf51zzc27uu20g/MOWGLI.mp4/file"
+        }
+    ]
+},
 
 
 
